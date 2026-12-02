@@ -1,0 +1,13 @@
+/generated/
+/runs/
+/inputs/
+/output/
+/generated_window_review.md
+/.venv/
+/.mpl-cache/
+__pycache__/
+*.py[cod]
+*.u8
+accepted_events.csv
+sites.csv
+*.attempt

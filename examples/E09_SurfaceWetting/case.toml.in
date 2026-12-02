@@ -1,0 +1,9 @@
+schema=1
+species=["vapour","liquid","wall"]
+units={{energy="epsilon_ll",length="sigma"}}
+lattice={{preset="sc",primitive_cells={dims},boundary="periodic"}}
+initial={{occupations="sites.csv"}}
+exchange={{neighbours="first",allowed=[["liquid","vapour"]]}}
+law={{kind="physical",pair_matrix=[[0,0,0],[0,-1,0],[0,0,0]],shells="shells.dat",site_energies="site.dat"}}
+run={{method="newman_barkema",variation="generic",clock="exact_mcs",kBT=1.0,seed={seed},until={until}}}
+observe={{at={times},fields=["occupations"]}}

@@ -1,0 +1,41 @@
+{
+  "source": "Stage12a_AttributionAndLicensing",
+  "source_manifest_sha256": "bf5327045715ffdb7094ba329f21a70849818f50b97a37e80ddbbf9378c660c9",
+  "researcher_distribution": "NanoKMC-C04-windows-x64.zip",
+  "researcher_distribution_sha256": "c9f5037fff4167f57fa26af937a199cc94f9c8fa77ce8350762e13293728c154",
+  "ordinary_build_id": "Stage12a_AttributionAndLicensing/ordinary",
+  "worker_info": {
+    "name": "NanoKMC",
+    "version": "0.2.0-rc.1",
+    "public_case_protocol": 1,
+    "compiler_policy": "paper",
+    "case_bundle_sha256": "e133af36e56d3d095523983afcd238ea9cdfe99bc77a462d73342111aa225d8b",
+    "profiling": false
+  },
+  "native_input_manifest_sha256": "b092b84624f7cd6db3a08c191d2ec5b35584e97f8dc9465b03310dd81ab478a3",
+  "compiler": "GCC 16.2.0 MSYS2 UCRT64 x86-64; C++17; effective -O1; accepted paper policy",
+  "installation_sha256": {
+    "libgcc_s_seh-1.dll": "80940372431cc76224dfda06e2d33f01e49af3b4e7c499c535be856ebcadd273",
+    "libstdc++-6.dll": "69200d6d96b903dac4c873031813485a0455828be8101479efc56008862420cc",
+    "libwinpthread-1.dll": "0bf76de7b957fc1f87f8be9c8c46af4588db204b0600a3e7abe7243c790f8dfd",
+    "nanokmc.exe": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "nanokmc_io/nanokmc_case_input.py": "f9092839c8e592759dc160e4578471d1f0874889b7044999e048b686c0a67051",
+    "nanokmc_io/nanokmc_case_output.py": "8488270c66f95989cbfb924bc9f9d22099326e5ddc8e9f550572318d31c730be",
+    "nanokmc_io/nanokmc_case_run.py": "8b3072218f83d0cc4d2268139275dd5a6a9aaf785f9307c0bfa242d16bf0f8a2",
+    "nanokmc_io/nanokmc_case_session.py": "90ffe51ce23a4fcd997617cf37a24c4cc19654deb869fa5298c6bd368c0ab817",
+    "nanokmc_io/nanokmc_profile_estimate.py": "c13c962ee98096b39e6ac0ae1614dd130930ea6ca62e644714c19dbbf5744490",
+    "nanokmc_io/nanokmc_session.py": "3248c1f34651f08b3ee9df8420d4460d9cd36eaa31ed8209589d5cecbc5846a9",
+    "nanokmc_io/tools/archive_adapter.py": "3820e1ad2fb97f9f718f225f76dc35dffc25a09c4cfa37f23e32414a4c442013",
+    "nanokmc_io/tools/unzip.cmd": "b8a525b7e66e8ed9b0f94b7efc97f12f49840410f502fc1e19f5db4386ba16e4",
+    "nanokmc_io/tools/zip.cmd": "7cb3587915900c42ffff5d5f85f454d38ae81d746336b6d4971f7494ff67feb5"
+  },
+  "host": {
+    "cpu": "Intel(R) Core(TM) i9-9900K CPU @ 3.60GHz",
+    "os": "Windows-10-10.0.26300-SP0",
+    "architecture": "AMD64",
+    "logical_processors": 16,
+    "python": "3.10.11",
+    "numpy": "2.2.6"
+  },
+  "execution": "Serial public cases; ordinary particle- and event-tracked Generic; exact attempted clock; no profiling; inherited affinity. Native evolution includes event recording. Outer timing includes CLI, adapter and output."
+}

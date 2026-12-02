@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0-rc.1",
+  "source": "Stage12a_AttributionAndLicensing",
+  "source_manifest": "bf5327045715ffdb7094ba329f21a70849818f50b97a37e80ddbbf9378c660c9",
+  "verified_source_files": 236,
+  "worker": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+  "bound_helpers": "e133af36e56d3d095523983afcd238ea9cdfe99bc77a462d73342111aa225d8b",
+  "companions_checked": 12,
+  "cpu": "Intel Core i9-9900K",
+  "system": "Windows-10-10.0.26300-SP0",
+  "compiler": "MSYS2 UCRT64 GCC 16.2.0; C++17 Release; effective -O1",
+  "affinity": "OS default",
+  "profiling": "off",
+  "python": "3.10.11",
+  "numpy": "2.2.6",
+  "matplotlib": "3.10.9",
+  "acquisition": {
+    "jobs": 5,
+    "seconds": 244.60265749995597
+  },
+  "offline": {
+    "analysis_s": 2.3835787000134587,
+    "render_s": 2.72492039995268
+  },
+  "independent_production_seeds": 4736
+}

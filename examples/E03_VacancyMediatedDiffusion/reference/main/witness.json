@@ -1,0 +1,12 @@
+{
+  "case": "r100_B025_s01",
+  "initial_hops": 256,
+  "displayed_hops": 192,
+  "frame_before": 2,
+  "atom_id": 136,
+  "vacancy_id": 477,
+  "global_event_indices_one_based": [
+    259,
+    260
+  ]
+}

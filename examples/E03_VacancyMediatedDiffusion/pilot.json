@@ -1,0 +1,6 @@
+[
+  {"id":"mixed10","cells":5,"B":100,"V":1,"ratio":10,"initial_seed":13001,"seed":23001,"mcs":6000,"checkpoint":true},
+  {"id":"mixed100","cells":5,"B":25,"V":1,"ratio":100,"initial_seed":13002,"seed":23002,"mcs":12000},
+  {"id":"pureA","cells":5,"B":0,"V":1,"ratio":1,"initial_seed":13003,"seed":23003,"mcs":6000},
+  {"id":"pureB","cells":5,"B":499,"V":1,"ratio":1,"initial_seed":13004,"seed":23004,"mcs":6000}
+]

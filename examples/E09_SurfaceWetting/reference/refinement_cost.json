@@ -1,0 +1,40 @@
+{
+  "stage1_successful_invocations": 31,
+  "stage1_first_success_start_to_last_finish_s": 778.5760140419006,
+  "stage2_continuations": 30,
+  "stage2_elapsed_s": 219.6603512763977,
+  "stage1_summed_path_wall_s": 1988.2507392996922,
+  "stage2_summed_path_wall_s": 1312.0321008993778,
+  "stage1_summed_native_s": 1968.7093631999996,
+  "stage2_summed_native_s": 1302.0643440000001,
+  "new_attempts": 244982400000,
+  "new_accepted": 4181907013,
+  "total_scientific_histories": 45,
+  "reported_cohort_total_attempts": 269667840000,
+  "reported_cohort_total_accepted": 4594372183,
+  "reduction_s": 3.8644507001154125,
+  "draw_s": 1.4432588999625295,
+  "reused_without_evolution": [
+    "higher",
+    "inventory",
+    "longer",
+    "rough_9_0",
+    "rough_9_1",
+    "rough_9_2",
+    "rough_9_3",
+    "rough_9_4",
+    "rough_9_5",
+    "smooth_9_0",
+    "smooth_9_1",
+    "smooth_9_2",
+    "smooth_9_3",
+    "wider"
+  ],
+  "old_prefix_verified": 750,
+  "checkpoint_prefix_verified": 2190,
+  "archived_unsuccessful_launches": [
+    "smooth_3_1",
+    "smooth_5_0"
+  ],
+  "acquisition_note": "Intervals cover successful calculation phases; first-stage elapsed includes retry gap. Path sums overlap. Analysis excludes equivalence-screen runtime."
+}

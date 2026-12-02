@@ -1,0 +1,15 @@
+{
+  "libgcc_s_seh-1.dll": "80940372431cc76224dfda06e2d33f01e49af3b4e7c499c535be856ebcadd273",
+  "libstdc++-6.dll": "69200d6d96b903dac4c873031813485a0455828be8101479efc56008862420cc",
+  "libwinpthread-1.dll": "0bf76de7b957fc1f87f8be9c8c46af4588db204b0600a3e7abe7243c790f8dfd",
+  "nanokmc.exe": "71518a83de73c0aff49f87344f87c0654bff292b7c4eac4326c852ce2a84acb0",
+  "nanokmc_io/nanokmc_case_input.py": "f9092839c8e592759dc160e4578471d1f0874889b7044999e048b686c0a67051",
+  "nanokmc_io/nanokmc_case_output.py": "8488270c66f95989cbfb924bc9f9d22099326e5ddc8e9f550572318d31c730be",
+  "nanokmc_io/nanokmc_case_run.py": "8b3072218f83d0cc4d2268139275dd5a6a9aaf785f9307c0bfa242d16bf0f8a2",
+  "nanokmc_io/nanokmc_case_session.py": "90ffe51ce23a4fcd997617cf37a24c4cc19654deb869fa5298c6bd368c0ab817",
+  "nanokmc_io/nanokmc_profile_estimate.py": "c13c962ee98096b39e6ac0ae1614dd130930ea6ca62e644714c19dbbf5744490",
+  "nanokmc_io/nanokmc_session.py": "3248c1f34651f08b3ee9df8420d4460d9cd36eaa31ed8209589d5cecbc5846a9",
+  "nanokmc_io/tools/archive_adapter.py": "3820e1ad2fb97f9f718f225f76dc35dffc25a09c4cfa37f23e32414a4c442013",
+  "nanokmc_io/tools/unzip.cmd": "b8a525b7e66e8ed9b0f94b7efc97f12f49840410f502fc1e19f5db4386ba16e4",
+  "nanokmc_io/tools/zip.cmd": "7cb3587915900c42ffff5d5f85f454d38ae81d746336b6d4971f7494ff67feb5"
+}

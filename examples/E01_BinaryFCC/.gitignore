@@ -1,0 +1,9 @@
+/generated/
+/runs/
+/outputs/
+/analysis-output/
+sites.csv
+occupations.u8
+__pycache__/
+*.py[cod]
+/E01_BinaryFCC_ResearchFrames.zip

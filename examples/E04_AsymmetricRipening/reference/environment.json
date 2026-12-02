@@ -1,0 +1,19 @@
+{
+  "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+  "worker_version": "0.2.0-rc.1",
+  "source_stage": "Stage12a_AttributionAndLicensing",
+  "source_manifest_sha256": "bf5327045715ffdb7094ba329f21a70849818f50b97a37e80ddbbf9378c660c9",
+  "source_files_verified": 236,
+  "host": "Intel Core i9-9900K, Windows x86-64",
+  "compiler": "MSYS2 UCRT64 GCC 16.2.0, C++17 Release, effective -O1",
+  "affinity": "OS default",
+  "profiling": "off",
+  "python": "3.10.11",
+  "numpy": "2.2.6",
+  "matplotlib": "3.10.9",
+  "pillow": "12.3.0",
+  "analysis_wall_seconds": 8.249392100027762,
+  "independent_checks_wall_seconds": 2.6898555000079796,
+  "four_figures_wall_seconds": 0.9994964000070468,
+  "timing_scope": "Offline in-process wall time, excludes imports and package creation"
+}

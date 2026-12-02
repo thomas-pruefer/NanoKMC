@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.0.0
+
+The source release includes the six solver variants, CLI and Python interfaces, integrated optional profiling, and ten scientific examples. Examples record the selected build and can compare archived trajectories explicitly. Published example measurements retain their original executable provenance.
+
+## 0.2.0-rc.1 · Private release candidate
+
+- The C++ worker and matching Python case interface accept species, lattice, exchange mask, interaction law, clock and observation schedule from the same case description. The Generic backend supports 2–16 species on supported regular periodic lattices. BinaryNN uses cached counts on compatible two-species models. [Model support](source/docs/known-limitations.md)
+- Scalar observations and occupation frames have independent schedules. Supported batch cases can record particle identities and accepted swaps. Exact attempted-clock Active-Filtered checkpoints preserve the random generator, structural list and pending wait for continuation. [Outputs and restart](source/docs/case-interface.md)
+- A separate instrumented worker records work counters and segment times. Detailed phase sampling on Windows uses a second permitted physical core. The production timings in the profiling example come from the ordinary worker. [Profiling study](examples/E10_SolverProfiling/README.md)
+- This source checkout includes ten reproducible scientific studies, the offline result reader, visualisation tools and the registered native and Python tests. The examples describe their external dependencies, compact reference data and longer calculation requirements. [Example collection](examples/README.md) · [Validation](source/docs/validation.md)
+- Private Windows x86-64 researcher binaries use the frozen compiler policy. A normal Release source build uses the toolchain's Release defaults. The separate runtime-source companion is paired with the qualified binary archive. [Source builds](source/docs/reproducibility.md) · [Private access](docs/access-and-support.md) · [Runtime notices](THIRD_PARTY_NOTICES.md)
+
 ## 0.1.0 — 2026-09-23
 
 First public research-software release of NanoKMC, including the validated

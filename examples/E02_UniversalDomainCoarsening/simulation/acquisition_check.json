@@ -1,0 +1,88 @@
+{
+  "total_by_size": {
+    "all": {
+      "realizations": 12,
+      "observations": 236,
+      "original_bond_trials": 19988480000,
+      "eligible_proposals": 2256810576,
+      "accepted_exchanges": 733256972,
+      "saved_frame_bytes": 18972672,
+      "advance_seconds": 235.31768089999997,
+      "evolution_seconds": 235.32164799999998,
+      "process_seconds": 236.48412000003736,
+      "prepare_seconds": 2.9914300000527874,
+      "export_seconds": 0.1528806999558583,
+      "end_to_end_seconds": 239.62956700008363,
+      "outer_public_seconds": 241.61060559982434,
+      "generation_command_validation_seconds": 242.5092161000939
+    },
+    "L16": {
+      "realizations": 4,
+      "observations": 88,
+      "original_bond_trials": 1638400000,
+      "eligible_proposals": 185633345,
+      "accepted_exchanges": 60236009,
+      "saved_frame_bytes": 360448,
+      "advance_seconds": 14.4663192,
+      "evolution_seconds": 14.4665649,
+      "process_seconds": 14.734420499997213,
+      "prepare_seconds": 0.2681696000508964,
+      "export_seconds": 0.03730069997254759,
+      "end_to_end_seconds": 15.040220700087957,
+      "outer_public_seconds": 15.696355400024913,
+      "generation_command_validation_seconds": 15.77439310005866
+    },
+    "L32": {
+      "realizations": 4,
+      "observations": 88,
+      "original_bond_trials": 13107200000,
+      "eligible_proposals": 1217088819,
+      "accepted_exchanges": 435552753,
+      "saved_frame_bytes": 2883584,
+      "advance_seconds": 112.81537639999999,
+      "evolution_seconds": 112.81575240000001,
+      "process_seconds": 113.11508530005813,
+      "prepare_seconds": 0.4940464000683278,
+      "export_seconds": 0.07803070009686053,
+      "end_to_end_seconds": 113.68753980007023,
+      "outer_public_seconds": 114.35634219984058,
+      "generation_command_validation_seconds": 114.49690300005022
+    },
+    "L64": {
+      "realizations": 4,
+      "observations": 60,
+      "original_bond_trials": 5242880000,
+      "eligible_proposals": 854088412,
+      "accepted_exchanges": 237468210,
+      "saved_frame_bytes": 15728640,
+      "advance_seconds": 108.03598530000001,
+      "evolution_seconds": 108.0393307,
+      "process_seconds": 108.63461419998202,
+      "prepare_seconds": 2.229213999933563,
+      "export_seconds": 0.03754929988645017,
+      "end_to_end_seconds": 110.90180649992544,
+      "outer_public_seconds": 111.55790799995884,
+      "generation_command_validation_seconds": 112.23791999998502
+    }
+  },
+  "pilot_prefix_matches": [
+    {
+      "run": "L016_r01",
+      "matching_pilot_observations": 8,
+      "through_mcs": 100
+    },
+    {
+      "run": "L032_r01",
+      "matching_pilot_observations": 8,
+      "through_mcs": 100
+    },
+    {
+      "run": "L064_r01",
+      "matching_pilot_observations": 6,
+      "through_mcs": 30
+    }
+  ],
+  "installation_file_hashes_matched": 13,
+  "frames_checked": "Every frame: original attempts, observation coordinates, saved offsets, two equal species populations, undirected periodic SC unlike-bond recount and digest. Worker, method, model, input and frame hashes checked per run.",
+  "provenance_reconciliation": "Solver identity reported directly from native run.json system_id and evaluator; native timer fields transcribed from run.json. Complete raw outputs and wrapper command wall measurements retained."
+}

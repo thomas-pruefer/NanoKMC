@@ -1,0 +1,36 @@
+{
+  "L": 4,
+  "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+  "mode": "event-enabled bounded control",
+  "frames": 8,
+  "terminal_original_attempts": 6400,
+  "accepted_witnesses": 612,
+  "initial_unlike": 96,
+  "all_edges": 192,
+  "initial_delta_classes": [
+    -12,
+    -8,
+    -4,
+    0,
+    4,
+    8,
+    12,
+    16
+  ],
+  "accepted_delta_classes": [
+    -16,
+    -12,
+    -8,
+    -4,
+    0,
+    4,
+    8,
+    12,
+    16
+  ],
+  "one_attempt_move_probability": 0.3256002321209483,
+  "proposal_clock": "geometrically skipped blind lattice-bond trials",
+  "cached_vs_generic": "identical event trace, exact attempted times, counters and frames",
+  "frame_reconstruction": true,
+  "full_energy_change_and_detailed_balance": "pass"
+}

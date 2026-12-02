@@ -1,0 +1,9 @@
+schema = 1
+species = ["A", "B"]
+units = { energy = "model_energy" }
+lattice = { preset = "fcc", conventional_cells = [16, 16, 16], boundary = "periodic" }
+initial = { occupations = "sites.csv" }
+exchange = { neighbours = "first", allowed = "all_unlike" }
+law = { kind = "physical", pair_matrix = [[-0.5, 0.0], [0.0, -0.5]] }
+run = { method = "exact_class", clock = "mean_mcs", until = 30000, kBT = 1.0, seed = 1 }
+observe = { at = [0, 30000], fields = [] }

@@ -1,0 +1,9 @@
+schema=1
+species=["A","B"]
+units={energy="J"}
+lattice={preset="sc",primitive_cells=[@L@,@L@,@L@],boundary="periodic"}
+initial={occupations="sites.csv"}
+exchange={neighbours="first",allowed="all_unlike"}
+law={kind="physical",pair_matrix=[[-1.0,1.0],[1.0,-1.0]]}
+run={method="newman_barkema",variation="binary_nn",clock="exact_mcs",kBT=2.706,seed=@SEED@,until=@UNTIL@}
+observe={at=@TIMES@,fields=["occupations"]}

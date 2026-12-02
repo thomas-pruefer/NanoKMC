@@ -1,0 +1,9 @@
+schema=1
+species=["empty","bath","tracer"]
+units={energy="reduced",length="lattice spacing"}
+lattice={preset="custom",primitive_cells=[@N@,1,1],vectors=[[1,0,0]],boundary="periodic"}
+initial={occupations="sites.csv"}
+exchange={neighbours="first",allowed=[["bath","empty"],["tracer","empty"]]}
+law={kind="physical",bond_scale=0.0}
+run={method="newman_barkema",variation="generic",clock="exact_mcs",kBT=1.0,seed=@SEED@,until=@UNTIL@@EXTRA@}
+observe={at=[0],fields=["occupations"]}

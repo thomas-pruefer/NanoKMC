@@ -1,0 +1,77 @@
+{
+  "L016_r01": {
+    "site_count": 4096,
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "case_sha256": "c5feb8799b1ab65662825f4d363201599b4602f79a259dfbf04867d35f2cf9a5",
+    "sites_file_sha256": "87e0929d59cb41b799d69f092bdcfff4b77b30f14a1e9e997d0f7cd2a8f3c02f",
+    "kinetic_seed": 2216001,
+    "initial_seed": 1116001,
+    "occupations_sha256": "ec825ef8017aca80a60d2aad693e082cb515376cedbb8b90fc50870bdb87493b",
+    "frames": [
+      {
+        "mcs": 0,
+        "frame_sha256": "fe7a177e95dc01be039c99524868db71e7ff9cd7c040051a48b8bd1374790658",
+        "attempts": 0,
+        "accepted": 0,
+        "eligible_proposals": 0,
+        "unlike_bonds": 6132
+      },
+      {
+        "mcs": 1,
+        "frame_sha256": "1b57a8da377785c090a3ba5beddf99c33b3ab954d30ad5233bda0c3fb459f56f",
+        "attempts": 4096,
+        "accepted": 983,
+        "eligible_proposals": 1885,
+        "unlike_bonds": 5260
+      },
+      {
+        "mcs": 3,
+        "frame_sha256": "bc618d342d1e0b473e3379599dca79843d1e7b992b9320bd68fc69ec025a7330",
+        "attempts": 12288,
+        "accepted": 2330,
+        "eligible_proposals": 5185,
+        "unlike_bonds": 4864
+      },
+      {
+        "mcs": 10,
+        "frame_sha256": "d29b11f3831e0d3ac32dbe5569856774af86df348bbacbf0a5ae15fb0c76f6f6",
+        "attempts": 40960,
+        "accepted": 5895,
+        "eligible_proposals": 15908,
+        "unlike_bonds": 4414
+      },
+      {
+        "mcs": 20,
+        "frame_sha256": "dcc63c8621399952b92bebf797090e7d859993e002a2e29e6c74bccc473ecb58",
+        "attempts": 81920,
+        "accepted": 10148,
+        "eligible_proposals": 29764,
+        "unlike_bonds": 4014
+      },
+      {
+        "mcs": 30,
+        "frame_sha256": "8937f01542714aa332581ab3d7b907ce7e5922fb6d46054a665c0b4a1662b146",
+        "attempts": 122880,
+        "accepted": 13930,
+        "eligible_proposals": 42791,
+        "unlike_bonds": 3822
+      },
+      {
+        "mcs": 50,
+        "frame_sha256": "1affdd1fd631a2d4aaaf4831cdc64c762d7fe255eb743c0b98783e07a92f845f",
+        "attempts": 204800,
+        "accepted": 20573,
+        "eligible_proposals": 67106,
+        "unlike_bonds": 3502
+      },
+      {
+        "mcs": 100,
+        "frame_sha256": "7a9480f2c0f2572e8a87a9664e615ec0ccfbab0ec858416ee609e59f9231f0e9",
+        "attempts": 409600,
+        "accepted": 35231,
+        "eligible_proposals": 122246,
+        "unlike_bonds": 3150
+      }
+    ]
+  }
+}

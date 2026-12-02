@@ -1,0 +1,9 @@
+schema=1
+species=["A","B","C"]
+units={energy="reduced"}
+lattice={preset="sc",primitive_cells=[5,6,7],boundary="periodic"}
+initial={occupations="initial.csv"}
+exchange={neighbours="first",allowed=[["A","B"],["A","C"]]}
+run={method="newman_barkema",clock="exact_mcs",kBT=1.0,seed=1,until=6}
+observe={at=[0,1,6],fields=["occupations"]}
+law={kind="probability",layout="regular_positions_v1",stencil="stencil.dat",values="mobile.dat",temperature_independent=true}

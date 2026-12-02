@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.mpl-cache/
+.venv/
+/generated/
+/inputs/
+/runs/
+/output/
+/replay*/
+/research-data/
+*.u8
+sites.csv

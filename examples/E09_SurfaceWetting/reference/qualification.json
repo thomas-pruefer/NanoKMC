@@ -1,0 +1,25 @@
+{
+  "native_and_independent": {
+    "local_checks": {
+      "wall": 252,
+      "bulk": 812,
+      "lid": 164,
+      "lateral seam": 119
+    },
+    "synthetic_angles": [
+      40.27855232742884,
+      74.96513139227403,
+      105.05221126370958,
+      140.01803632868246
+    ],
+    "pocket_fraction": 0.3416666666666666,
+    "expected": 0.3318122278318339,
+    "block_se": 0.007773463261565273
+  },
+  "resource_pilot": {
+    "sampled_summed_working_set_bytes": 61759488,
+    "wall_s": 1.05582690006122,
+    "exit_code": 0
+  },
+  "ordinary_worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6"
+}

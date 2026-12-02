@@ -1,0 +1,3026 @@
+{
+  "r10_B010_s01": {
+    "spec": {
+      "id": "r10_B010_s01",
+      "group": "r10_B010",
+      "cells": 5,
+      "B": 10,
+      "V": 1,
+      "ratio": 10,
+      "replica": 1,
+      "initial_seed": 430000,
+      "seed": 740000,
+      "mcs": 277611
+    },
+    "inputs": {
+      "case.toml": "240b1e4888b42257f869d048e85d681613fe9cb0cb1757c4224b9df80c143f8b",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "bbb72a679af1e192f43cf8a3b2ba37424e6f2e111d8512caf2cc70bcfa36d701",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "9265cdc9ae7456525c8980cb0e3272038a654230d60315244ba00370e439cc32",
+      "occupations.u8": "d65df26f7df79b007c5faf7cbb1059f73e23ac2a82684b88693578e7a25d6471"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65804,
+    "selected": 555752,
+    "attempts": 138805500
+  },
+  "r10_B010_s02": {
+    "spec": {
+      "id": "r10_B010_s02",
+      "group": "r10_B010",
+      "cells": 5,
+      "B": 10,
+      "V": 1,
+      "ratio": 10,
+      "replica": 2,
+      "initial_seed": 430001,
+      "seed": 740001,
+      "mcs": 277611
+    },
+    "inputs": {
+      "case.toml": "cee0fd4e4a8fcb8c9b03079d0ddf94fcf9cfdbaf03ef0a2eb50aab5ec3a793eb",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "cfc700c16e16a9113bb2c1860545b0f7295c1d4bc2566ae04f075612cfa7dfe5",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "19305e8a834f7dd40c409ea6ceca93044bb248549ffd1c698a381c45ccb33b96",
+      "occupations.u8": "18d3c6e2da545f9cbfb33e0b8444fb645b14c257db064f98eef6ff627a89190f"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65716,
+    "selected": 555203,
+    "attempts": 138805500
+  },
+  "r10_B010_s03": {
+    "spec": {
+      "id": "r10_B010_s03",
+      "group": "r10_B010",
+      "cells": 5,
+      "B": 10,
+      "V": 1,
+      "ratio": 10,
+      "replica": 3,
+      "initial_seed": 430002,
+      "seed": 740002,
+      "mcs": 277611
+    },
+    "inputs": {
+      "case.toml": "f28dd0847fbf79d720a8f2783cde9cd03d2bbc92583ec1f309812d8b468eb61b",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "cb51566c4d652befc3ea28ec24657d536191886451450d5a12c3af61b5612c1e",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "7118375c16da0b4a96d8fb22ea5ef9431f84c6397edec2af0eb27f5627798a7d",
+      "occupations.u8": "39b0bd3d9df4c347663ae97ac46140e8d3479ba495918870e17990f735eeaa08"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65917,
+    "selected": 555079,
+    "attempts": 138805500
+  },
+  "r10_B010_s04": {
+    "spec": {
+      "id": "r10_B010_s04",
+      "group": "r10_B010",
+      "cells": 5,
+      "B": 10,
+      "V": 1,
+      "ratio": 10,
+      "replica": 4,
+      "initial_seed": 430003,
+      "seed": 740003,
+      "mcs": 277611
+    },
+    "inputs": {
+      "case.toml": "93a15e22194858314d23cb8cebdc99be4aab521711935aadcfad175fa9a558f8",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "801bfb4ba7f46bba6a428faeb3cb398d6fa6f30096e6b90ef761ed05f9c2cb05",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "62cb45e2a689a1a9d81fcb6f777f1ffe58ed6d8322adb1faaac01bd14edeb9cf",
+      "occupations.u8": "5b25a8a56a9df0872541ab546014de288e6388cdb1c100329de7d200f3f4dc11"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65743,
+    "selected": 555960,
+    "attempts": 138805500
+  },
+  "r10_B010_s05": {
+    "spec": {
+      "id": "r10_B010_s05",
+      "group": "r10_B010",
+      "cells": 5,
+      "B": 10,
+      "V": 1,
+      "ratio": 10,
+      "replica": 5,
+      "initial_seed": 430004,
+      "seed": 740004,
+      "mcs": 277611
+    },
+    "inputs": {
+      "case.toml": "c65cedcd50e5d6d70e874538da45ec660032e52aca1af5b7325e7a557b915910",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "36d07f98771e02b77c8f61cdb6a5f597f02bd0dd69787f0d56993800836bdd63",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "a59c080afd79f1d1554d33e4444a9a8b8fbea8cd1078d431e5bdb58c17dea555",
+      "occupations.u8": "d5a4a175970ef8f5a8b6d00a7c401f873495a6b9c7036bd6a18bb19f6d4c0f16"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65431,
+    "selected": 555201,
+    "attempts": 138805500
+  },
+  "r10_B010_s06": {
+    "spec": {
+      "id": "r10_B010_s06",
+      "group": "r10_B010",
+      "cells": 5,
+      "B": 10,
+      "V": 1,
+      "ratio": 10,
+      "replica": 6,
+      "initial_seed": 430005,
+      "seed": 740005,
+      "mcs": 277611
+    },
+    "inputs": {
+      "case.toml": "e4b99433d89dcc60484e1cf0b4cd55e34823dde74cefeaef2fd5079390a92beb",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "eba89207997763487591ab5f39749ae43c45b97b29a9dcafd09740b735bcd618",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "a07d6ffc18dc291d0094d9988e611f45143d37405504aa0d5916f33d232d530b",
+      "occupations.u8": "e509f99ef20f1e98c6abed4ab9cd0ba20e05c7c89441b297f23ea0cdadb9396b"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65307,
+    "selected": 555059,
+    "attempts": 138805500
+  },
+  "r10_B025_s01": {
+    "spec": {
+      "id": "r10_B025_s01",
+      "group": "r10_B025",
+      "cells": 5,
+      "B": 25,
+      "V": 1,
+      "ratio": 10,
+      "replica": 1,
+      "initial_seed": 430600,
+      "seed": 740600,
+      "mcs": 225846
+    },
+    "inputs": {
+      "case.toml": "831c0dc5e63d4342dd41d06e3d1f40aad889c86847f889057f4603e8d9d59351",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "cddd290eaf40b5030f53b833b7367252ddcb4be1f49118ac6ff012e97db1aca6",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "aa4bd6a71a8db67b2fe67636d08f7dc1cd105db008ff70b328bcd5760fbd0e99",
+      "occupations.u8": "97204635dd54ed7562f69adbc4b6baf2a825d6bd7467967e69db7724a2ce2974"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65527,
+    "selected": 451938,
+    "attempts": 112923000
+  },
+  "r10_B025_s02": {
+    "spec": {
+      "id": "r10_B025_s02",
+      "group": "r10_B025",
+      "cells": 5,
+      "B": 25,
+      "V": 1,
+      "ratio": 10,
+      "replica": 2,
+      "initial_seed": 430601,
+      "seed": 740601,
+      "mcs": 225846
+    },
+    "inputs": {
+      "case.toml": "6238867b39a09a79818d2dfbfd7f42c0cdd77a4e6e70df39dbe2e49f6e976009",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "5004c7210e1661484ccdcbce6991bbab6726fa5c9101ccfa8156ad8157dacaf6",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "ac27a6d4a4b69fa51bc3ea033e861912b8c7b8c4da165df16f27a01134163416",
+      "occupations.u8": "35df6fc1c071be4c92a5993f1b7ca59018b32fa6fb8da8d2ee6f76941fbf3de5"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65506,
+    "selected": 453011,
+    "attempts": 112923000
+  },
+  "r10_B025_s03": {
+    "spec": {
+      "id": "r10_B025_s03",
+      "group": "r10_B025",
+      "cells": 5,
+      "B": 25,
+      "V": 1,
+      "ratio": 10,
+      "replica": 3,
+      "initial_seed": 430602,
+      "seed": 740602,
+      "mcs": 225846
+    },
+    "inputs": {
+      "case.toml": "1e2375a406fb20e77fbeb42c07fdc97571455ed6231283d4f3129bad9be9300f",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "8e28bb054d4feb6b5432d4e701b875703f9437dae8565ab393dfbd9f87d57c92",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "79f478227da0e388a1b0b488b1ec24cce335c9b268f18675c997970e5046edb9",
+      "occupations.u8": "0fec758d674998061f9dfdd847a2444e159b20e03dddc8b4752cb2f3f153ec3e"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65573,
+    "selected": 451181,
+    "attempts": 112923000
+  },
+  "r10_B025_s04": {
+    "spec": {
+      "id": "r10_B025_s04",
+      "group": "r10_B025",
+      "cells": 5,
+      "B": 25,
+      "V": 1,
+      "ratio": 10,
+      "replica": 4,
+      "initial_seed": 430603,
+      "seed": 740603,
+      "mcs": 225846
+    },
+    "inputs": {
+      "case.toml": "77ee7f38c45aa071545245eb16c1006274041443b2236a424e88e4027d7f383e",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "9f44cc5d6b639dfe1c1a767ab6bb0a5e65e5988647eca15096a2942d2c0cbcb5",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "837670f24752974f538c98ef492306073b607a223257d2ebe74073953f9f63d2",
+      "occupations.u8": "746fdfcfa962501b83a067fa7a5d7695f8dd28def1cc74e743b4e16b36c01a09"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65151,
+    "selected": 451341,
+    "attempts": 112923000
+  },
+  "r10_B025_s05": {
+    "spec": {
+      "id": "r10_B025_s05",
+      "group": "r10_B025",
+      "cells": 5,
+      "B": 25,
+      "V": 1,
+      "ratio": 10,
+      "replica": 5,
+      "initial_seed": 430604,
+      "seed": 740604,
+      "mcs": 225846
+    },
+    "inputs": {
+      "case.toml": "7a32fc5e405dfdc181eaa0465eeba94d03e531d5ce684548d106ddd61e1e4186",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "10266e5055ccd83efabb273ef426bc6f29b2e1c3916e660b5914e57c0831e884",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "6230c17b1c5e6838457e3a7038baea5d84515ac458a94ebebeb521cd6aa2478d",
+      "occupations.u8": "71c0c3da2ac42871bfde7e4d59392a0e88ac911c03f1fcc12f2c943fd57decf7"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 66044,
+    "selected": 452508,
+    "attempts": 112923000
+  },
+  "r10_B025_s06": {
+    "spec": {
+      "id": "r10_B025_s06",
+      "group": "r10_B025",
+      "cells": 5,
+      "B": 25,
+      "V": 1,
+      "ratio": 10,
+      "replica": 6,
+      "initial_seed": 430605,
+      "seed": 740605,
+      "mcs": 225846
+    },
+    "inputs": {
+      "case.toml": "eec311d5df6168f24322f96fe7a3f4dd9bfa798874c9a53de326410e9d766170",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "3dc0c9d0bf3ca70cc022eaf4c085e61396e6a469592f64f8ddc7522540f6fec0",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "b910d287c83db6f95147d8bc064f07a9fcb9b0b139c43da89baa64e2c0be1d73",
+      "occupations.u8": "252b891566870639d63d1796864d69851b870e1d3e6ae2bd2aea7979e31fb505"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 66095,
+    "selected": 453244,
+    "attempts": 112923000
+  },
+  "r10_B050_s01": {
+    "spec": {
+      "id": "r10_B050_s01",
+      "group": "r10_B050",
+      "cells": 5,
+      "B": 50,
+      "V": 1,
+      "ratio": 10,
+      "replica": 1,
+      "initial_seed": 431200,
+      "seed": 741200,
+      "mcs": 172300
+    },
+    "inputs": {
+      "case.toml": "9d8887f6c6e4e38b4d0c81ebccf97bab6b2750351fe22eb57f93c490f62d4837",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "37b498a7d890f9cef4278b093930e45463e081c89b938a2609e831156a896b0b",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "90cd914cb53295f7bd4ae8d1ef912ed4651d7f83cae8ef042d7e8e7baacb0877",
+      "occupations.u8": "1efc412cccac3e8f0568a72cba216eeb3c067f6f43c658f9993970503ce7cb6a"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 66135,
+    "selected": 345097,
+    "attempts": 86150000
+  },
+  "r10_B050_s02": {
+    "spec": {
+      "id": "r10_B050_s02",
+      "group": "r10_B050",
+      "cells": 5,
+      "B": 50,
+      "V": 1,
+      "ratio": 10,
+      "replica": 2,
+      "initial_seed": 431201,
+      "seed": 741201,
+      "mcs": 172300
+    },
+    "inputs": {
+      "case.toml": "5c590d22e3b0b118163a610a8f171304afe00ffda09fd74fa4632bc505fa18d6",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "8f089d4a49c1cb3f72382f46a33768f6e5c3e083fa76450163e8d8fc67f635a1",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "46c5bfc9dc2cbebfdd4c4b5e8934482462c903d40e42489b718e3559713c226d",
+      "occupations.u8": "7bec74e599baa2275090e60f86eabbc3f96bf529004bd9e651d4a665447d3861"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65851,
+    "selected": 345090,
+    "attempts": 86150000
+  },
+  "r10_B050_s03": {
+    "spec": {
+      "id": "r10_B050_s03",
+      "group": "r10_B050",
+      "cells": 5,
+      "B": 50,
+      "V": 1,
+      "ratio": 10,
+      "replica": 3,
+      "initial_seed": 431202,
+      "seed": 741202,
+      "mcs": 172300
+    },
+    "inputs": {
+      "case.toml": "280b183fd58cee7101b0c964af8f8f900b4bfde56c822c47dcc43e7903107c12",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "4231a2091116475a418d746b687a3cfc5f445f78149932250c4c38db5fc3259d",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "73491806e633a00867abae97b73b66b188c01203a8624c0d65c6abd1c07a2832",
+      "occupations.u8": "f95d40e74138c26649912e4fa6a6c8c881eb9a347958accfa73c7581e66f7ea1"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 64659,
+    "selected": 345106,
+    "attempts": 86150000
+  },
+  "r10_B050_s04": {
+    "spec": {
+      "id": "r10_B050_s04",
+      "group": "r10_B050",
+      "cells": 5,
+      "B": 50,
+      "V": 1,
+      "ratio": 10,
+      "replica": 4,
+      "initial_seed": 431203,
+      "seed": 741203,
+      "mcs": 172300
+    },
+    "inputs": {
+      "case.toml": "a96a52e76d0bd06eb421878a94afa46a58f6331d9e1c70e6de2caa58a37264b1",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "02630df89b8e0e0df6d136aa3a76b5a054cd9d8a3e69c1f1665d3144a6c8997d",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "d1e37e527ffc3f1c7fcb72e13815bd19a8cc6dcc5d0bafcb3418f6029a4b5dbc",
+      "occupations.u8": "fe254ac0aa47281b8719a36813c871afa25571812a1a9cb5a934434f62ecb742"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 66093,
+    "selected": 345421,
+    "attempts": 86150000
+  },
+  "r10_B050_s05": {
+    "spec": {
+      "id": "r10_B050_s05",
+      "group": "r10_B050",
+      "cells": 5,
+      "B": 50,
+      "V": 1,
+      "ratio": 10,
+      "replica": 5,
+      "initial_seed": 431204,
+      "seed": 741204,
+      "mcs": 172300
+    },
+    "inputs": {
+      "case.toml": "dcf84f31b3004418b22544056a761a1262870d13c2dcbbeb9a8b56df6c28309a",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "70f68f1eabae9333176ee8c5697bc4b657ed9a50d9af919501c41e841b7482c0",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "8fb6da0885b13c75d4add36992dcf9857b59b18aa5a42cb1d0b7a67b5cda84af",
+      "occupations.u8": "a84e1a226338fa3d06a6951bec920f5cdc8198b44b813d3822981a6a25907efa"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65631,
+    "selected": 343968,
+    "attempts": 86150000
+  },
+  "r10_B050_s06": {
+    "spec": {
+      "id": "r10_B050_s06",
+      "group": "r10_B050",
+      "cells": 5,
+      "B": 50,
+      "V": 1,
+      "ratio": 10,
+      "replica": 6,
+      "initial_seed": 431205,
+      "seed": 741205,
+      "mcs": 172300
+    },
+    "inputs": {
+      "case.toml": "6af1d31e94824882c4eabd26e896e3777f39da09604635939d3fdf9c8f580a66",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "30382c5ea1185234d845689e760a4a9e1bd9ddb0a6fead8208d74c16c6560d95",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "a15b430f514d038951a6e9b89d989867718db20c23d9ebd5e2012e0936f95f53",
+      "occupations.u8": "bdfb25d9cbd91143de40e0b3dbed8be9159df948143c892ac57c46cfe920490d"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65829,
+    "selected": 345435,
+    "attempts": 86150000
+  },
+  "r10_B100_s01": {
+    "spec": {
+      "id": "r10_B100_s01",
+      "group": "r10_B100",
+      "cells": 5,
+      "B": 100,
+      "V": 1,
+      "ratio": 10,
+      "replica": 1,
+      "initial_seed": 431800,
+      "seed": 741800,
+      "mcs": 116878
+    },
+    "inputs": {
+      "case.toml": "36753da8c53d17cd5c0a6c2618e9d224d56cf156c70438878dcc6ea8425cdb26",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "9764b61cc2d2771a5335d2d1432fc79a85c5b89e29c5224f6c2f9a48dfb62e9a",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "ea67087427eaacb74a2935f3a99890037f45a3f930d8228015d2c767c6f208af",
+      "occupations.u8": "ce71f3d98789790214b946729ea469cc9c2fe07fc9e425904993879c0097bf2c"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 64840,
+    "selected": 233028,
+    "attempts": 58439000
+  },
+  "r10_B100_s02": {
+    "spec": {
+      "id": "r10_B100_s02",
+      "group": "r10_B100",
+      "cells": 5,
+      "B": 100,
+      "V": 1,
+      "ratio": 10,
+      "replica": 2,
+      "initial_seed": 431801,
+      "seed": 741801,
+      "mcs": 116878
+    },
+    "inputs": {
+      "case.toml": "68af663b44725bb1812a1e43e4771c2e8c9a0b19bc8dd095321bb625e8648014",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "5b575c2d25fda45d89bbdb52dd32243b07682052e6040458054466a212adccc0",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "143c5e48fdf58a42174bbc5a96ca526c68e0757faee5721108a6fcc9468b0f4b",
+      "occupations.u8": "04b2009994002ee346da1f1c99c901bc8ce154d6236166fa052ce36a277aeacd"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65713,
+    "selected": 233411,
+    "attempts": 58439000
+  },
+  "r10_B100_s03": {
+    "spec": {
+      "id": "r10_B100_s03",
+      "group": "r10_B100",
+      "cells": 5,
+      "B": 100,
+      "V": 1,
+      "ratio": 10,
+      "replica": 3,
+      "initial_seed": 431802,
+      "seed": 741802,
+      "mcs": 116878
+    },
+    "inputs": {
+      "case.toml": "53e986fdee7d8d3439d1161b6534cfc95fb9e86f4f8697c31fcc79aca80f2998",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "4339782d0f11a3ac03410074a21e1a24ec3bcb2e0f1ae46a886bc39bb9419cfc",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "5b417080c64b44a5207f854cfe7606d1c64b8eb60f3b4f9ca4327337b1144ab2",
+      "occupations.u8": "e75d9fc56e6eb4e54a1910c009408eeb9982dcc568a171971db0eac103970efa"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65583,
+    "selected": 233486,
+    "attempts": 58439000
+  },
+  "r10_B100_s04": {
+    "spec": {
+      "id": "r10_B100_s04",
+      "group": "r10_B100",
+      "cells": 5,
+      "B": 100,
+      "V": 1,
+      "ratio": 10,
+      "replica": 4,
+      "initial_seed": 431803,
+      "seed": 741803,
+      "mcs": 116878
+    },
+    "inputs": {
+      "case.toml": "8b478847410913763f81693228cf327209a2176b9f3eb11934fab6db5d6e66fb",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "3e08ac89fe850ef596f2e3193737f9f7e3eb3c3ab8e31115f9c2b2a0fe40fd53",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "b2a2560a9ffc04e8ce32faefc21ff200fca51864113a7dad553ce0917ee49bd9",
+      "occupations.u8": "bcb26355b517fe70b1b9d02513df70de21525a2aac3eea50415d8c00e68307e9"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65756,
+    "selected": 233150,
+    "attempts": 58439000
+  },
+  "r10_B100_s05": {
+    "spec": {
+      "id": "r10_B100_s05",
+      "group": "r10_B100",
+      "cells": 5,
+      "B": 100,
+      "V": 1,
+      "ratio": 10,
+      "replica": 5,
+      "initial_seed": 431804,
+      "seed": 741804,
+      "mcs": 116878
+    },
+    "inputs": {
+      "case.toml": "40a7aa47835d38ffe02a60b799a7d06ead294760bbc74c8f4aac9656f6ac0f35",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "d80486d6d595e1b214fc64cad32c02343c4277ee12fdf1e9520317066e817885",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "c546ab7d5057a2c940d0351d8aa0c58db2055ff854eb4ed3fb547d1aacf5fa56",
+      "occupations.u8": "b723d1bac00a089127474b5de81571d5e062fe51a2b239501ab9718e5fc4c6df"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65492,
+    "selected": 234047,
+    "attempts": 58439000
+  },
+  "r10_B100_s06": {
+    "spec": {
+      "id": "r10_B100_s06",
+      "group": "r10_B100",
+      "cells": 5,
+      "B": 100,
+      "V": 1,
+      "ratio": 10,
+      "replica": 6,
+      "initial_seed": 431805,
+      "seed": 741805,
+      "mcs": 116878
+    },
+    "inputs": {
+      "case.toml": "77a464b22cd373b0e82187e133e0a11d203b4f72aa096312d21f313467cc71e5",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "501fefcbe6e2d4a599f962ed39481cd398d77a3066a30f315daa82aa5bf9d668",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "15309e55e4cf59f1f580a7af69b01447a5bb2db67f776b1d9bed8ba26ff40c3a",
+      "occupations.u8": "b35d7396e8e113063df57cdb1475a5e1d3f41ebd304d5b8f23b9697ba458f64b"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65398,
+    "selected": 233548,
+    "attempts": 58439000
+  },
+  "r10_B200_s01": {
+    "spec": {
+      "id": "r10_B200_s01",
+      "group": "r10_B200",
+      "cells": 5,
+      "B": 200,
+      "V": 1,
+      "ratio": 10,
+      "replica": 1,
+      "initial_seed": 432400,
+      "seed": 742400,
+      "mcs": 71124
+    },
+    "inputs": {
+      "case.toml": "94187ffaf4275e97fddfcec160e0624a4ec9ac9546beee59cdf9fb20f4d8cc23",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "9a0b634646fda673ed6c465517c93fe06e32d8fe505170a0777518e459e2f09e",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "6ac8054a63c00e1175a2baea0ba64546a51e718f7e007cab462360e797a4b14b",
+      "occupations.u8": "5f7be8574af33b5606c853893277e80d283c1d9efcedd9e174be28e29d84d968"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65089,
+    "selected": 142237,
+    "attempts": 35562000
+  },
+  "r10_B200_s02": {
+    "spec": {
+      "id": "r10_B200_s02",
+      "group": "r10_B200",
+      "cells": 5,
+      "B": 200,
+      "V": 1,
+      "ratio": 10,
+      "replica": 2,
+      "initial_seed": 432401,
+      "seed": 742401,
+      "mcs": 71124
+    },
+    "inputs": {
+      "case.toml": "e25f057fe83598bfb00510d814ffc84a705dd595191aac709ba4a65f0fd980cb",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "efad411bcfa19a230c2e2bcb15c13f519c79302b61cb633bf7174dcf0d4fc4f3",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "8906ddadcd3da8123b7acadeec0a0e81c480abf7693bd9cb1752e67ca6fc385d",
+      "occupations.u8": "0696c367c41c79ec65b6eb3a39c846b1aadddc8de04f2e8cebf732d400b6ab2f"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 66035,
+    "selected": 142941,
+    "attempts": 35562000
+  },
+  "r10_B200_s03": {
+    "spec": {
+      "id": "r10_B200_s03",
+      "group": "r10_B200",
+      "cells": 5,
+      "B": 200,
+      "V": 1,
+      "ratio": 10,
+      "replica": 3,
+      "initial_seed": 432402,
+      "seed": 742402,
+      "mcs": 71124
+    },
+    "inputs": {
+      "case.toml": "f5e0751a55e4f4b6256ebd6dab8e5dab2a747dae5f6f42797fa95f5b3eabf929",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "5bfbb9869bbb92f4c17371db038de1f554a04854710c291e7791914ba95a7d2b",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "50479546663f652225d360a9f6d1fbf2b6034852b21cec101114040226b9ed2f",
+      "occupations.u8": "dcaabdb03caa470b1424f226e8464d799de9b64ca112cb7f338e7ef1fee90c5c"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65267,
+    "selected": 142021,
+    "attempts": 35562000
+  },
+  "r10_B200_s04": {
+    "spec": {
+      "id": "r10_B200_s04",
+      "group": "r10_B200",
+      "cells": 5,
+      "B": 200,
+      "V": 1,
+      "ratio": 10,
+      "replica": 4,
+      "initial_seed": 432403,
+      "seed": 742403,
+      "mcs": 71124
+    },
+    "inputs": {
+      "case.toml": "86dcb1b7d923886565c636e57b48960dfec7aad3e1ddec2968c13fdef12ceb80",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "9bdd571a35225eb4e5970bbf73c22a32018c283d4d25b06b487ca239dce95f32",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "cc58bf5b7418602cc6b00a787129b4689befae58c3d1400ea7e766724c5cda56",
+      "occupations.u8": "5a2a0968a569fde83149bea1b3332414c1a213f18194c5fb26df94c914e50dac"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65953,
+    "selected": 142773,
+    "attempts": 35562000
+  },
+  "r10_B200_s05": {
+    "spec": {
+      "id": "r10_B200_s05",
+      "group": "r10_B200",
+      "cells": 5,
+      "B": 200,
+      "V": 1,
+      "ratio": 10,
+      "replica": 5,
+      "initial_seed": 432404,
+      "seed": 742404,
+      "mcs": 71124
+    },
+    "inputs": {
+      "case.toml": "c94738a7918c9ffde9adfc777316513655190d0fe03a1d99c9df1c3999ee936d",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "f992a4c154f3968ab2a673a3091b23f43c7aea11bb483c7c0363f903899fe4b6",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "c3976e6b90dbc3c1279724d7ddfe141c19ba21e8030138326d1e33e82ea01bc4",
+      "occupations.u8": "7d040b5007d5f4022dfdd7fb705f33cf697bf74166fb1d7462ff93ba40d849e3"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65325,
+    "selected": 142190,
+    "attempts": 35562000
+  },
+  "r10_B200_s06": {
+    "spec": {
+      "id": "r10_B200_s06",
+      "group": "r10_B200",
+      "cells": 5,
+      "B": 200,
+      "V": 1,
+      "ratio": 10,
+      "replica": 6,
+      "initial_seed": 432405,
+      "seed": 742405,
+      "mcs": 71124
+    },
+    "inputs": {
+      "case.toml": "69c9b3a16919504c6fb0badb6290dfe4a815ea206ee2eb3115e080750e7c99ad",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "a9e6ba062f682cccfdf0bf5a4c271eda10d54e2fdddedeeb946ba083118eb422",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "1c88562812767e98057d004a5b3f2dbd88e8820964c1f8c2feaf398ea615a636",
+      "occupations.u8": "c9963de711b42557db009a025d5c5c2892fc261ceb8082059a20142801ee07e4"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 66187,
+    "selected": 142703,
+    "attempts": 35562000
+  },
+  "r10_B350_s01": {
+    "spec": {
+      "id": "r10_B350_s01",
+      "group": "r10_B350",
+      "cells": 5,
+      "B": 350,
+      "V": 1,
+      "ratio": 10,
+      "replica": 1,
+      "initial_seed": 433000,
+      "seed": 743000,
+      "mcs": 44811
+    },
+    "inputs": {
+      "case.toml": "3be3a5543fbcbf1cd5cdc44cbae5332ecd978eb910ad2bef6725ab238b885326",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "5aed96135217a830646c6f1ac94975b4be316ba0242336c5791f2d26d94148ca",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "4dc63a98057ce4808d648ca89bece3e64ab50f99869830e28ce291268508b016",
+      "occupations.u8": "2bc67a273e551ec33d5fd76094ac758e72ee295295afd5f02b25c77e3ebfeff1"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65155,
+    "selected": 89491,
+    "attempts": 22405500
+  },
+  "r10_B350_s02": {
+    "spec": {
+      "id": "r10_B350_s02",
+      "group": "r10_B350",
+      "cells": 5,
+      "B": 350,
+      "V": 1,
+      "ratio": 10,
+      "replica": 2,
+      "initial_seed": 433001,
+      "seed": 743001,
+      "mcs": 44811
+    },
+    "inputs": {
+      "case.toml": "9be4d8a54e02ed222999bfb12be612debedb1cae2ff4697ee0b7e3886ce0d3c2",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "38a006030978d09daff1ba7195379e54a516d74a3aa06ce7fbfdc01cc5aa2704",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "80a95a282eaf55fbbcafb11d13592de33b0a70c35e1df3a1a9918d206eff0df8",
+      "occupations.u8": "696eb81391442fdbd29adb76744631b2d34ae96aa88a52ae35aee4ecf36491c1"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65719,
+    "selected": 89787,
+    "attempts": 22405500
+  },
+  "r10_B350_s03": {
+    "spec": {
+      "id": "r10_B350_s03",
+      "group": "r10_B350",
+      "cells": 5,
+      "B": 350,
+      "V": 1,
+      "ratio": 10,
+      "replica": 3,
+      "initial_seed": 433002,
+      "seed": 743002,
+      "mcs": 44811
+    },
+    "inputs": {
+      "case.toml": "908b519edb90430697521ec32ad9374cb644dbdf8abb05eae8fdbb5c2f591959",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "f865d39ddc176842a890eb1f4c1c31e6dadab85f0fedd8e2532a1f954b798ec7",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "b558b36c535a470307463a06c6c0fd9156d2bb714952c1023edb2142cea2d380",
+      "occupations.u8": "9cb17f40976d68a00ed3ab1524ebc516b77f04a598b30896eb29fc561c3c0a3d"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 66005,
+    "selected": 89899,
+    "attempts": 22405500
+  },
+  "r10_B350_s04": {
+    "spec": {
+      "id": "r10_B350_s04",
+      "group": "r10_B350",
+      "cells": 5,
+      "B": 350,
+      "V": 1,
+      "ratio": 10,
+      "replica": 4,
+      "initial_seed": 433003,
+      "seed": 743003,
+      "mcs": 44811
+    },
+    "inputs": {
+      "case.toml": "474d3cb12b4308b538ef2e0e389b5d798ed40c8b7b0c627e00dbf5d6689a70eb",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "7cdaa8eb8da79196c05bc02eb2319d1731638b308a63ede56dc19b479167cf78",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "fb08d0c2dcb197ff576330be9ee282812ca33d023fdea51d2ccb929ccc045a3e",
+      "occupations.u8": "c38a1e7ca33d31f1bfad7a77f2c3965d40038a2c9f14c3070a53e4b7cecf0df2"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65016,
+    "selected": 89115,
+    "attempts": 22405500
+  },
+  "r10_B350_s05": {
+    "spec": {
+      "id": "r10_B350_s05",
+      "group": "r10_B350",
+      "cells": 5,
+      "B": 350,
+      "V": 1,
+      "ratio": 10,
+      "replica": 5,
+      "initial_seed": 433004,
+      "seed": 743004,
+      "mcs": 44811
+    },
+    "inputs": {
+      "case.toml": "242b3efa9cbd6b63c085282b8221312960355ba5b0b9faa0d4dec695fa574777",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "8aa1df5104bbd546c628adccf34255aa5d2f239ebbd9f6dd0354333aad8744f1",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "818523b8ba4c2cd9c0fdf74325319e135a6047fcf64e249f4c84e7ebce25a271",
+      "occupations.u8": "c1c2046a643637c422bc84fe0e2105d332ff1f082f1518b3aed40f155278198c"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 66097,
+    "selected": 89993,
+    "attempts": 22405500
+  },
+  "r10_B350_s06": {
+    "spec": {
+      "id": "r10_B350_s06",
+      "group": "r10_B350",
+      "cells": 5,
+      "B": 350,
+      "V": 1,
+      "ratio": 10,
+      "replica": 6,
+      "initial_seed": 433005,
+      "seed": 743005,
+      "mcs": 44811
+    },
+    "inputs": {
+      "case.toml": "1ada3111dbfb282db011e46672819cda5c1220c5ad472db8369d2e17981bd0d1",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "14207c85299d2aff17237bdf2bf988f2e27a62b51556d964d78e065b5fad3cb6",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "880b1cc268dab26019eda8d68045d727c601ec156ccd27608319a9988c980ec5",
+      "occupations.u8": "9c5d7f09ddbabd4cbc51aee2b640c5fba70f57d12f466b3728a4656c471db87b"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65386,
+    "selected": 89919,
+    "attempts": 22405500
+  },
+  "r10_B450_s01": {
+    "spec": {
+      "id": "r10_B450_s01",
+      "group": "r10_B450",
+      "cells": 5,
+      "B": 450,
+      "V": 1,
+      "ratio": 10,
+      "replica": 1,
+      "initial_seed": 433600,
+      "seed": 743600,
+      "mcs": 35945
+    },
+    "inputs": {
+      "case.toml": "ccbc8b14cc5e3e8d1624c2a550b5f51e1fd755548af88a96aae84b4bcc95e5b7",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "9013ed4220d09df857a69645b02e0fb5cc053e42b5f1036073148229dc67af85",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "fcc71f591abb21585e56efe686bec2f764a11ea0f0d65c9b498104c10e3afcd0",
+      "occupations.u8": "dd643e9cef8cfd58be6f9d6add107bd726c1c55305ac3400f32ebbd976ba03dc"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65770,
+    "selected": 72157,
+    "attempts": 17972500
+  },
+  "r10_B450_s02": {
+    "spec": {
+      "id": "r10_B450_s02",
+      "group": "r10_B450",
+      "cells": 5,
+      "B": 450,
+      "V": 1,
+      "ratio": 10,
+      "replica": 2,
+      "initial_seed": 433601,
+      "seed": 743601,
+      "mcs": 35945
+    },
+    "inputs": {
+      "case.toml": "8e264854e017b28cc7d54207d9218ee1462843cc52695698f54eecde8cf531cd",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "414cec3abf34897f8b308dca8d15fe7bf15ed68897fafa52825d86e0ada8dcc0",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "e4669577176636655d055eaeb2ee68f15f413f4c2161e0e0d5f3b094e3811fee",
+      "occupations.u8": "d1229840e8ebf8b36c7d40cd9645427e3ec6971c726b6149ed94a7c9372c1df8"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 66054,
+    "selected": 72437,
+    "attempts": 17972500
+  },
+  "r10_B450_s03": {
+    "spec": {
+      "id": "r10_B450_s03",
+      "group": "r10_B450",
+      "cells": 5,
+      "B": 450,
+      "V": 1,
+      "ratio": 10,
+      "replica": 3,
+      "initial_seed": 433602,
+      "seed": 743602,
+      "mcs": 35945
+    },
+    "inputs": {
+      "case.toml": "bb3638efbe1c46ff1980fd64771a695ad6e2b55d59035f507c68f5cb00eeffa8",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "2827907d7ea5228c14471035698b9f97faf4e708f7ffb7af55d0f2575f858b7b",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "dd97d4e2f42fb1fa042469ac0601286fe6b8fc273ffd12cc6070e411ca852c03",
+      "occupations.u8": "651ecb5726a2d916c44eaa60635ab6697096527d9c18eb8991e1dd2ad70f0049"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65521,
+    "selected": 71870,
+    "attempts": 17972500
+  },
+  "r10_B450_s04": {
+    "spec": {
+      "id": "r10_B450_s04",
+      "group": "r10_B450",
+      "cells": 5,
+      "B": 450,
+      "V": 1,
+      "ratio": 10,
+      "replica": 4,
+      "initial_seed": 433603,
+      "seed": 743603,
+      "mcs": 35945
+    },
+    "inputs": {
+      "case.toml": "5f099ef40c9dd00c181ab7e01e56227017dc6eba54a289b639f626f46ed3c4f8",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "b731f130e32bf84372f96275a8335002d2e529eaa41ac40ce45eed563b59c523",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "20a8bf45f5fdf7d1a47e3e948dc2d82f04ecd4450f9e01e90b8fb3632cb1181a",
+      "occupations.u8": "5b8e3bbe2680bb4a23f3d2ab462cc94a81369f1c4502951daeb9f896dcc1d491"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 66098,
+    "selected": 72374,
+    "attempts": 17972500
+  },
+  "r10_B450_s05": {
+    "spec": {
+      "id": "r10_B450_s05",
+      "group": "r10_B450",
+      "cells": 5,
+      "B": 450,
+      "V": 1,
+      "ratio": 10,
+      "replica": 5,
+      "initial_seed": 433604,
+      "seed": 743604,
+      "mcs": 35945
+    },
+    "inputs": {
+      "case.toml": "0553de1c14cd6e5cd008c5d07cfa8f44896f718492454fa282a1298682932bab",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "7a7536e704f0e6d8de95065dd2b7abbcc514d7fd2023c29af6018262ad7e4ce8",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "faaa8b270056afdde73b7a0f6e646c43917514e3198b8f2a2af3e1ab138fe473",
+      "occupations.u8": "4943fe0737cc5e067a8a9928ff95a4a0a2eb14ccc3f929052a1a5ce090d9032a"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65494,
+    "selected": 71930,
+    "attempts": 17972500
+  },
+  "r10_B450_s06": {
+    "spec": {
+      "id": "r10_B450_s06",
+      "group": "r10_B450",
+      "cells": 5,
+      "B": 450,
+      "V": 1,
+      "ratio": 10,
+      "replica": 6,
+      "initial_seed": 433605,
+      "seed": 743605,
+      "mcs": 35945
+    },
+    "inputs": {
+      "case.toml": "fc23c1a272bded50cb39c2281501346306381cc7494d8d8f1fd0aefd69a04629",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "3defe588304cac5129ca203be0a4024d14c256f6dc4b02a2ee01fa6c57ba2659",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "785b42e77d2ab14c3126c5aa91e1e64d158d42a44b0257d9f82678b0af4b8cf7",
+      "occupations.u8": "def7edf5ba2da374bc8574ffb458e39be6afceb7a8e473f6c50e5c6e28105d6c"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65341,
+    "selected": 71673,
+    "attempts": 17972500
+  },
+  "r100_B010_s01": {
+    "spec": {
+      "id": "r100_B010_s01",
+      "group": "r100_B010",
+      "cells": 5,
+      "B": 10,
+      "V": 1,
+      "ratio": 100,
+      "replica": 1,
+      "initial_seed": 434200,
+      "seed": 744200,
+      "mcs": 1098136
+    },
+    "inputs": {
+      "case.toml": "49717226e19526ee0fd8916d61f187651306b1d075257f1489aa607fe8d4b7a1",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "259ce9e0b916325591e11790e96010e745cbc17a9ebf47cfb4b2ab62effb375a",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "d31d657275472438dff709d6e78f39df66eb1e030e713a910dc6d33c38bf3e78",
+      "occupations.u8": "28d81ffca79d6deb983dd0cbebf0d0de73b371e5a6e182c099202b26f83e999e"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 63634,
+    "selected": 2197987,
+    "attempts": 549068000
+  },
+  "r100_B010_s02": {
+    "spec": {
+      "id": "r100_B010_s02",
+      "group": "r100_B010",
+      "cells": 5,
+      "B": 10,
+      "V": 1,
+      "ratio": 100,
+      "replica": 2,
+      "initial_seed": 434201,
+      "seed": 744201,
+      "mcs": 1098136
+    },
+    "inputs": {
+      "case.toml": "b2eda9cf4acfe4d69220d2509616a58ac5ea66d99fe7fce4b44278affd85e181",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "10ddddc4c7e1f6635edff3fe627ef6adbbf432ea79886e9e57708cdc9828748b",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "26102ac6fcfe7f5a8caf2611efef00591ddb5bbc34575e70e9ec0f9c2bf23103",
+      "occupations.u8": "8625c1cac6a458383ce7acbea19e32d98a31c4ca79f372fde974781c94d4c758"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 68189,
+    "selected": 2197642,
+    "attempts": 549068000
+  },
+  "r100_B010_s03": {
+    "spec": {
+      "id": "r100_B010_s03",
+      "group": "r100_B010",
+      "cells": 5,
+      "B": 10,
+      "V": 1,
+      "ratio": 100,
+      "replica": 3,
+      "initial_seed": 434202,
+      "seed": 744202,
+      "mcs": 1098136
+    },
+    "inputs": {
+      "case.toml": "e0e7eb271da7f769f4a179b509dc542b9506a7bd10e1286e33adc0e3884d5b58",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "a8e32e680fbf59f48a4cc58c5dc970339df65a42b7dd0557b1f84445f458b0c6",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "10faccce276d0e15bc09eafea2b1c288f425a8dde50b9eab7039164846f37f66",
+      "occupations.u8": "ebe8f6961a7ff152bd429ec3107e4de60317d27f7fc2925d80b0b036e7b9e96b"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 66303,
+    "selected": 2194924,
+    "attempts": 549068000
+  },
+  "r100_B010_s04": {
+    "spec": {
+      "id": "r100_B010_s04",
+      "group": "r100_B010",
+      "cells": 5,
+      "B": 10,
+      "V": 1,
+      "ratio": 100,
+      "replica": 4,
+      "initial_seed": 434203,
+      "seed": 744203,
+      "mcs": 1098136
+    },
+    "inputs": {
+      "case.toml": "1c517d07d25b74235b6d93d607e6a0f6c0da61e8bcb13974f62df181664c08b2",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "6fe2bc760259255567b0e9d416016b8724e563ced95ec2f644bcb04b35514e55",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "c9598c191e5d56fb0bd7f2944d02e0079e0861f9f370ed424a62a1eb2ceb35b2",
+      "occupations.u8": "bdb2a6c628b80711e665b379f9aa64c8679c7fc93b308c7828ef186a22e5d9ef"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65842,
+    "selected": 2196647,
+    "attempts": 549068000
+  },
+  "r100_B010_s05": {
+    "spec": {
+      "id": "r100_B010_s05",
+      "group": "r100_B010",
+      "cells": 5,
+      "B": 10,
+      "V": 1,
+      "ratio": 100,
+      "replica": 5,
+      "initial_seed": 434204,
+      "seed": 744204,
+      "mcs": 1098136
+    },
+    "inputs": {
+      "case.toml": "89b3f4105703459f78375bd3a4948ba4642a382b99e80ff92dc56dc2bfe8ad5d",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "4910c8c6b138e6ca3fa6976ca34abafd9a0017ddac5c751d7d87b5d9f45c8cd5",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "976860d24ffc185c45a038bc8fa0ba16c2ca52620416b4f73ba36fc0dbd5e9ed",
+      "occupations.u8": "f076c61889eb27425c87b40713ba5c06cee19a49584f02ca17cfa9b4e8ce9ead"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65360,
+    "selected": 2197902,
+    "attempts": 549068000
+  },
+  "r100_B010_s06": {
+    "spec": {
+      "id": "r100_B010_s06",
+      "group": "r100_B010",
+      "cells": 5,
+      "B": 10,
+      "V": 1,
+      "ratio": 100,
+      "replica": 6,
+      "initial_seed": 434205,
+      "seed": 744205,
+      "mcs": 1098136
+    },
+    "inputs": {
+      "case.toml": "4421418c28a371fdf6b5b4fcaf334c9274ab6102c92255e195d8d1734ed3afab",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "3cef4671841047140ba896fb6a959aedd863c24d080751f92a0cf47c0c879c86",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "4b7c4d63185c5735c678d100a55f81baf5ddcdad58fedbbda56eb1de45185907",
+      "occupations.u8": "c202a41863ac12e0c5cfd8039eb3e7d2b9efc2e33a2df992a798fc996a9721dd"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65890,
+    "selected": 2194880,
+    "attempts": 549068000
+  },
+  "r100_B025_s01": {
+    "spec": {
+      "id": "r100_B025_s01",
+      "group": "r100_B025",
+      "cells": 5,
+      "B": 25,
+      "V": 1,
+      "ratio": 100,
+      "replica": 1,
+      "initial_seed": 434800,
+      "seed": 744800,
+      "mcs": 549807
+    },
+    "inputs": {
+      "case.toml": "6e3c1c2f6499ce45c01a175c6d515cd0e91890168bebad3962b5d9dd79d023a3",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "ca79649a9e71c117c9b841610fa9a4e17b3becaa07d344148d8be94ca8c208ea",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "633e5eded5c3c5ca26072d8b671f066c12049eb05cc150c6a82fa99f132c35a3",
+      "occupations.u8": "b240e554a010ab7b9ff1338a69d295bc05190ba0e6674a0bc508a88f718b6b3e"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65546,
+    "selected": 1100887,
+    "attempts": 274903500
+  },
+  "r100_B025_s02": {
+    "spec": {
+      "id": "r100_B025_s02",
+      "group": "r100_B025",
+      "cells": 5,
+      "B": 25,
+      "V": 1,
+      "ratio": 100,
+      "replica": 2,
+      "initial_seed": 434801,
+      "seed": 744801,
+      "mcs": 549807
+    },
+    "inputs": {
+      "case.toml": "b12ad008971b696c9b29a6cdf81104507d53747f9bf401dde843dee50474a72e",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "5d1e04223956bedaf7e1ac9945eaae8e122703dffbd7c06e2fb615f385bda01c",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "ac7ead5b80d8ce8d4a24a80561417ab7c7b4e42f4fb7e33919c12d4af03c8973",
+      "occupations.u8": "e7de8e6848e99cee043410f85028d9229bb0bde4982abb622fe9517daf497736"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 62941,
+    "selected": 1097698,
+    "attempts": 274903500
+  },
+  "r100_B025_s03": {
+    "spec": {
+      "id": "r100_B025_s03",
+      "group": "r100_B025",
+      "cells": 5,
+      "B": 25,
+      "V": 1,
+      "ratio": 100,
+      "replica": 3,
+      "initial_seed": 434802,
+      "seed": 744802,
+      "mcs": 549807
+    },
+    "inputs": {
+      "case.toml": "c2f4b0c6e244f23411a1c986b907e2014da1c7f2ea14e4cea6b8a5ee72389e46",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "fb6d03b1b735b1de6f686a9e22820fead9f28181665bea142449073e3a53eb33",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "f99600c9e6d889c1dffa2d8017c4a582c87c4b8c8b9191fcb39c1d61be240608",
+      "occupations.u8": "52de90900ccd05280132f20e3a077d758962af12285ead0f8d0c14e793c0bb29"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 67831,
+    "selected": 1100927,
+    "attempts": 274903500
+  },
+  "r100_B025_s04": {
+    "spec": {
+      "id": "r100_B025_s04",
+      "group": "r100_B025",
+      "cells": 5,
+      "B": 25,
+      "V": 1,
+      "ratio": 100,
+      "replica": 4,
+      "initial_seed": 434803,
+      "seed": 744803,
+      "mcs": 549807
+    },
+    "inputs": {
+      "case.toml": "f62b0d9905ce7b11dc454563b26555df2ee0d17801302f885c5b84f1d5e2e65f",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "e65dd82baa4a89b848afed62cd79707303ee5201f021c720591ff724f3f416fe",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "cb3287b47453d6fa0aef5dc726a97c9138d4bc24fd95843ac04c3419f1c3c5c7",
+      "occupations.u8": "86c620c615d0c803e9250b9554060893b25c290afd72edfeb9c012db64120369"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 66884,
+    "selected": 1099258,
+    "attempts": 274903500
+  },
+  "r100_B025_s05": {
+    "spec": {
+      "id": "r100_B025_s05",
+      "group": "r100_B025",
+      "cells": 5,
+      "B": 25,
+      "V": 1,
+      "ratio": 100,
+      "replica": 5,
+      "initial_seed": 434804,
+      "seed": 744804,
+      "mcs": 549807
+    },
+    "inputs": {
+      "case.toml": "656009a7f3f376b7825312afdd4bd234561f141f80a2a3fa6cbc4e81abcf0283",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "a0bdc587d49cb9f1d63c75597be5af83e44c30051ab16c4367a287b96c78cd7e",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "a1ab7cbe97d07606ee5ec777dd3ef7ee7297231f8b316ffadbf458ca663b96ac",
+      "occupations.u8": "f87fc87767361f4efa57c1c060e5a25934b3a27f1ce3c0a1d8532dd2284f0453"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 64925,
+    "selected": 1098859,
+    "attempts": 274903500
+  },
+  "r100_B025_s06": {
+    "spec": {
+      "id": "r100_B025_s06",
+      "group": "r100_B025",
+      "cells": 5,
+      "B": 25,
+      "V": 1,
+      "ratio": 100,
+      "replica": 6,
+      "initial_seed": 434805,
+      "seed": 744805,
+      "mcs": 549807
+    },
+    "inputs": {
+      "case.toml": "c6857126b76fd9e5d355cf040c2d6e0cb9170ad70d6ff8ce2b61c5b3b46b2f80",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "0b4d41654893622241488f6121bb99686713677696131b81525ab54e0af50fdb",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "e845ac655b39be8e35a1434a7f9bd77b7c49810673a49001cfefd502194c0769",
+      "occupations.u8": "a0d5c3f199980993f9c0d659c5ddb7b9326702c673c8c4c823c065c2ddbb7dee"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65565,
+    "selected": 1101089,
+    "attempts": 274903500
+  },
+  "r100_B050_s01": {
+    "spec": {
+      "id": "r100_B050_s01",
+      "group": "r100_B050",
+      "cells": 5,
+      "B": 50,
+      "V": 1,
+      "ratio": 100,
+      "replica": 1,
+      "initial_seed": 435400,
+      "seed": 745400,
+      "mcs": 300078
+    },
+    "inputs": {
+      "case.toml": "7d91d98953d1cf4bcdbbfedf3468645e704f4810301d573f0d4aad86bb225445",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "e435b2e132632ceb09c151eaa3fe1e6041c9b5be97a20d8be3aa8ba46e815baf",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "b4aa2738e4b9651bf7807aa1a1c150d8d474d684ece01fd9998fa43c8f6d5e2e",
+      "occupations.u8": "811b86b7fb41ef1eda4cf84f03f308621b379e336f812d4a6e2fdc7a3a685d9f"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65624,
+    "selected": 600430,
+    "attempts": 150039000
+  },
+  "r100_B050_s02": {
+    "spec": {
+      "id": "r100_B050_s02",
+      "group": "r100_B050",
+      "cells": 5,
+      "B": 50,
+      "V": 1,
+      "ratio": 100,
+      "replica": 2,
+      "initial_seed": 435401,
+      "seed": 745401,
+      "mcs": 300078
+    },
+    "inputs": {
+      "case.toml": "bb7809a80af421925072093e15b1072bb41f47212f05b56babc16816a9cdf7e4",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "b14428389449dd79d7e74836dcdcde25065a98ee88b2595fa860a9efe0c1f383",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "41f95066f98fb30a2adea8c5b24f035ae6814534313f13ec6c165dd094836de0",
+      "occupations.u8": "1163f8e7547a3291b8f98c7199be6faad66d2a9479f9a48c590a6b98bd183c7f"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 66790,
+    "selected": 600762,
+    "attempts": 150039000
+  },
+  "r100_B050_s03": {
+    "spec": {
+      "id": "r100_B050_s03",
+      "group": "r100_B050",
+      "cells": 5,
+      "B": 50,
+      "V": 1,
+      "ratio": 100,
+      "replica": 3,
+      "initial_seed": 435402,
+      "seed": 745402,
+      "mcs": 300078
+    },
+    "inputs": {
+      "case.toml": "a2daab2c9fbf5c34c33a94631fa567e6333f553ee54b3371a9848f0b586e0bfe",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "548376a335715d4a5351e286e6a1c26f03b4c0d94187fa3fcd772cb1889d5c5c",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "7a8a3d6d42253059ad533a0c8f123b815a5d4db130ebe7023a212d4303731c4d",
+      "occupations.u8": "3091ed8a580212d949e1ea25f2572d9aba85b645ad37b7633442917e72444806"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65416,
+    "selected": 601361,
+    "attempts": 150039000
+  },
+  "r100_B050_s04": {
+    "spec": {
+      "id": "r100_B050_s04",
+      "group": "r100_B050",
+      "cells": 5,
+      "B": 50,
+      "V": 1,
+      "ratio": 100,
+      "replica": 4,
+      "initial_seed": 435403,
+      "seed": 745403,
+      "mcs": 300078
+    },
+    "inputs": {
+      "case.toml": "122856a2059871ae65113bcbe9f0e7973750de17ad50104bfbe258ab97925413",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "ab9dd615f39c1ae77b83609a72a780a9b6677947c36a95671195f312aa64f377",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "67bd32c6b5c5245ba49c9b42e07fbf072dc78ec9e3f2b7d50c8dcd7a8aca24cf",
+      "occupations.u8": "ef19122460daa956707a95058e5348d4f2b43dd826dfaf1c0dec85317e72430e"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 62325,
+    "selected": 599052,
+    "attempts": 150039000
+  },
+  "r100_B050_s05": {
+    "spec": {
+      "id": "r100_B050_s05",
+      "group": "r100_B050",
+      "cells": 5,
+      "B": 50,
+      "V": 1,
+      "ratio": 100,
+      "replica": 5,
+      "initial_seed": 435404,
+      "seed": 745404,
+      "mcs": 300078
+    },
+    "inputs": {
+      "case.toml": "6e65d60339e2fbadd56791616c9df837b8f2f3141bd8d412b4a40758e9e9826d",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "d172c5d38286a7ce85f8b839f6e0065a807d134be54accb71e3f4237a0105039",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "a11e0fa8322a2d6a7a5d984790ccdac30f4e13a2ecf8da1615c843f68d530f7b",
+      "occupations.u8": "95824b45790adca652623a8dd85dc9b1cd9119365c16c82742fde7feba60e074"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 67011,
+    "selected": 600238,
+    "attempts": 150039000
+  },
+  "r100_B050_s06": {
+    "spec": {
+      "id": "r100_B050_s06",
+      "group": "r100_B050",
+      "cells": 5,
+      "B": 50,
+      "V": 1,
+      "ratio": 100,
+      "replica": 6,
+      "initial_seed": 435405,
+      "seed": 745405,
+      "mcs": 300078
+    },
+    "inputs": {
+      "case.toml": "5e17c719a56bbce7372a76715259b91455c4a30f3467c7e8d2f1db130da727d6",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "5ecdfaa5bbd6d788016ec2ffb455635e2d9cc86bcfcbdff1b844b34bddae756e",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "563ddefcb7141441071ff907e44c2a6e31cbd679b1f8f362e38341039ff639d9",
+      "occupations.u8": "e8553c6dc74eb70b3e0b6cba8e9c2a4d1ad37415f10ac2c0398ee04bbc15bd62"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 66301,
+    "selected": 599725,
+    "attempts": 150039000
+  },
+  "r100_B100_s01": {
+    "spec": {
+      "id": "r100_B100_s01",
+      "group": "r100_B100",
+      "cells": 5,
+      "B": 100,
+      "V": 1,
+      "ratio": 100,
+      "replica": 1,
+      "initial_seed": 436000,
+      "seed": 746000,
+      "mcs": 157239
+    },
+    "inputs": {
+      "case.toml": "d8d873842ce42d27ef7dfc25ff87183ed9de2e80cad148e16b79c38b16bdf388",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "943329e3c7630f97b54e80d0173d42b7b57f2066444bf28391ae1518d58a5b73",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "c1caaaeb3c85352b87484dfacd3f5baa6870ebb6b044de8853b176931bd59ee6",
+      "occupations.u8": "44f148f93ddedbcf2ca5c8f2072c2a4c0c7b0f41802ca4cc8f0fe892ef7bec3c"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 63974,
+    "selected": 315469,
+    "attempts": 78619500
+  },
+  "r100_B100_s02": {
+    "spec": {
+      "id": "r100_B100_s02",
+      "group": "r100_B100",
+      "cells": 5,
+      "B": 100,
+      "V": 1,
+      "ratio": 100,
+      "replica": 2,
+      "initial_seed": 436001,
+      "seed": 746001,
+      "mcs": 157239
+    },
+    "inputs": {
+      "case.toml": "60cffeeada93f0dc1ee54c77e2d698dd29c3b191174c357267eebcced6868b2d",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "e3e4e0f8c77a25acaae2309317c351b6d1577a0865c977d0964b8a5aa604b1f4",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "b9cf576c6bc94446119fda2b66984ba23dbb06f1fef71e555684cd213f4d79b9",
+      "occupations.u8": "144a49e6b03e28c556df8840dc0c53af33b2d60fc10693fd0b8eb48100414eb3"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 63598,
+    "selected": 314126,
+    "attempts": 78619500
+  },
+  "r100_B100_s03": {
+    "spec": {
+      "id": "r100_B100_s03",
+      "group": "r100_B100",
+      "cells": 5,
+      "B": 100,
+      "V": 1,
+      "ratio": 100,
+      "replica": 3,
+      "initial_seed": 436002,
+      "seed": 746002,
+      "mcs": 157239
+    },
+    "inputs": {
+      "case.toml": "b5730b7ac29074b899e98383d659ba9a8dcad87b3b604d5313d912bcac6d30e6",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "0bfa99faea246155d5f052692832f8ab8ca6ca7bd347feb988cd429e5ccbba5d",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "0997d24b013c568f3883aa639ad8632358c965a85fd096cb2c1c829d453cc2f9",
+      "occupations.u8": "89f5b452b38c77796191ca8ab9c6e33c1c4f252c9a0bbdd5ee2180991ed6acf5"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 64716,
+    "selected": 313550,
+    "attempts": 78619500
+  },
+  "r100_B100_s04": {
+    "spec": {
+      "id": "r100_B100_s04",
+      "group": "r100_B100",
+      "cells": 5,
+      "B": 100,
+      "V": 1,
+      "ratio": 100,
+      "replica": 4,
+      "initial_seed": 436003,
+      "seed": 746003,
+      "mcs": 157239
+    },
+    "inputs": {
+      "case.toml": "e7e9d1d49559121e449fc34f2af30a79f584389c361a8f8abb13a5568c7fbcaa",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "db45a6e1603c225256c7c218265b18edb50f6f57c9fa81a94bda1c4ffff9c20a",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "38859b7aab3f9da4a51c7c9cd5935b0e427fd181bb022d74291366de7d978eb4",
+      "occupations.u8": "24edd66d7dda7fb468e835d6648400f112f5d548d424a077fdad596e0ade2514"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 64051,
+    "selected": 314285,
+    "attempts": 78619500
+  },
+  "r100_B100_s05": {
+    "spec": {
+      "id": "r100_B100_s05",
+      "group": "r100_B100",
+      "cells": 5,
+      "B": 100,
+      "V": 1,
+      "ratio": 100,
+      "replica": 5,
+      "initial_seed": 436004,
+      "seed": 746004,
+      "mcs": 157239
+    },
+    "inputs": {
+      "case.toml": "1415cab80dcdf27aa10afaf64c8601fe6a881e1823ed1136067903b5c0b6ef9e",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "ad4e8a643521887dce5a5c4503c0984f3895d66bff06d585732ee6666b13110c",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "3cf0c8972be8998af5ace75cf61c9dd1ea8f0a1aa671d2a3a39b47d4a5346050",
+      "occupations.u8": "dce81bcddc63e900d926580885a32acd5a5ce6a49dda8d70e9cac695908e1e58"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65528,
+    "selected": 314283,
+    "attempts": 78619500
+  },
+  "r100_B100_s06": {
+    "spec": {
+      "id": "r100_B100_s06",
+      "group": "r100_B100",
+      "cells": 5,
+      "B": 100,
+      "V": 1,
+      "ratio": 100,
+      "replica": 6,
+      "initial_seed": 436005,
+      "seed": 746005,
+      "mcs": 157239
+    },
+    "inputs": {
+      "case.toml": "dd9f04108d686995b0420af3e82e41bdbbcbb7bcce5ce577fc62b8ae66d023e9",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "6626e5be2c0b1d7b4c2fd42bb1b59b12928223a01ee8112fa1a75d32c4e96f21",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "8c447117413fb5ee4fc3a9fb6c48ff23dee6cfd01eb11e03436c0c853246e5e9",
+      "occupations.u8": "2fe891028b5a37dd74095e7c7b30c87cc27debce61d61bdcf683d39a5ab29d23"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 63730,
+    "selected": 313753,
+    "attempts": 78619500
+  },
+  "r100_B200_s01": {
+    "spec": {
+      "id": "r100_B200_s01",
+      "group": "r100_B200",
+      "cells": 5,
+      "B": 200,
+      "V": 1,
+      "ratio": 100,
+      "replica": 1,
+      "initial_seed": 436600,
+      "seed": 746600,
+      "mcs": 80552
+    },
+    "inputs": {
+      "case.toml": "6bc6d7a8b84324d9982c223a2306976d86244bdee1834a5fde7f21fc70e67be3",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "b96c0c36b315727b132c7a239e135c92629aa18afe8315ca5439e79166a943b1",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "7352f44aea2a55b0f7258eab9c17193ebeb6ff6e608476d6082eed9a4d9d8c83",
+      "occupations.u8": "db2dbb8e94557bebf0d63741eeb18bc2d3d91755d8c40af22922cb44bd19052a"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 63949,
+    "selected": 160889,
+    "attempts": 40276000
+  },
+  "r100_B200_s02": {
+    "spec": {
+      "id": "r100_B200_s02",
+      "group": "r100_B200",
+      "cells": 5,
+      "B": 200,
+      "V": 1,
+      "ratio": 100,
+      "replica": 2,
+      "initial_seed": 436601,
+      "seed": 746601,
+      "mcs": 80552
+    },
+    "inputs": {
+      "case.toml": "32d22f476e59838a9feb9e4d31985267325781e5a882322a035e03753f1a47f8",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "3f97dbc4ee872ebd9a0c2a56c06d8cf4e5322b9f5a16e0fcecd24c7642d06bb6",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "481a0417e934b646d807e1d74d623d1b91f4d6d87d8bffd0e96c80f8359b3f34",
+      "occupations.u8": "5ea9e2d4f47f97446cec8a7f2a6d0778de210b3bae821edb2336e22aaada1fb3"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65395,
+    "selected": 161149,
+    "attempts": 40276000
+  },
+  "r100_B200_s03": {
+    "spec": {
+      "id": "r100_B200_s03",
+      "group": "r100_B200",
+      "cells": 5,
+      "B": 200,
+      "V": 1,
+      "ratio": 100,
+      "replica": 3,
+      "initial_seed": 436602,
+      "seed": 746602,
+      "mcs": 80552
+    },
+    "inputs": {
+      "case.toml": "eb4c91c3b4bed111c4144916e76f37338a22b1fd173ff74feb1fba62cd7a0a57",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "aa8c2dc3784676aeda04a59b2fe175464672592b3a35464af7b1aea2dcb08311",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "7b2599ae0c38be6e25e2aec1120ebca3727345355baab71e86542d3736e5e2e7",
+      "occupations.u8": "4509d15825b430638011badb4f601a20fe15c2ebfdbaf87103c9bf8ba7515841"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 64967,
+    "selected": 160945,
+    "attempts": 40276000
+  },
+  "r100_B200_s04": {
+    "spec": {
+      "id": "r100_B200_s04",
+      "group": "r100_B200",
+      "cells": 5,
+      "B": 200,
+      "V": 1,
+      "ratio": 100,
+      "replica": 4,
+      "initial_seed": 436603,
+      "seed": 746603,
+      "mcs": 80552
+    },
+    "inputs": {
+      "case.toml": "d379e349c58c1cb3b41760a79c874b972273df5707ad80eea98223c98d1383f3",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "15714e0cbfc5c7b885f2a2be0dedd281e6bfc1c8e3af9e68caf9d117a760e711",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "b3e6753590fba406270a5d4b7cc6a28e3f2926469c66ae4e6f46c58ef7af62af",
+      "occupations.u8": "6fb7da95d48b11cb85d4ea1eccca84c29adcd5b38091880d856640d501baea62"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 67065,
+    "selected": 161610,
+    "attempts": 40276000
+  },
+  "r100_B200_s05": {
+    "spec": {
+      "id": "r100_B200_s05",
+      "group": "r100_B200",
+      "cells": 5,
+      "B": 200,
+      "V": 1,
+      "ratio": 100,
+      "replica": 5,
+      "initial_seed": 436604,
+      "seed": 746604,
+      "mcs": 80552
+    },
+    "inputs": {
+      "case.toml": "3fec2da0bb8dfd418b0a9b8246c0475deccc51cff6d7abb88539f7006dee3d0f",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "46057aec30f54ccbd6cc39549102eaedeba81d94acc7e8f84815ea888a4f1406",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "d9c2e4ccef4333c6e1b12a4376c5f8d21e3886dbd43a17ee008e21aa51c7f54c",
+      "occupations.u8": "4ea0d97b6f3dc8695a29fee7561f65afc7e05f15d69646406be9880b6b175e08"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65078,
+    "selected": 161518,
+    "attempts": 40276000
+  },
+  "r100_B200_s06": {
+    "spec": {
+      "id": "r100_B200_s06",
+      "group": "r100_B200",
+      "cells": 5,
+      "B": 200,
+      "V": 1,
+      "ratio": 100,
+      "replica": 6,
+      "initial_seed": 436605,
+      "seed": 746605,
+      "mcs": 80552
+    },
+    "inputs": {
+      "case.toml": "b3c09fcfd40ff206cf10ad5a79dc52cc98c79e8de8bfb7b7e2ec164d157148d3",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "26ec02626567830d8e3728b2cad48c499d612ee61879c76a3bb5edc801c57dfd",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "2636b53b2465f5029d0379a40e65bed1c17dc06b7b44e676bc459fa3feb96f2a",
+      "occupations.u8": "2e8c2a3574f58162608391583eeac0a545931d4d6434dea230dc5449cb913f19"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 64239,
+    "selected": 161593,
+    "attempts": 40276000
+  },
+  "r100_B350_s01": {
+    "spec": {
+      "id": "r100_B350_s01",
+      "group": "r100_B350",
+      "cells": 5,
+      "B": 350,
+      "V": 1,
+      "ratio": 100,
+      "replica": 1,
+      "initial_seed": 437200,
+      "seed": 747200,
+      "mcs": 46520
+    },
+    "inputs": {
+      "case.toml": "420cba14eb0ba7de94cade270fa30484c708bd7e1b9a0e263b42464aa2a38041",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "b475abdc2c728f7e956f84c59e8845d40a631f2e7d4f1d02c4756bb032c66343",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "8d6b31a4e607d7031ce32a63996a3de494839bb4de6803ab606103514cc219cd",
+      "occupations.u8": "36b597ad145cc85c493233f12f973216fe08dfea379db4d9f81e8bae0c2dd5a1"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65942,
+    "selected": 92971,
+    "attempts": 23260000
+  },
+  "r100_B350_s02": {
+    "spec": {
+      "id": "r100_B350_s02",
+      "group": "r100_B350",
+      "cells": 5,
+      "B": 350,
+      "V": 1,
+      "ratio": 100,
+      "replica": 2,
+      "initial_seed": 437201,
+      "seed": 747201,
+      "mcs": 46520
+    },
+    "inputs": {
+      "case.toml": "2915a09dee476711dc6bde60fa033b79879ced6554e4fa7747f40babddb5e0ab",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "c20f46b30106278998ee16474b5461cd9416e87b55ac535f7635eaa72029ff6f",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "020b041afb6da0f781ee178023adbddc223b0aa4050c2269b8cd99dbafdf7157",
+      "occupations.u8": "fdd0fe554562644b601a91e84196bfc7351f34a8bffa09aa113fec2963da8a7a"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65786,
+    "selected": 93535,
+    "attempts": 23260000
+  },
+  "r100_B350_s03": {
+    "spec": {
+      "id": "r100_B350_s03",
+      "group": "r100_B350",
+      "cells": 5,
+      "B": 350,
+      "V": 1,
+      "ratio": 100,
+      "replica": 3,
+      "initial_seed": 437202,
+      "seed": 747202,
+      "mcs": 46520
+    },
+    "inputs": {
+      "case.toml": "8a6b6ec21fb56f5938bb409cd753b3c49949d57ec5c4aaa2cc905a03c27ed751",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "f50885997116c386a802c8aa4e4bd341dc4afce989e532a49edf5cf98d7dc6ad",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "0f8b541ab1e4b2e96bd5426ebd4568719d1b54e627b7ba0d6b943ace6bc6bdd2",
+      "occupations.u8": "2d9f5f26ae8625d4622f3961321e6a4086545bf06dd4fba492a7311ecdf27a3c"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 64538,
+    "selected": 92892,
+    "attempts": 23260000
+  },
+  "r100_B350_s04": {
+    "spec": {
+      "id": "r100_B350_s04",
+      "group": "r100_B350",
+      "cells": 5,
+      "B": 350,
+      "V": 1,
+      "ratio": 100,
+      "replica": 4,
+      "initial_seed": 437203,
+      "seed": 747203,
+      "mcs": 46520
+    },
+    "inputs": {
+      "case.toml": "cf91dbe5654f27f56fa5e2a82f22a97d517a24c7f9a700151c2117a8b14ab69b",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "ad628b38a5d565526bb41d828c5b228f67422a1609f30baefcaa76df6d1e2179",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "d61788b3f4dde8915abcd8a5835de827b9cc813d607bc355a266c65511d9959c",
+      "occupations.u8": "cfa2962c4658e9207d2710a7dcf26998c858ff1919b82ebe4c49051b6b6c2409"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65682,
+    "selected": 92930,
+    "attempts": 23260000
+  },
+  "r100_B350_s05": {
+    "spec": {
+      "id": "r100_B350_s05",
+      "group": "r100_B350",
+      "cells": 5,
+      "B": 350,
+      "V": 1,
+      "ratio": 100,
+      "replica": 5,
+      "initial_seed": 437204,
+      "seed": 747204,
+      "mcs": 46520
+    },
+    "inputs": {
+      "case.toml": "fff5ec0bba6ab100e4e69e08326ba3a607866c11d066239ba00b6d3ed672062d",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "3af76e2b25cf2d776426350268ee6c3546c58877399e3976a60d3e3644348b3c",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "192a01b41d651639eb824917f9649c55e7542b01c5ddb0bf06ad2d6c280ed8f0",
+      "occupations.u8": "f58f68b55e522cf6eeab2b75c4c713f6ae3f76c0edff480ec240d04dd7b9fec7"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65495,
+    "selected": 93494,
+    "attempts": 23260000
+  },
+  "r100_B350_s06": {
+    "spec": {
+      "id": "r100_B350_s06",
+      "group": "r100_B350",
+      "cells": 5,
+      "B": 350,
+      "V": 1,
+      "ratio": 100,
+      "replica": 6,
+      "initial_seed": 437205,
+      "seed": 747205,
+      "mcs": 46520
+    },
+    "inputs": {
+      "case.toml": "cb0c0d30f9f33011e89f682489953c8ac75a7c86840d64bb59fb98bf148e348d",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "4873f5903ca96062251113f2b7966d9bb39f0d7353d78d48e4e9aaa719e66a0f",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "a54beb8904a3bde1be4c404e73cf90a5a0c15de632355a0e2c79179da6992571",
+      "occupations.u8": "fee500aa09b013301c65367a6964837d44663a5e0048337f3bb8deee53926bfd"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 66445,
+    "selected": 93173,
+    "attempts": 23260000
+  },
+  "r100_B450_s01": {
+    "spec": {
+      "id": "r100_B450_s01",
+      "group": "r100_B450",
+      "cells": 5,
+      "B": 450,
+      "V": 1,
+      "ratio": 100,
+      "replica": 1,
+      "initial_seed": 437800,
+      "seed": 747800,
+      "mcs": 36297
+    },
+    "inputs": {
+      "case.toml": "65ecfeb613f77327aeab67c3c5357107bbbb685393a4bfa3bad1a028650bbae2",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "ccb9ecc1b6235e27801151baf68c0643420a578d44bc754932c40a4531214f0c",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "df583de6b3865fb962da001fcabaf82bce3409ebdcf393e8289f1ebc2d937f89",
+      "occupations.u8": "4ae3c4b99b0b2c79d75c21f5bb4c35061a31f001b09bfc6057233b708d5ec359"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 66015,
+    "selected": 73123,
+    "attempts": 18148500
+  },
+  "r100_B450_s02": {
+    "spec": {
+      "id": "r100_B450_s02",
+      "group": "r100_B450",
+      "cells": 5,
+      "B": 450,
+      "V": 1,
+      "ratio": 100,
+      "replica": 2,
+      "initial_seed": 437801,
+      "seed": 747801,
+      "mcs": 36297
+    },
+    "inputs": {
+      "case.toml": "e6f2c54834c0ff35674b48334374ec5dc6b44c42033396215932592a9c8cd9e8",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "2b7d664f4e603dfd002d31c2ba36f9567de2828d2249202a4b1928ad7ada9b89",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "c31cf11c436bd18e83ad503d48324fa75e0bd417d237c8b88bead2c984c5c1a5",
+      "occupations.u8": "490df0e206a31ffe13b9d0abd8741f144a449becf21c0944965b71a9ee8b7326"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65110,
+    "selected": 72076,
+    "attempts": 18148500
+  },
+  "r100_B450_s03": {
+    "spec": {
+      "id": "r100_B450_s03",
+      "group": "r100_B450",
+      "cells": 5,
+      "B": 450,
+      "V": 1,
+      "ratio": 100,
+      "replica": 3,
+      "initial_seed": 437802,
+      "seed": 747802,
+      "mcs": 36297
+    },
+    "inputs": {
+      "case.toml": "27111df4bd0a744ac8b2985c6616a8b3ab940f3e3b2be7aa5d983c058f409065",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "8a281a7d68f8955762f147b160cfa2b3c28987f08ba031f77f798a511d8a3d93",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "c397b722240482f1e2c99eb891bda5337749489439c661cea8063a67046b03c1",
+      "occupations.u8": "6e981ab82e1fadd187c6fc1ad8f7d7ab9a1dafad2c720c41f99b886f5b2dd67d"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65212,
+    "selected": 72343,
+    "attempts": 18148500
+  },
+  "r100_B450_s04": {
+    "spec": {
+      "id": "r100_B450_s04",
+      "group": "r100_B450",
+      "cells": 5,
+      "B": 450,
+      "V": 1,
+      "ratio": 100,
+      "replica": 4,
+      "initial_seed": 437803,
+      "seed": 747803,
+      "mcs": 36297
+    },
+    "inputs": {
+      "case.toml": "016e3c0aef0a42c9827c3267130636479f0a13edf4e4b5b91a21e43923c55f9e",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "e8cf5e5382f781c6d8563f48d631b83bd34be7d8db1e30ec7a340de58a349334",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "ad87533e5434cbfabc9ac035daeaacd731705369cafbc17b3ba7767e17eca4e2",
+      "occupations.u8": "48b9c303de51e18222fbd60aefa31db183d9dce5a4a95e3ff295a0efd3dccf79"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 66071,
+    "selected": 72893,
+    "attempts": 18148500
+  },
+  "r100_B450_s05": {
+    "spec": {
+      "id": "r100_B450_s05",
+      "group": "r100_B450",
+      "cells": 5,
+      "B": 450,
+      "V": 1,
+      "ratio": 100,
+      "replica": 5,
+      "initial_seed": 437804,
+      "seed": 747804,
+      "mcs": 36297
+    },
+    "inputs": {
+      "case.toml": "7e3873c09d7a543591a13936298ce00affaf9da5f626880bada46db7b8a48931",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "43d1f92cdbcb2ad9ab0382c89334fbd9ae98427403d02de77b393d4f9a737faa",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "d1b0875f75e669299db1fda57d7148c2df8f3e90054d71f25f2d70dacb8283c4",
+      "occupations.u8": "312878ea4a76a3cb6e66004c7ed3fac8b6144e92b5a57e3ab71f541dd3226967"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65739,
+    "selected": 72626,
+    "attempts": 18148500
+  },
+  "r100_B450_s06": {
+    "spec": {
+      "id": "r100_B450_s06",
+      "group": "r100_B450",
+      "cells": 5,
+      "B": 450,
+      "V": 1,
+      "ratio": 100,
+      "replica": 6,
+      "initial_seed": 437805,
+      "seed": 747805,
+      "mcs": 36297
+    },
+    "inputs": {
+      "case.toml": "2cf7cd56b0cd0a1a1a652a247957c52e242a56b3f8fd7db646c53da875ab90ca",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "74476a78356829863a6ad32273d94bf44c4e7e7e994f2dedd1c955a6239994b9",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "aac971896a997c064fcb7fb699a76aadb0f0cffa81edaa5bf5189bb5aeacbd36",
+      "occupations.u8": "3b7068fa71a5d812767f2a25606d9d6d0119cf8d7b8545f010450eabaafd1d4b"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65348,
+    "selected": 72454,
+    "attempts": 18148500
+  },
+  "pureA_s01": {
+    "spec": {
+      "id": "pureA_s01",
+      "group": "pureA",
+      "cells": 5,
+      "B": 0,
+      "V": 1,
+      "ratio": 1,
+      "replica": 1,
+      "initial_seed": 438400,
+      "seed": 748400,
+      "mcs": 32768
+    },
+    "inputs": {
+      "case.toml": "9074bf5ac598b7d2c1bcaa2cfa2ecd0af1a6d36b852128fd6f8cc468c098f0e7",
+      "probabilities.dat": "873af42f7b880daf321dc3ca2aa7ef0be98bebc7fa61351c1c39f2167c6f59a7",
+      "sites.csv": "cc3ce5c07251d8eea435b7f195107e05a0db07c4e0b68e400b6eb7403b39c6e9",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "beb245f236f3277032c5c13b0d4644d289a5b3124a55b96228d564f6cea834fd",
+      "occupations.u8": "fb814da954f4610a13133b9ea55e720d946a479217558b4d021b0eda3a239460"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65396,
+    "selected": 65396,
+    "attempts": 16384000
+  },
+  "pureA_s02": {
+    "spec": {
+      "id": "pureA_s02",
+      "group": "pureA",
+      "cells": 5,
+      "B": 0,
+      "V": 1,
+      "ratio": 1,
+      "replica": 2,
+      "initial_seed": 438401,
+      "seed": 748401,
+      "mcs": 32768
+    },
+    "inputs": {
+      "case.toml": "a186f37056a1a38bec1122967d77ec707b524e7cd97a595df6d667e855bf014c",
+      "probabilities.dat": "873af42f7b880daf321dc3ca2aa7ef0be98bebc7fa61351c1c39f2167c6f59a7",
+      "sites.csv": "c8256a5a749ea6bc35565a18a466909faf480929d9a51ce726cc53bdbf2bcabe",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "1e162886ddd6e5352d464497a17a29e5f5671c242fe912c4ed510fe0a265c453",
+      "occupations.u8": "889f62206a440852df71baef372c74427c2eb6074d4d991b9541da97c499d9ea"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65651,
+    "selected": 65651,
+    "attempts": 16384000
+  },
+  "pureA_s03": {
+    "spec": {
+      "id": "pureA_s03",
+      "group": "pureA",
+      "cells": 5,
+      "B": 0,
+      "V": 1,
+      "ratio": 1,
+      "replica": 3,
+      "initial_seed": 438402,
+      "seed": 748402,
+      "mcs": 32768
+    },
+    "inputs": {
+      "case.toml": "fb39df9565cb7f97a829ffdbd42ce0182d5aea3ab38c5271f7ae0e877f27647f",
+      "probabilities.dat": "873af42f7b880daf321dc3ca2aa7ef0be98bebc7fa61351c1c39f2167c6f59a7",
+      "sites.csv": "f5164b12e41d7cd60dd15404a897b8c7e6fa98d986398c0cbb7f0df0c0cdb9f1",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "d1e9411960a71f1ca74bb06430a169826cb8386bfb8927aaa539207532c78ee6",
+      "occupations.u8": "184ebc8e7a6873cab9b21cf59ceccc4c18aa455c0dc71bba99ef76851d76fa06"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65663,
+    "selected": 65663,
+    "attempts": 16384000
+  },
+  "pureA_s04": {
+    "spec": {
+      "id": "pureA_s04",
+      "group": "pureA",
+      "cells": 5,
+      "B": 0,
+      "V": 1,
+      "ratio": 1,
+      "replica": 4,
+      "initial_seed": 438403,
+      "seed": 748403,
+      "mcs": 32768
+    },
+    "inputs": {
+      "case.toml": "d542154f68c9fc57beca39261f8ffb2e653cf6c57e32142eecb71c3471b72d40",
+      "probabilities.dat": "873af42f7b880daf321dc3ca2aa7ef0be98bebc7fa61351c1c39f2167c6f59a7",
+      "sites.csv": "a9f622ac03ac3276cc70dc637722343e50a9eba8caadff712a4d1c6dc6a35dbc",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "2df57bd2795f1be771117196a5803d02bcbc4ab492032a78794b317f26e42068",
+      "occupations.u8": "a88725a62f7f293ca57a74b3efc473177d66defd1cd0478d2fa8e451bef2424f"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65469,
+    "selected": 65469,
+    "attempts": 16384000
+  },
+  "pureA_s05": {
+    "spec": {
+      "id": "pureA_s05",
+      "group": "pureA",
+      "cells": 5,
+      "B": 0,
+      "V": 1,
+      "ratio": 1,
+      "replica": 5,
+      "initial_seed": 438404,
+      "seed": 748404,
+      "mcs": 32768
+    },
+    "inputs": {
+      "case.toml": "da9782341eda2ec8cc695612f105ee388bc38301abdcb764a09678c3388a3bc3",
+      "probabilities.dat": "873af42f7b880daf321dc3ca2aa7ef0be98bebc7fa61351c1c39f2167c6f59a7",
+      "sites.csv": "c44ab11fb741e7ce72cd39672f5b4dcad370a497913c7eef4a7d91bb2dbf49eb",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "3e83d3f14c9e00d132a650ca94dbbb9277e5a4daf0f04922914aeeb37c816c10",
+      "occupations.u8": "ad5806a62eb0b2daa0f774fcb536e2068cb57c033a9a645bdaf43bfe787f69de"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65648,
+    "selected": 65648,
+    "attempts": 16384000
+  },
+  "pureA_s06": {
+    "spec": {
+      "id": "pureA_s06",
+      "group": "pureA",
+      "cells": 5,
+      "B": 0,
+      "V": 1,
+      "ratio": 1,
+      "replica": 6,
+      "initial_seed": 438405,
+      "seed": 748405,
+      "mcs": 32768
+    },
+    "inputs": {
+      "case.toml": "932e3c4ab3441dca57b27fb8f5e41b3eb7f77fd00160d94a8a5219ecec41a95e",
+      "probabilities.dat": "873af42f7b880daf321dc3ca2aa7ef0be98bebc7fa61351c1c39f2167c6f59a7",
+      "sites.csv": "ca88bce19d0ed334684cfe194dfcaeb33885d75b3e775f5bbecf51c1da52a8a9",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "7b00c1ec1b3fec8f56ac7cace1e780018d8546ccd44fbad2c8498846344e6a99",
+      "occupations.u8": "d60e1ddf8fb438e7515ac4d445c5151c113cd10deabdf532104e28aede47ea73"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65805,
+    "selected": 65805,
+    "attempts": 16384000
+  },
+  "pureB_s01": {
+    "spec": {
+      "id": "pureB_s01",
+      "group": "pureB",
+      "cells": 5,
+      "B": 499,
+      "V": 1,
+      "ratio": 1,
+      "replica": 1,
+      "initial_seed": 439000,
+      "seed": 749000,
+      "mcs": 32768
+    },
+    "inputs": {
+      "case.toml": "3e0a5992673d1140407b51c87b42aad404a38c68271a3f8d9adf9ccc51d72075",
+      "probabilities.dat": "873af42f7b880daf321dc3ca2aa7ef0be98bebc7fa61351c1c39f2167c6f59a7",
+      "sites.csv": "e4041666b3376fd8ce3e88c5d783e818ae042e91d5a34618494a1f878f45c216",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "3984ad3eb0cfbc82b6d0db18637133189102f355ad980a4081d3b9d5b58ccc2b",
+      "occupations.u8": "398d9062ce72fce4a59e932dbea3f56690ab315baf340fc81a833893b5df8f8d"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65526,
+    "selected": 65526,
+    "attempts": 16384000
+  },
+  "pureB_s02": {
+    "spec": {
+      "id": "pureB_s02",
+      "group": "pureB",
+      "cells": 5,
+      "B": 499,
+      "V": 1,
+      "ratio": 1,
+      "replica": 2,
+      "initial_seed": 439001,
+      "seed": 749001,
+      "mcs": 32768
+    },
+    "inputs": {
+      "case.toml": "6e08773cea446aacd09c77649d772f5869bae13a109456ad700d44d14ab681e9",
+      "probabilities.dat": "873af42f7b880daf321dc3ca2aa7ef0be98bebc7fa61351c1c39f2167c6f59a7",
+      "sites.csv": "c1fec0e9fc043163914539e85abd196bdbc85620227402bafc50fc0bf0d86e49",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "11f735acd429d236ebaece1cf5f2703ed364fbc9df101e52ebd88179ca1b2eae",
+      "occupations.u8": "5ba124a75469c7241380195d73a93c0cf43bef675416ba21a320bd3dd56ccf2d"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65754,
+    "selected": 65754,
+    "attempts": 16384000
+  },
+  "pureB_s03": {
+    "spec": {
+      "id": "pureB_s03",
+      "group": "pureB",
+      "cells": 5,
+      "B": 499,
+      "V": 1,
+      "ratio": 1,
+      "replica": 3,
+      "initial_seed": 439002,
+      "seed": 749002,
+      "mcs": 32768
+    },
+    "inputs": {
+      "case.toml": "e517592be3b316531ebcafad369737abf7e233b56a521abfa8b3f955e6c33268",
+      "probabilities.dat": "873af42f7b880daf321dc3ca2aa7ef0be98bebc7fa61351c1c39f2167c6f59a7",
+      "sites.csv": "14e21d54d6978247d4a11d2a00a4b5d95caf3e693e3feb509254aa8202cb19fc",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "f1f4d80746ca97f2544ec307f6a62216016d6675c6c7f09e96cdef1a6582f39c",
+      "occupations.u8": "695bd30dbcc60251c6ff15c0a613d76b9e122781c2cb8dfcdaf869d0adc745d8"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65861,
+    "selected": 65861,
+    "attempts": 16384000
+  },
+  "pureB_s04": {
+    "spec": {
+      "id": "pureB_s04",
+      "group": "pureB",
+      "cells": 5,
+      "B": 499,
+      "V": 1,
+      "ratio": 1,
+      "replica": 4,
+      "initial_seed": 439003,
+      "seed": 749003,
+      "mcs": 32768
+    },
+    "inputs": {
+      "case.toml": "f9cf3aee80dc33a3e4b52cae2e01a0c76d028e0b1f49710274a22e64a9ef774a",
+      "probabilities.dat": "873af42f7b880daf321dc3ca2aa7ef0be98bebc7fa61351c1c39f2167c6f59a7",
+      "sites.csv": "56d1ab34f2ac92b38758b6cd8bf25a06895630cc94589bd9388d74b7fff0982f",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "6b87e4a49b89b5f21027f374d6046f48ad28c7b72a66fa538815a0f6f053c40a",
+      "occupations.u8": "967a9ca5a7d3bf201926c4d626561610da73470ed17e59c0053883c33ec8ce01"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65190,
+    "selected": 65190,
+    "attempts": 16384000
+  },
+  "pureB_s05": {
+    "spec": {
+      "id": "pureB_s05",
+      "group": "pureB",
+      "cells": 5,
+      "B": 499,
+      "V": 1,
+      "ratio": 1,
+      "replica": 5,
+      "initial_seed": 439004,
+      "seed": 749004,
+      "mcs": 32768
+    },
+    "inputs": {
+      "case.toml": "271840a8838fe1328ade4a0973bd82dcecdac629db1eeac991047e85998f6a7d",
+      "probabilities.dat": "873af42f7b880daf321dc3ca2aa7ef0be98bebc7fa61351c1c39f2167c6f59a7",
+      "sites.csv": "1ebca14317ad5f029df76f7c9980dedf9e1e9e0d33aa0e59d869441d2d0568f8",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "3c908d3378eae1048f4bd4c17322f04a424efe6ee57e354b1e17eaef992a69b7",
+      "occupations.u8": "f943ad6e58a8f79627cfe33f7c1f68240f074aff97640a76d3d22662e688fe32"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65639,
+    "selected": 65639,
+    "attempts": 16384000
+  },
+  "pureB_s06": {
+    "spec": {
+      "id": "pureB_s06",
+      "group": "pureB",
+      "cells": 5,
+      "B": 499,
+      "V": 1,
+      "ratio": 1,
+      "replica": 6,
+      "initial_seed": 439005,
+      "seed": 749005,
+      "mcs": 32768
+    },
+    "inputs": {
+      "case.toml": "a91c8aec07d7560fd7a6342483f2074a78d935be6e16f2d73dfd78345e20cf9e",
+      "probabilities.dat": "873af42f7b880daf321dc3ca2aa7ef0be98bebc7fa61351c1c39f2167c6f59a7",
+      "sites.csv": "330f107c54fa3f361e1ecc398e31108607916f10c08df66f698614beb46aacc0",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "bb08ff3a2f3116ddd4009ee3357e937e4665e37a4edfaf178431f24cc7c790e9",
+      "occupations.u8": "bb1f917e5d25560509dbd9b4f0bfc5f0492daf19afe4c4bb1294f8c047a061cd"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 66114,
+    "selected": 66114,
+    "attempts": 16384000
+  },
+  "diluteA_s01": {
+    "spec": {
+      "id": "diluteA_s01",
+      "group": "diluteA",
+      "cells": 8,
+      "B": 0,
+      "V": 1,
+      "ratio": 1,
+      "replica": 1,
+      "initial_seed": 439600,
+      "seed": 749600,
+      "mcs": 32768
+    },
+    "inputs": {
+      "case.toml": "000f737836fc0c77a566321232142c419c05e7c72b1f02665b609a9bed0b21f5",
+      "probabilities.dat": "873af42f7b880daf321dc3ca2aa7ef0be98bebc7fa61351c1c39f2167c6f59a7",
+      "sites.csv": "743ba241409ddcade890d93a42954d774b90440f1683d15a18b61457191ee232",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "8a1ee9110cf84c7bff3bafe72205d39b82460912938b857d6a12d9f5aca3d109",
+      "occupations.u8": "38dd21fcf424dff12af0c95b2d9d768a0857e02bb4040241249f01801e22f422"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 64960,
+    "selected": 64960,
+    "attempts": 67108864
+  },
+  "diluteA_s02": {
+    "spec": {
+      "id": "diluteA_s02",
+      "group": "diluteA",
+      "cells": 8,
+      "B": 0,
+      "V": 1,
+      "ratio": 1,
+      "replica": 2,
+      "initial_seed": 439601,
+      "seed": 749601,
+      "mcs": 32768
+    },
+    "inputs": {
+      "case.toml": "cde1bad645f8ecf416672ef98f6aa979bcb5fab5cbe66a1c1781ba1e783a4f53",
+      "probabilities.dat": "873af42f7b880daf321dc3ca2aa7ef0be98bebc7fa61351c1c39f2167c6f59a7",
+      "sites.csv": "ff4af1ab62a83c9e3fa543767c04e38c43bed9ff42ed0e68beb8102d72d8376a",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "b06d18826b8ca185db5b63485b030b2eee9ff62d645abe59e3e3e3dba828784e",
+      "occupations.u8": "574e4c9bff20e43e96b6cb1a1591e26c56ae14b6d7167d953a44aec8b69aea29"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65615,
+    "selected": 65615,
+    "attempts": 67108864
+  },
+  "diluteA_s03": {
+    "spec": {
+      "id": "diluteA_s03",
+      "group": "diluteA",
+      "cells": 8,
+      "B": 0,
+      "V": 1,
+      "ratio": 1,
+      "replica": 3,
+      "initial_seed": 439602,
+      "seed": 749602,
+      "mcs": 32768
+    },
+    "inputs": {
+      "case.toml": "e5d4751afde46cd9d3b59b1e9385ed29bd66b9c18a5260e4704db403f9698fe8",
+      "probabilities.dat": "873af42f7b880daf321dc3ca2aa7ef0be98bebc7fa61351c1c39f2167c6f59a7",
+      "sites.csv": "4c25327e8752139d56b09df56d61a95a31257bb78038cf005b9224b5d8da0e70",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "3f80e4ded01757a68ecb275ae93fb3aaa50693cf03e2fe63672fa5c27fe61bd3",
+      "occupations.u8": "2a311f6d6f7d4057567c61e93ba625e5464ca39bcdd0bb2f0f3d5143f634ec53"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65408,
+    "selected": 65408,
+    "attempts": 67108864
+  },
+  "diluteA_s04": {
+    "spec": {
+      "id": "diluteA_s04",
+      "group": "diluteA",
+      "cells": 8,
+      "B": 0,
+      "V": 1,
+      "ratio": 1,
+      "replica": 4,
+      "initial_seed": 439603,
+      "seed": 749603,
+      "mcs": 32768
+    },
+    "inputs": {
+      "case.toml": "0b4918ee628f0c51b0f22667349819390e48be9ae29d45863c80a1adfd255ca9",
+      "probabilities.dat": "873af42f7b880daf321dc3ca2aa7ef0be98bebc7fa61351c1c39f2167c6f59a7",
+      "sites.csv": "6ed9e6ebbae7fd90ab7a94c42088e1194dcfc52ad65be0250995b00d3e14ddcc",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "842b2ea2ecbd0b5531c7bc86250ac1b676b35ed1291e6a8adc5447931c3d0f3a",
+      "occupations.u8": "2f09c2edb42c67aee6608faaa4dc5721e88828a02e059623afeb2082ddf33a59"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 65536,
+    "selected": 65536,
+    "attempts": 67108864
+  },
+  "large_r10_s01": {
+    "spec": {
+      "id": "large_r10_s01",
+      "group": "large_r10",
+      "cells": 8,
+      "B": 410,
+      "V": 4,
+      "ratio": 10,
+      "replica": 1,
+      "initial_seed": 440000,
+      "seed": 750000,
+      "mcs": 116980
+    },
+    "inputs": {
+      "case.toml": "59f1ee0a0befc1ac3bc8394ebf54026d85a2e500297cc5e35bfb4c6e79d5db05",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "4a47be10ce1ac9d293444ab521c88211481c76c1cc241c7374bdd222ac488180",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "59676ca6908ce5182e6828e6bedd449eb458d04403b3fc1463fbf9642e748706",
+      "occupations.u8": "c913f22f1988bfd528ae0374e4151ca3a196a3e07e46e768236be23fdc165bf2"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 261463,
+    "selected": 933379,
+    "attempts": 239575040
+  },
+  "large_r10_s02": {
+    "spec": {
+      "id": "large_r10_s02",
+      "group": "large_r10",
+      "cells": 8,
+      "B": 410,
+      "V": 4,
+      "ratio": 10,
+      "replica": 2,
+      "initial_seed": 440001,
+      "seed": 750001,
+      "mcs": 116980
+    },
+    "inputs": {
+      "case.toml": "ef0694c033bfa5c3bad5cca156f3e21bd64192de7caf014806f3dc5e190db071",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "5ec468bb4cd654e24f8048ad84f39036db0fc42a90888665522530ffa397a9c2",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "cf844a5b9b3fc5c7a4d13b73d109e4d7534115fb3ed1f45dc8e3959b25dd6391",
+      "occupations.u8": "dfcf7115a87f2a068a976b0db33e637efc95c3145fbbbc7ff1c1fced5006baa3"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 262610,
+    "selected": 934941,
+    "attempts": 239575040
+  },
+  "large_r10_s03": {
+    "spec": {
+      "id": "large_r10_s03",
+      "group": "large_r10",
+      "cells": 8,
+      "B": 410,
+      "V": 4,
+      "ratio": 10,
+      "replica": 3,
+      "initial_seed": 440002,
+      "seed": 750002,
+      "mcs": 116980
+    },
+    "inputs": {
+      "case.toml": "19319a84866db1b55be02caf33e399e70e85c4352b2904f5bf5c6c0aacab6e2a",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "3508225cc2910340923ebfdbb18c54be4e3a108ba65f315ab3618feab183e0ef",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "3c93e58941cc2ec191a127d4a633ad880c5e3b858c27b304ff7be1d7e530a097",
+      "occupations.u8": "dc3c1d3927d335c153a15517b5f9c643a25600ab4adf19674d4c2f2b9537c226"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 261875,
+    "selected": 934644,
+    "attempts": 239575040
+  },
+  "large_r10_s04": {
+    "spec": {
+      "id": "large_r10_s04",
+      "group": "large_r10",
+      "cells": 8,
+      "B": 410,
+      "V": 4,
+      "ratio": 10,
+      "replica": 4,
+      "initial_seed": 440003,
+      "seed": 750003,
+      "mcs": 116980
+    },
+    "inputs": {
+      "case.toml": "e2f73bfe62592a44f2268f375c124c075a589c2a80dce3355cb6305059dfa9e8",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "ea90b75caacec326e8778c7edec1054af81b053e5736726820df709d982d0a8a",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "809f2282f4384d0f64e92a11109ee04f3bd4c97c32e13aa6fcf9b252408b9b30",
+      "occupations.u8": "724a9c9352886af2b5825a084141d57bcfefb69b5bc67369abf8f53abe31193b"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 262025,
+    "selected": 933968,
+    "attempts": 239575040
+  },
+  "large_r100_s01": {
+    "spec": {
+      "id": "large_r100_s01",
+      "group": "large_r100",
+      "cells": 8,
+      "B": 410,
+      "V": 4,
+      "ratio": 100,
+      "replica": 1,
+      "initial_seed": 440400,
+      "seed": 750400,
+      "mcs": 157331
+    },
+    "inputs": {
+      "case.toml": "a5b563c6228625cfa3638b2cd4d66921a76c5e3e2088aaebddbcaf4867cab5f2",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "1e37f54352dd1c712512ce2c16705735add3163c6479192e979b69835369f6c5",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "97778a6426311e13a4a6e8ef4c42a55c42a46415eadf1225b077b174f78c55e5",
+      "occupations.u8": "ddffc6bff6ecca43985103ebc9557a2f3524ff5f5b106f06cb14c23fcae3b4d9"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 260686,
+    "selected": 1258650,
+    "attempts": 322213888
+  },
+  "large_r100_s02": {
+    "spec": {
+      "id": "large_r100_s02",
+      "group": "large_r100",
+      "cells": 8,
+      "B": 410,
+      "V": 4,
+      "ratio": 100,
+      "replica": 2,
+      "initial_seed": 440401,
+      "seed": 750401,
+      "mcs": 157331
+    },
+    "inputs": {
+      "case.toml": "2e52a430ee6d64e3e8fa52f99ffb1d189864867e179ca7c7edc804761c3e31bb",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "6ea9e8a0ab84ed3cf1d1ae25b8234725c36e27eb445ed8b5377d64a6eefc5f94",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "374927b2151184883761510f62517b88afa3b31e9f64a9fd290d306884c533db",
+      "occupations.u8": "b6e6712e10add1158a5f2892387ddbc5826160b7b3d41d8b54a2c5bfc68a265c"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 259615,
+    "selected": 1258736,
+    "attempts": 322213888
+  },
+  "large_r100_s03": {
+    "spec": {
+      "id": "large_r100_s03",
+      "group": "large_r100",
+      "cells": 8,
+      "B": 410,
+      "V": 4,
+      "ratio": 100,
+      "replica": 3,
+      "initial_seed": 440402,
+      "seed": 750402,
+      "mcs": 157331
+    },
+    "inputs": {
+      "case.toml": "040247facefe178fb57604e0a975a05d20a7bebf9cbdbfebd91a661e1f2a8cfd",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "177304cf51a0a9b5c1f39d2415c1ec744b106ec944541030bd6ff87d1d7abe84",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "fc75548e2997ff544a78eedc4a6f3eb5f5179f134e680f7f718f579d7c9f40ca",
+      "occupations.u8": "e50b1a636886d14c7d98df91591b9684dd6796d8f0c4412f7441d2e0e34e2304"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 260852,
+    "selected": 1258304,
+    "attempts": 322213888
+  },
+  "large_r100_s04": {
+    "spec": {
+      "id": "large_r100_s04",
+      "group": "large_r100",
+      "cells": 8,
+      "B": 410,
+      "V": 4,
+      "ratio": 100,
+      "replica": 4,
+      "initial_seed": 440403,
+      "seed": 750403,
+      "mcs": 157331
+    },
+    "inputs": {
+      "case.toml": "bac684e5abb99bc7897f0db5ff0e7fbeb51a15656b1437b857aab4b6f1cb5194",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "5a5dbca7f16df7846bd0f52317b8be948f88a7d7e579a5024cee14dc5b9e9e6c",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "efcf660d38a04f38e20f76e463cedb5e7c89cb34e3d028ee764ffc83bd121079",
+      "occupations.u8": "3951cfafd66d5db2c78a2f3da352fcdddb5d62d184beccc439761a2369498164"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 259143,
+    "selected": 1256192,
+    "attempts": 322213888
+  }
+}

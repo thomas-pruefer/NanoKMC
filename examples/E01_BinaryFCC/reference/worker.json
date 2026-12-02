@@ -1,0 +1,38 @@
+{
+  "title": "NanoKMC / Numerical Algorithms for Non-equilibrium Dynamics using Highly Optimised Kinetic Monte Carlo",
+  "release": "0.2.0-rc.1",
+  "source_snapshot": "Stage12a_AttributionAndLicensing",
+  "accepted_source_manifest_sha256": "bf5327045715ffdb7094ba329f21a70849818f50b97a37e80ddbbf9378c660c9",
+  "compiler": "GCC 16.2.0, bundled MSYS2 UCRT64 x86-64, paper policy, effective -O1, C++17",
+  "release_zip_sha256": "c9f5037fff4167f57fa26af937a199cc94f9c8fa77ce8350762e13293728c154",
+  "selected_worker": {
+    "name": "NanoKMC",
+    "version": "0.2.0-rc.1",
+    "public_case_protocol": 1,
+    "compiler_policy": "paper",
+    "case_bundle_sha256": "e133af36e56d3d095523983afcd238ea9cdfe99bc77a462d73342111aa225d8b",
+    "profiling": false,
+    "path": "bin/nanokmc.exe",
+    "sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "build_id": "Stage12a_AttributionAndLicensing/ordinary",
+    "native_input_manifest_sha256": "b092b84624f7cd6db3a08c191d2ec5b35584e97f8dc9465b03310dd81ab478a3"
+  },
+  "local_installation_hashes": {
+    "bin/nanokmc.exe": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "bin/nanokmc_io/nanokmc_case_run.py": "8b3072218f83d0cc4d2268139275dd5a6a9aaf785f9307c0bfa242d16bf0f8a2",
+    "bin/nanokmc_io/nanokmc_case_input.py": "f9092839c8e592759dc160e4578471d1f0874889b7044999e048b686c0a67051",
+    "bin/nanokmc_io/nanokmc_case_output.py": "8488270c66f95989cbfb924bc9f9d22099326e5ddc8e9f550572318d31c730be",
+    "offline/nanokmc_results.py": "17c544c663df8aa01a8300c34a76c624bb2730271d7d13fa5661932536965d04",
+    "release.json": "d94a8132b532bb6d53df74bb3729e91aa9039b4e1c5f1c3870fac5667755b2d7",
+    "bin/libwinpthread-1.dll": "0bf76de7b957fc1f87f8be9c8c46af4588db204b0600a3e7abe7243c790f8dfd",
+    "bin/libgcc_s_seh-1.dll": "80940372431cc76224dfda06e2d33f01e49af3b4e7c499c535be856ebcadd273",
+    "bin/libstdc++-6.dll": "69200d6d96b903dac4c873031813485a0455828be8101479efc56008862420cc"
+  },
+  "host": {
+    "cpu": "Intel(R) Core(TM) i9-9900K CPU @ 3.60GHz",
+    "sys": "Windows-10-10.0.26300-SP0",
+    "logical_processors": 16,
+    "python": "3.10.11"
+  },
+  "procedure": "One serial public worker case at a time; ordinary worker, profiling off, inherited process affinity. Online measurements are example-specific. Full acquisitions use 15 scalar targets, paired frames, no particle or event tracking, no restart output."
+}

@@ -1,0 +1,2022 @@
+{
+  "L016_r01": {
+    "site_count": 4096,
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "case_sha256": "93944b06f15211c54722a9e75845a52c6017762ce272fc013d39634020f0a8e0",
+    "sites_file_sha256": "87e0929d59cb41b799d69f092bdcfff4b77b30f14a1e9e997d0f7cd2a8f3c02f",
+    "kinetic_seed": 2216001,
+    "initial_seed": 1116001,
+    "occupations_sha256": "7649692722320462f464fb7846b4920c35fdd6d57dd333bee412d2d8f81cb1eb",
+    "frames": [
+      {
+        "mcs": 0,
+        "frame_sha256": "fe7a177e95dc01be039c99524868db71e7ff9cd7c040051a48b8bd1374790658",
+        "attempts": 0,
+        "accepted": 0,
+        "eligible_proposals": 0,
+        "unlike_bonds": 6132
+      },
+      {
+        "mcs": 1,
+        "frame_sha256": "1b57a8da377785c090a3ba5beddf99c33b3ab954d30ad5233bda0c3fb459f56f",
+        "attempts": 4096,
+        "accepted": 983,
+        "eligible_proposals": 1885,
+        "unlike_bonds": 5260
+      },
+      {
+        "mcs": 3,
+        "frame_sha256": "bc618d342d1e0b473e3379599dca79843d1e7b992b9320bd68fc69ec025a7330",
+        "attempts": 12288,
+        "accepted": 2330,
+        "eligible_proposals": 5185,
+        "unlike_bonds": 4864
+      },
+      {
+        "mcs": 10,
+        "frame_sha256": "d29b11f3831e0d3ac32dbe5569856774af86df348bbacbf0a5ae15fb0c76f6f6",
+        "attempts": 40960,
+        "accepted": 5895,
+        "eligible_proposals": 15908,
+        "unlike_bonds": 4414
+      },
+      {
+        "mcs": 20,
+        "frame_sha256": "dcc63c8621399952b92bebf797090e7d859993e002a2e29e6c74bccc473ecb58",
+        "attempts": 81920,
+        "accepted": 10148,
+        "eligible_proposals": 29764,
+        "unlike_bonds": 4014
+      },
+      {
+        "mcs": 30,
+        "frame_sha256": "8937f01542714aa332581ab3d7b907ce7e5922fb6d46054a665c0b4a1662b146",
+        "attempts": 122880,
+        "accepted": 13930,
+        "eligible_proposals": 42791,
+        "unlike_bonds": 3822
+      },
+      {
+        "mcs": 50,
+        "frame_sha256": "1affdd1fd631a2d4aaaf4831cdc64c762d7fe255eb743c0b98783e07a92f845f",
+        "attempts": 204800,
+        "accepted": 20573,
+        "eligible_proposals": 67106,
+        "unlike_bonds": 3502
+      },
+      {
+        "mcs": 100,
+        "frame_sha256": "7a9480f2c0f2572e8a87a9664e615ec0ccfbab0ec858416ee609e59f9231f0e9",
+        "attempts": 409600,
+        "accepted": 35231,
+        "eligible_proposals": 122246,
+        "unlike_bonds": 3150
+      },
+      {
+        "mcs": 200,
+        "frame_sha256": "d2b48ae238ec0a9465695ef066f3e061bce8ce1b3c1186fe228f2ca97971a7cc",
+        "attempts": 819200,
+        "accepted": 61455,
+        "eligible_proposals": 224323,
+        "unlike_bonds": 2886
+      },
+      {
+        "mcs": 300,
+        "frame_sha256": "26e55b96d1c7a78dc691d3ab7070bd08d374d74622c8cca1426d8ee08ce8e1a9",
+        "attempts": 1228800,
+        "accepted": 86084,
+        "eligible_proposals": 321271,
+        "unlike_bonds": 2848
+      },
+      {
+        "mcs": 500,
+        "frame_sha256": "2758c201a496a058873d59521de8c4c621825e9659a8bd3ff430a5601afd5769",
+        "attempts": 2048000,
+        "accepted": 132339,
+        "eligible_proposals": 502276,
+        "unlike_bonds": 2644
+      },
+      {
+        "mcs": 1000,
+        "frame_sha256": "cd9fc92c9c6a230d9f6565e57f36889f5ec971ae398c75a72afb41183e21e7a4",
+        "attempts": 4096000,
+        "accepted": 238973,
+        "eligible_proposals": 915124,
+        "unlike_bonds": 2320
+      },
+      {
+        "mcs": 2000,
+        "frame_sha256": "8407bb0868afbbb46e7639dba86cb210376084ad210114b2ebf6edcb14afcbf7",
+        "attempts": 8192000,
+        "accepted": 436468,
+        "eligible_proposals": 1650359,
+        "unlike_bonds": 2066
+      },
+      {
+        "mcs": 3000,
+        "frame_sha256": "40fbba7abd8a81b5b4b9baac47bd8c1f76fb5a57619c81f800593ea23e00ee51",
+        "attempts": 12288000,
+        "accepted": 621903,
+        "eligible_proposals": 2323503,
+        "unlike_bonds": 1978
+      },
+      {
+        "mcs": 5000,
+        "frame_sha256": "26e69d54b2b4e06de8279e60556ae3423a18623015becc1a948290bebea0de2b",
+        "attempts": 20480000,
+        "accepted": 964575,
+        "eligible_proposals": 3551385,
+        "unlike_bonds": 1800
+      },
+      {
+        "mcs": 10000,
+        "frame_sha256": "6f893e606171b1697a180197331e0b955b22a9432e1c13df9890b18e32dcadf6",
+        "attempts": 40960000,
+        "accepted": 1755369,
+        "eligible_proposals": 6168448,
+        "unlike_bonds": 1514
+      },
+      {
+        "mcs": 15000,
+        "frame_sha256": "b76062c59127d85b3349d19b9fad2d37a60b65694b0d2f84b2c5bb51e53883ab",
+        "attempts": 61440000,
+        "accepted": 2532225,
+        "eligible_proposals": 8738487,
+        "unlike_bonds": 1546
+      },
+      {
+        "mcs": 20000,
+        "frame_sha256": "c7d1f355c612dad9a0e5d909df022beadeeab3768eb922cf71007d26b9473549",
+        "attempts": 81920000,
+        "accepted": 3297908,
+        "eligible_proposals": 11262413,
+        "unlike_bonds": 1572
+      },
+      {
+        "mcs": 30000,
+        "frame_sha256": "5bd12faf4bed906ddb211d44597f96ee8ecd0073865834fe2c74a9a8eaf0409e",
+        "attempts": 122880000,
+        "accepted": 4800508,
+        "eligible_proposals": 15833256,
+        "unlike_bonds": 1242
+      },
+      {
+        "mcs": 50000,
+        "frame_sha256": "93a12739884b640cf4702e860b12cd7e1aaf7cb1084b6ee91c588b7f137cf7bd",
+        "attempts": 204800000,
+        "accepted": 7703766,
+        "eligible_proposals": 24251508,
+        "unlike_bonds": 1330
+      },
+      {
+        "mcs": 75000,
+        "frame_sha256": "3d0c1beb47afae55f098be56a5f19e66072cc6415ad4435f545442e08c15c4cc",
+        "attempts": 307200000,
+        "accepted": 11321422,
+        "eligible_proposals": 34723700,
+        "unlike_bonds": 1218
+      },
+      {
+        "mcs": 100000,
+        "frame_sha256": "ee29ff60ffb232f657e896d9a18fdb97d1a6cdd8aefa84f06c53f8838db98d52",
+        "attempts": 409600000,
+        "accepted": 14963035,
+        "eligible_proposals": 45278841,
+        "unlike_bonds": 1282
+      }
+    ]
+  },
+  "L016_r02": {
+    "site_count": 4096,
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "case_sha256": "d7cda2694c5d30abe5b4f3b0d0bc896bb895e8d8e0620b65374712a04995cb5e",
+    "sites_file_sha256": "ba659a84e5a64971cc48b0985a096b152ced55ea11d84e1787b908ffbcb22f5c",
+    "kinetic_seed": 2216002,
+    "initial_seed": 1116002,
+    "occupations_sha256": "3f00ac0754a9f7aa76610910a2508275c70d24ba20c5b3fed25afee3103eb270",
+    "frames": [
+      {
+        "mcs": 0,
+        "frame_sha256": "73b639331ceedcb923945cbc1356092a33f6e5f5f3eef304dc87e758b0c31b45",
+        "attempts": 0,
+        "accepted": 0,
+        "eligible_proposals": 0,
+        "unlike_bonds": 6236
+      },
+      {
+        "mcs": 1,
+        "frame_sha256": "759349c7a706c57160cb2682ef5a70d8c105dbdbb841fea4bacd8d33671e0c1c",
+        "attempts": 4096,
+        "accepted": 988,
+        "eligible_proposals": 1873,
+        "unlike_bonds": 5244
+      },
+      {
+        "mcs": 3,
+        "frame_sha256": "445988ae163e951b67daf49a4c39ee3c946577089f1155ef7cf4f6cc445ba237",
+        "attempts": 12288,
+        "accepted": 2336,
+        "eligible_proposals": 5123,
+        "unlike_bonds": 4750
+      },
+      {
+        "mcs": 10,
+        "frame_sha256": "1b23f110d43fadffbfe07cece56e19eba2083b5dcf507385e4cd5ab5a72064d5",
+        "attempts": 40960,
+        "accepted": 5714,
+        "eligible_proposals": 15298,
+        "unlike_bonds": 4192
+      },
+      {
+        "mcs": 20,
+        "frame_sha256": "542ef4da15715138272ca19aae6c3b9484199e25c19f6e433bb74629ebe0b003",
+        "attempts": 81920,
+        "accepted": 9897,
+        "eligible_proposals": 28964,
+        "unlike_bonds": 3924
+      },
+      {
+        "mcs": 30,
+        "frame_sha256": "632fef9182e4e369c8474ef93f59bc3659ec7cc2444907c2a37bb0efda68121a",
+        "attempts": 122880,
+        "accepted": 13471,
+        "eligible_proposals": 41684,
+        "unlike_bonds": 3682
+      },
+      {
+        "mcs": 50,
+        "frame_sha256": "c1ce71a2114dd0b553d351d8316cceeb655e2399c7f0cc5a0433b8b4fe7b5134",
+        "attempts": 204800,
+        "accepted": 19849,
+        "eligible_proposals": 65437,
+        "unlike_bonds": 3470
+      },
+      {
+        "mcs": 100,
+        "frame_sha256": "fc194dd95d4b67d50082a4c2c001119b5aa9c7e2eb710b51aac7d91128d5a3c6",
+        "attempts": 409600,
+        "accepted": 34098,
+        "eligible_proposals": 119647,
+        "unlike_bonds": 3138
+      },
+      {
+        "mcs": 200,
+        "frame_sha256": "d94217569493a4485b34b38bc3b87a704e5af84f9e17059705c5c7b324b2f974",
+        "attempts": 819200,
+        "accepted": 59707,
+        "eligible_proposals": 221570,
+        "unlike_bonds": 2968
+      },
+      {
+        "mcs": 300,
+        "frame_sha256": "f8bb16a6a636ec5c03e8f768bfb349cca4f6f952e1274caf605177fe6b1fed4f",
+        "attempts": 1228800,
+        "accepted": 83698,
+        "eligible_proposals": 316488,
+        "unlike_bonds": 2744
+      },
+      {
+        "mcs": 500,
+        "frame_sha256": "a9c30c9aa855a0a5163b8503cdd15c7b140d1a53f7d62824b6c120e51cc523a0",
+        "attempts": 2048000,
+        "accepted": 129871,
+        "eligible_proposals": 494656,
+        "unlike_bonds": 2562
+      },
+      {
+        "mcs": 1000,
+        "frame_sha256": "46127a979d8d8883d0e202b5c63f7000e3b8803d790c5a3e081cd0c62d09b2f8",
+        "attempts": 4096000,
+        "accepted": 235018,
+        "eligible_proposals": 889679,
+        "unlike_bonds": 2202
+      },
+      {
+        "mcs": 2000,
+        "frame_sha256": "2e107cb8eeb30052c04206f391321e5f3aae5bfcb042f9de5136106f696fe589",
+        "attempts": 8192000,
+        "accepted": 418856,
+        "eligible_proposals": 1549611,
+        "unlike_bonds": 1860
+      },
+      {
+        "mcs": 3000,
+        "frame_sha256": "c286ca479d94dc9b381fb1566c3f4881b83abb8df9a9fc7ee3b32d3f8c67fd95",
+        "attempts": 12288000,
+        "accepted": 585983,
+        "eligible_proposals": 2143494,
+        "unlike_bonds": 1768
+      },
+      {
+        "mcs": 5000,
+        "frame_sha256": "e56982d38650e632ea483a36202b4323d3ab77dd3e90311387173080620eae7d",
+        "attempts": 20480000,
+        "accepted": 914385,
+        "eligible_proposals": 3274667,
+        "unlike_bonds": 1538
+      },
+      {
+        "mcs": 10000,
+        "frame_sha256": "d23e1c869d56e8683b64a06c2ba096c0b19f70d404f8c7d3e82aa6ce2b692a4e",
+        "attempts": 40960000,
+        "accepted": 1688538,
+        "eligible_proposals": 5840681,
+        "unlike_bonds": 1630
+      },
+      {
+        "mcs": 15000,
+        "frame_sha256": "ddfd7cbf0941116830440f97d91aa6493e5fe0fb8fb6b820536e0b4f235aaab5",
+        "attempts": 61440000,
+        "accepted": 2451911,
+        "eligible_proposals": 8373093,
+        "unlike_bonds": 1548
+      },
+      {
+        "mcs": 20000,
+        "frame_sha256": "2ee9fee83ca1d1e8e92e8c5887c34d038006a399a2cd5ecdcf7f7d46fff850e6",
+        "attempts": 81920000,
+        "accepted": 3230604,
+        "eligible_proposals": 10934483,
+        "unlike_bonds": 1476
+      },
+      {
+        "mcs": 30000,
+        "frame_sha256": "05a83dd8ac9171335c231af52bfb7cf8f1a7a8b5fcda76c4f47f72784d00391c",
+        "attempts": 122880000,
+        "accepted": 4780252,
+        "eligible_proposals": 16022411,
+        "unlike_bonds": 1528
+      },
+      {
+        "mcs": 50000,
+        "frame_sha256": "4341f3e1c139c450a8d6959ee30385836401a544e91db999b90f032eef42f86c",
+        "attempts": 204800000,
+        "accepted": 7854914,
+        "eligible_proposals": 26168343,
+        "unlike_bonds": 1532
+      },
+      {
+        "mcs": 75000,
+        "frame_sha256": "08bd9c349a9e91c351dfe61a742b0125369992eee5d54f4d42ba0d764afffca1",
+        "attempts": 307200000,
+        "accepted": 11600763,
+        "eligible_proposals": 37651072,
+        "unlike_bonds": 1356
+      },
+      {
+        "mcs": 100000,
+        "frame_sha256": "314f79e21c392dc31ede15e92ffc1aaab327deb27eea72f4f9271e3f592480ce",
+        "attempts": 409600000,
+        "accepted": 15254185,
+        "eligible_proposals": 48296750,
+        "unlike_bonds": 1340
+      }
+    ]
+  },
+  "L016_r03": {
+    "site_count": 4096,
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "case_sha256": "3c416e5007b6807d6b0e17e8747193f411bdce25bf3e6acb4367dc3acef69e28",
+    "sites_file_sha256": "4117f631284ec1194f8e02a7aaedc00eee749eb0d033600a4718fdcd0f85250b",
+    "kinetic_seed": 2216003,
+    "initial_seed": 1116003,
+    "occupations_sha256": "15bad1734aa9cc31ebedabb49e96e79c61c4578695265bbe2858b09eb74c5b0e",
+    "frames": [
+      {
+        "mcs": 0,
+        "frame_sha256": "acc7a9e274600e8239f273ec6a08cd1e40334b1f08f4baa6af6a095d40ec1684",
+        "attempts": 0,
+        "accepted": 0,
+        "eligible_proposals": 0,
+        "unlike_bonds": 6122
+      },
+      {
+        "mcs": 1,
+        "frame_sha256": "38d8099eca93895e3d55f5ad07baf563f67d9d144d19c5d98758360d01726859",
+        "attempts": 4096,
+        "accepted": 1010,
+        "eligible_proposals": 1866,
+        "unlike_bonds": 5160
+      },
+      {
+        "mcs": 3,
+        "frame_sha256": "8b7acc17aa5f5ac3d168a6d5efb36d65e8ab33a327979b705b36b82de7cb812b",
+        "attempts": 12288,
+        "accepted": 2325,
+        "eligible_proposals": 5158,
+        "unlike_bonds": 4648
+      },
+      {
+        "mcs": 10,
+        "frame_sha256": "709a6f9cb581f41301e2ac6c86d6737d96562682c85eb15e28f62f1b209971ef",
+        "attempts": 40960,
+        "accepted": 5695,
+        "eligible_proposals": 15348,
+        "unlike_bonds": 4166
+      },
+      {
+        "mcs": 20,
+        "frame_sha256": "781c295e16a06527ab62862c1b3420d84293a9b13b3729fa0fce39444b513003",
+        "attempts": 81920,
+        "accepted": 9835,
+        "eligible_proposals": 28858,
+        "unlike_bonds": 3988
+      },
+      {
+        "mcs": 30,
+        "frame_sha256": "e71a807e0237d340cb570377cbd3e34c927c4a8c0f3ff2545fa1e31c6af075d5",
+        "attempts": 122880,
+        "accepted": 13522,
+        "eligible_proposals": 41483,
+        "unlike_bonds": 3664
+      },
+      {
+        "mcs": 50,
+        "frame_sha256": "785684905d570f518ce998e3f96f8a71214a3eec1bf17e6b1318168f81bc4318",
+        "attempts": 204800,
+        "accepted": 19765,
+        "eligible_proposals": 64780,
+        "unlike_bonds": 3470
+      },
+      {
+        "mcs": 100,
+        "frame_sha256": "7712df038cbfcf2733bcd1941ffe179200faa1f99da5773511250ae0bd8bab98",
+        "attempts": 409600,
+        "accepted": 34360,
+        "eligible_proposals": 119944,
+        "unlike_bonds": 3238
+      },
+      {
+        "mcs": 200,
+        "frame_sha256": "f195ca5e621a543c47ffa550ce32d13d2f1752d1fd8c280032ab69d70911f917",
+        "attempts": 819200,
+        "accepted": 60895,
+        "eligible_proposals": 219500,
+        "unlike_bonds": 2742
+      },
+      {
+        "mcs": 300,
+        "frame_sha256": "ddd44b1e76d74005a21139fbd2c35ce626cbdce498f4f1cbf06aadfcd288e7e9",
+        "attempts": 1228800,
+        "accepted": 84333,
+        "eligible_proposals": 306812,
+        "unlike_bonds": 2562
+      },
+      {
+        "mcs": 500,
+        "frame_sha256": "1e81d5e0f250b69307b982767e45e6e7522abfcb6538002aa94d41390a1415da",
+        "attempts": 2048000,
+        "accepted": 124771,
+        "eligible_proposals": 462832,
+        "unlike_bonds": 2224
+      },
+      {
+        "mcs": 1000,
+        "frame_sha256": "f3f21a62186d3fe8ea386579cf91125e46d282b3bc9a3b1442a913d4ada62307",
+        "attempts": 4096000,
+        "accepted": 221787,
+        "eligible_proposals": 827613,
+        "unlike_bonds": 2100
+      },
+      {
+        "mcs": 2000,
+        "frame_sha256": "aab1c3d9237291721c8db820c640eae801d02e0d5c10f3f7a659cc6272bf3cd9",
+        "attempts": 8192000,
+        "accepted": 406288,
+        "eligible_proposals": 1506875,
+        "unlike_bonds": 1994
+      },
+      {
+        "mcs": 3000,
+        "frame_sha256": "3fbff5fd846d9b922582f5244093015978fb6af1ee6abcf2296fd6acd6cf5c2c",
+        "attempts": 12288000,
+        "accepted": 585248,
+        "eligible_proposals": 2153712,
+        "unlike_bonds": 1904
+      },
+      {
+        "mcs": 5000,
+        "frame_sha256": "34cf14f44e5055ae8ae74e0830102d024d525f8d93ed9b12158454e38c0fb4e1",
+        "attempts": 20480000,
+        "accepted": 931642,
+        "eligible_proposals": 3414684,
+        "unlike_bonds": 1802
+      },
+      {
+        "mcs": 10000,
+        "frame_sha256": "d0bc0d4f48829abfc906ca0b9c4dba0a4251dc5c939d57c1947e09497bad2601",
+        "attempts": 40960000,
+        "accepted": 1750905,
+        "eligible_proposals": 6208380,
+        "unlike_bonds": 1522
+      },
+      {
+        "mcs": 15000,
+        "frame_sha256": "d29a35b7aa5d2cbc1d983373301c21f41993cb376e63ba2d312f8dcf598451af",
+        "attempts": 61440000,
+        "accepted": 2525562,
+        "eligible_proposals": 8725576,
+        "unlike_bonds": 1364
+      },
+      {
+        "mcs": 20000,
+        "frame_sha256": "03d3b006c9947ec54e4a3dc7892c8c69da1972845626a28ecb0f48164242c0c8",
+        "attempts": 81920000,
+        "accepted": 3257760,
+        "eligible_proposals": 10898054,
+        "unlike_bonds": 1298
+      },
+      {
+        "mcs": 30000,
+        "frame_sha256": "fce0684455059a8abde4c0787b0f0a00354b247bbeee1f6e5597a1e77b756295",
+        "attempts": 122880000,
+        "accepted": 4693629,
+        "eligible_proposals": 15025304,
+        "unlike_bonds": 1234
+      },
+      {
+        "mcs": 50000,
+        "frame_sha256": "0602296b7156b82a42645c4993ec15d0a914472d15743d4e4fb380c7fab7fb74",
+        "attempts": 204800000,
+        "accepted": 7587469,
+        "eligible_proposals": 23422376,
+        "unlike_bonds": 1256
+      },
+      {
+        "mcs": 75000,
+        "frame_sha256": "778f5448d3c8d135aab226e4b0e988fb7e4e14d63baac4978f3b9280f224b7a4",
+        "attempts": 307200000,
+        "accepted": 11217004,
+        "eligible_proposals": 33973063,
+        "unlike_bonds": 1358
+      },
+      {
+        "mcs": 100000,
+        "frame_sha256": "acd3e89ae829d0948c4e347b72a1189aae6266dd1a88d348d11a4fd1573c8a76",
+        "attempts": 409600000,
+        "accepted": 14835382,
+        "eligible_proposals": 44424298,
+        "unlike_bonds": 1302
+      }
+    ]
+  },
+  "L016_r04": {
+    "site_count": 4096,
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "case_sha256": "216f204202eb65ba4057d90c8296897ddde2230c159c128ef437c520ca678448",
+    "sites_file_sha256": "0a3bfae20470026af2c8b065acbbbdf6ea14fb6822b0445f834c68f9b04e26fa",
+    "kinetic_seed": 2216004,
+    "initial_seed": 1116004,
+    "occupations_sha256": "200090ecc1d5d9a6a4c0260e56a2d26b38d0ea60a3fd37240d4ee80c7e5c9ca1",
+    "frames": [
+      {
+        "mcs": 0,
+        "frame_sha256": "f9ff7e6ea08abf0b6345e913ef0113dcf09f8f7af65ec624ee674fe8f441e4b7",
+        "attempts": 0,
+        "accepted": 0,
+        "eligible_proposals": 0,
+        "unlike_bonds": 6082
+      },
+      {
+        "mcs": 1,
+        "frame_sha256": "ae15dfa37569850ecc6cad3117a0dd338d0dae0810cf9724a03c1ea32794c850",
+        "attempts": 4096,
+        "accepted": 1022,
+        "eligible_proposals": 1867,
+        "unlike_bonds": 5264
+      },
+      {
+        "mcs": 3,
+        "frame_sha256": "f882560f40a87135bfbe92cea33c2ac97ca877a808451b195077e4cbbf888368",
+        "attempts": 12288,
+        "accepted": 2354,
+        "eligible_proposals": 5156,
+        "unlike_bonds": 4728
+      },
+      {
+        "mcs": 10,
+        "frame_sha256": "80d498cdbfb3696e41fcd488094794a46e999021a5171a683b81e6f245c5bbae",
+        "attempts": 40960,
+        "accepted": 5707,
+        "eligible_proposals": 15397,
+        "unlike_bonds": 4168
+      },
+      {
+        "mcs": 20,
+        "frame_sha256": "b26a1923127faa8d48e9a46acf6712f2b4e0a345495dbdd551da9ad5cb28d817",
+        "attempts": 81920,
+        "accepted": 9942,
+        "eligible_proposals": 28937,
+        "unlike_bonds": 3944
+      },
+      {
+        "mcs": 30,
+        "frame_sha256": "f466719d71bccd1fafdfab193c632ed3cefb8c885822590dd8a3a046724cd79e",
+        "attempts": 122880,
+        "accepted": 13621,
+        "eligible_proposals": 42061,
+        "unlike_bonds": 3834
+      },
+      {
+        "mcs": 50,
+        "frame_sha256": "30c18a4f29aa962851515e3a364650bcf3ce620d0c9098b2d5597b8c91faa48a",
+        "attempts": 204800,
+        "accepted": 20666,
+        "eligible_proposals": 66996,
+        "unlike_bonds": 3516
+      },
+      {
+        "mcs": 100,
+        "frame_sha256": "67e5539c53656af4bbc077618ae55b3c1c58b146f012ce8a4dbf62340308049a",
+        "attempts": 409600,
+        "accepted": 35904,
+        "eligible_proposals": 123363,
+        "unlike_bonds": 3280
+      },
+      {
+        "mcs": 200,
+        "frame_sha256": "7b1036fae94b1e549208468ba5ef2f95b32097d89d15138a658b52fbd26f6b77",
+        "attempts": 819200,
+        "accepted": 62656,
+        "eligible_proposals": 226072,
+        "unlike_bonds": 3026
+      },
+      {
+        "mcs": 300,
+        "frame_sha256": "db6883c0c20c9078b1ae543baa66f93108e0ce7bf910e03dd0a761b0466ab225",
+        "attempts": 1228800,
+        "accepted": 87380,
+        "eligible_proposals": 322419,
+        "unlike_bonds": 2832
+      },
+      {
+        "mcs": 500,
+        "frame_sha256": "71510d6457e0fdab930f9700fbe208101c23b2c6528eefbb04f330e18309e85e",
+        "attempts": 2048000,
+        "accepted": 134691,
+        "eligible_proposals": 503237,
+        "unlike_bonds": 2550
+      },
+      {
+        "mcs": 1000,
+        "frame_sha256": "faf62b4751797dc1829dad4b7abca01d2ef6ca4057ecaec45d91c68fda2d30fb",
+        "attempts": 4096000,
+        "accepted": 238935,
+        "eligible_proposals": 902934,
+        "unlike_bonds": 2164
+      },
+      {
+        "mcs": 2000,
+        "frame_sha256": "f8e5b54810db80dc24d9d600faeada54925ffe464983f3157ffce391402ee046",
+        "attempts": 8192000,
+        "accepted": 420822,
+        "eligible_proposals": 1563953,
+        "unlike_bonds": 1912
+      },
+      {
+        "mcs": 3000,
+        "frame_sha256": "180b1e2fce6e2f62d33b89ef4a069cfec26f41dd6644ab0d450a13d8875bf2b7",
+        "attempts": 12288000,
+        "accepted": 589602,
+        "eligible_proposals": 2157560,
+        "unlike_bonds": 1670
+      },
+      {
+        "mcs": 5000,
+        "frame_sha256": "38d74d7285b7d3b2cff1ed14dca78966fecd99d9751ce5e3fbcfac22e4dc1f9e",
+        "attempts": 20480000,
+        "accepted": 910779,
+        "eligible_proposals": 3242972,
+        "unlike_bonds": 1580
+      },
+      {
+        "mcs": 10000,
+        "frame_sha256": "34bc08a03b759b1eabd80d8cb6e92d55e0eeb68411da26c678c19d16b6a2a1dd",
+        "attempts": 40960000,
+        "accepted": 1687723,
+        "eligible_proposals": 5809963,
+        "unlike_bonds": 1510
+      },
+      {
+        "mcs": 15000,
+        "frame_sha256": "a0ef16af9d54b44e1125cf1b20c87495d8f965c09bbdd17309d104d3ef8bcafb",
+        "attempts": 61440000,
+        "accepted": 2465586,
+        "eligible_proposals": 8359697,
+        "unlike_bonds": 1602
+      },
+      {
+        "mcs": 20000,
+        "frame_sha256": "bd50f74b3859189fc9dcc8b8e1ec902341df1ff14f5795e66d1387ae79e71560",
+        "attempts": 81920000,
+        "accepted": 3245567,
+        "eligible_proposals": 10919106,
+        "unlike_bonds": 1564
+      },
+      {
+        "mcs": 30000,
+        "frame_sha256": "c52f00fbf4e0c226d3da78442c0f657a503e8fdc30a703559a8a3e7459ac671d",
+        "attempts": 122880000,
+        "accepted": 4776083,
+        "eligible_proposals": 15986665,
+        "unlike_bonds": 1632
+      },
+      {
+        "mcs": 50000,
+        "frame_sha256": "e97171b165ee1f959ffccb6854055c053ec23acac1ea70107d7bb77043f2f75e",
+        "attempts": 204800000,
+        "accepted": 7850854,
+        "eligible_proposals": 26136617,
+        "unlike_bonds": 1522
+      },
+      {
+        "mcs": 75000,
+        "frame_sha256": "4464c05b09b4ef4ad8c81c8371ee659f340d8415db25fd58847dadedf85f1824",
+        "attempts": 307200000,
+        "accepted": 11555138,
+        "eligible_proposals": 37155312,
+        "unlike_bonds": 1256
+      },
+      {
+        "mcs": 100000,
+        "frame_sha256": "b0a66e77b5c6f8734ee1c9f27dabed4b1add309fbdedf64aff3f1ef5b965678e",
+        "attempts": 409600000,
+        "accepted": 15183407,
+        "eligible_proposals": 47633456,
+        "unlike_bonds": 1274
+      }
+    ]
+  },
+  "L032_r01": {
+    "site_count": 32768,
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "case_sha256": "101fea94a48a1d1c809315af4d5cacaef8a32c489db207f479ce06c8305a1da5",
+    "sites_file_sha256": "ef81c5078536ffbce0ea67f4d848b75f9b4195286006b188e79a1cb5826c533b",
+    "kinetic_seed": 2232001,
+    "initial_seed": 1132001,
+    "occupations_sha256": "4fcbaf626b12167f0a44c429a7b9c510857f02df899e9e2498f96d4e9dc277fe",
+    "frames": [
+      {
+        "mcs": 0,
+        "frame_sha256": "9fc5020ea3c9bbfef56a090d3fccbb27a7948917af51be5d8c635505eaa449a5",
+        "attempts": 0,
+        "accepted": 0,
+        "eligible_proposals": 0,
+        "unlike_bonds": 49202
+      },
+      {
+        "mcs": 1,
+        "frame_sha256": "381490e33d76247c042cca43f18b695370803845959bf53b75652cb8c2069e89",
+        "attempts": 32768,
+        "accepted": 8070,
+        "eligible_proposals": 14937,
+        "unlike_bonds": 41896
+      },
+      {
+        "mcs": 3,
+        "frame_sha256": "277bf3bf109a9c139ed16a52af6cbf393e5fcf6e814d13d3c4c90d2a9eb54721",
+        "attempts": 98304,
+        "accepted": 18897,
+        "eligible_proposals": 41366,
+        "unlike_bonds": 38144
+      },
+      {
+        "mcs": 10,
+        "frame_sha256": "469ccaefe4628809bbf7a248feb95cd7c77c4f1a30abf21dfc2b922acc15bf15",
+        "attempts": 327680,
+        "accepted": 46962,
+        "eligible_proposals": 124702,
+        "unlike_bonds": 34074
+      },
+      {
+        "mcs": 20,
+        "frame_sha256": "61645680e02aba28d6f4ef705a60564d8c8c726a8b5f0236985156331421bebc",
+        "attempts": 655360,
+        "accepted": 79807,
+        "eligible_proposals": 233559,
+        "unlike_bonds": 31370
+      },
+      {
+        "mcs": 30,
+        "frame_sha256": "6a42d5bd446c4405eef88ff93a3fb73442e170a2d598f52900c7ac5b25e58d30",
+        "attempts": 983040,
+        "accepted": 109451,
+        "eligible_proposals": 335911,
+        "unlike_bonds": 30142
+      },
+      {
+        "mcs": 50,
+        "frame_sha256": "1f55283e092bac162ece7c3f3a50cd1a161835cd8713644c23bb78ef7544ec3f",
+        "attempts": 1638400,
+        "accepted": 164332,
+        "eligible_proposals": 531919,
+        "unlike_bonds": 28522
+      },
+      {
+        "mcs": 100,
+        "frame_sha256": "e99b9ebd72d1bbe77bf37c3ea3f8469b6c0da448162448339c87dcb3759612bb",
+        "attempts": 3276800,
+        "accepted": 284572,
+        "eligible_proposals": 979034,
+        "unlike_bonds": 25550
+      },
+      {
+        "mcs": 200,
+        "frame_sha256": "a6e55e4be27342c1f0b9dcdbadd4f60991d07e39817189311114356f67391f11",
+        "attempts": 6553600,
+        "accepted": 498179,
+        "eligible_proposals": 1791433,
+        "unlike_bonds": 22994
+      },
+      {
+        "mcs": 300,
+        "frame_sha256": "c55b46603a291994ddcddb25ba4444d3fb5b0b48febeea23b836d8648e8fa0da",
+        "attempts": 9830400,
+        "accepted": 692671,
+        "eligible_proposals": 2534554,
+        "unlike_bonds": 21604
+      },
+      {
+        "mcs": 500,
+        "frame_sha256": "15265e7bce778f01842ad0be46e2cf6b30cdc9e39cde82d9ceb9dcccfa943ba5",
+        "attempts": 16384000,
+        "accepted": 1049849,
+        "eligible_proposals": 3899063,
+        "unlike_bonds": 19350
+      },
+      {
+        "mcs": 1000,
+        "frame_sha256": "edf9840db74e96dd09757c938bd5765253dcc4b7326b53555cc5995b4e3a186b",
+        "attempts": 32768000,
+        "accepted": 1858111,
+        "eligible_proposals": 6959329,
+        "unlike_bonds": 17180
+      },
+      {
+        "mcs": 2000,
+        "frame_sha256": "45cd2769a7f04561977c0871c64cef6838c629cd31a6309fb02c11ba15cdf251",
+        "attempts": 65536000,
+        "accepted": 3343519,
+        "eligible_proposals": 12413996,
+        "unlike_bonds": 15720
+      },
+      {
+        "mcs": 3000,
+        "frame_sha256": "cd43ce1f5176fd6e1a2927dd8c92d0ca05c33ccd3d48fd547bd063b52c3a63ad",
+        "attempts": 98304000,
+        "accepted": 4745307,
+        "eligible_proposals": 17386009,
+        "unlike_bonds": 14780
+      },
+      {
+        "mcs": 5000,
+        "frame_sha256": "01b8bf0baa7eb2293abe247d746fe7959df07e754236eda58af688b7367464b8",
+        "attempts": 163840000,
+        "accepted": 7409675,
+        "eligible_proposals": 26496228,
+        "unlike_bonds": 13028
+      },
+      {
+        "mcs": 10000,
+        "frame_sha256": "14799195a1122962bd7ac0ae074017cd48370b1b15eeb8a0179450468f970bd7",
+        "attempts": 327680000,
+        "accepted": 13630669,
+        "eligible_proposals": 46565704,
+        "unlike_bonds": 11422
+      },
+      {
+        "mcs": 15000,
+        "frame_sha256": "554797a18cde7caf09c5bf15c56e8073483b88de258178e1b2b79f48195612cf",
+        "attempts": 491520000,
+        "accepted": 19528546,
+        "eligible_proposals": 64628116,
+        "unlike_bonds": 10584
+      },
+      {
+        "mcs": 20000,
+        "frame_sha256": "7e26ca5930ca11bf3973dc9c162e7129501f8f50d73d02d940f25a189306c8e0",
+        "attempts": 655360000,
+        "accepted": 25193493,
+        "eligible_proposals": 81454972,
+        "unlike_bonds": 9860
+      },
+      {
+        "mcs": 30000,
+        "frame_sha256": "5fc4f957ea247ea1d4f52c97b905f3ed7c3b1ec362518d25163abd1b9422fdae",
+        "attempts": 983040000,
+        "accepted": 36063695,
+        "eligible_proposals": 112154157,
+        "unlike_bonds": 8770
+      },
+      {
+        "mcs": 50000,
+        "frame_sha256": "5beb206dc4bc1a827dcee081110783e56b397afa10ffae24f3fc4a17dc4f700a",
+        "attempts": 1638400000,
+        "accepted": 57217038,
+        "eligible_proposals": 169655107,
+        "unlike_bonds": 8332
+      },
+      {
+        "mcs": 75000,
+        "frame_sha256": "ebe7d717e4221198b5c966847874b6c18a6d389127928ff83953f36b4c01ca91",
+        "attempts": 2457600000,
+        "accepted": 82940031,
+        "eligible_proposals": 236408129,
+        "unlike_bonds": 7930
+      },
+      {
+        "mcs": 100000,
+        "frame_sha256": "2cf5a0f9f683c016d29ffe0a84906732c19ddba56a15da6313a044ab37527f05",
+        "attempts": 3276800000,
+        "accepted": 107957788,
+        "eligible_proposals": 299845122,
+        "unlike_bonds": 7658
+      }
+    ]
+  },
+  "L032_r02": {
+    "site_count": 32768,
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "case_sha256": "da0834946087e4c6bec0e4470c5e33461337ffa73573a00a832829289d29d3c7",
+    "sites_file_sha256": "82f726962912dd74dd564d05cd7d3e84dbc8814913df74c8d60eeb18838feaa9",
+    "kinetic_seed": 2232002,
+    "initial_seed": 1132002,
+    "occupations_sha256": "528a5b50043d685b3974b269bc076ef82ec572c22a3e0aeb406fe823a989c636",
+    "frames": [
+      {
+        "mcs": 0,
+        "frame_sha256": "ecbb667f6efcb36eac8effbda55c2b1228a5bf3ea5a679a8ed9f69c2f1b6aa72",
+        "attempts": 0,
+        "accepted": 0,
+        "eligible_proposals": 0,
+        "unlike_bonds": 49208
+      },
+      {
+        "mcs": 1,
+        "frame_sha256": "ddd6948f140abc3cd5e072991a0bd0397a7ba35c453eeeeadd387568ff43eb40",
+        "attempts": 32768,
+        "accepted": 8173,
+        "eligible_proposals": 15041,
+        "unlike_bonds": 42002
+      },
+      {
+        "mcs": 3,
+        "frame_sha256": "44df1ea7f299acadc19feebdd640cc15b4624c2985ef0bd93e2cda27722a28f4",
+        "attempts": 98304,
+        "accepted": 19254,
+        "eligible_proposals": 41528,
+        "unlike_bonds": 38374
+      },
+      {
+        "mcs": 10,
+        "frame_sha256": "1baea46bdb820b55d09abbdcb9cb7dab9ad87d84947ddd5832c8706da720066f",
+        "attempts": 327680,
+        "accepted": 47877,
+        "eligible_proposals": 125563,
+        "unlike_bonds": 34154
+      },
+      {
+        "mcs": 20,
+        "frame_sha256": "3c682d3f1f17cc85f2e023d2da22de703819f043ddea71d1b356a8da2a6af13f",
+        "attempts": 655360,
+        "accepted": 80675,
+        "eligible_proposals": 234380,
+        "unlike_bonds": 31602
+      },
+      {
+        "mcs": 30,
+        "frame_sha256": "e57eb32b98f31e59569d70e69249f5b8296b0c749ed56b0aeedbb5c3f51e7b25",
+        "attempts": 983040,
+        "accepted": 110653,
+        "eligible_proposals": 337611,
+        "unlike_bonds": 30384
+      },
+      {
+        "mcs": 50,
+        "frame_sha256": "edd120acc9962a55c3d07bab3f84e1cf9db4386f5ba4adb5a65512531d4ef7a7",
+        "attempts": 1638400,
+        "accepted": 164426,
+        "eligible_proposals": 531964,
+        "unlike_bonds": 28120
+      },
+      {
+        "mcs": 100,
+        "frame_sha256": "cb4a5103e48877c1dbb18e25eeb64b6ad1c00fcd42971fb0d65b2610a147676e",
+        "attempts": 3276800,
+        "accepted": 282940,
+        "eligible_proposals": 977629,
+        "unlike_bonds": 25546
+      },
+      {
+        "mcs": 200,
+        "frame_sha256": "9af2c612b9a06512fdb89523a9fbb16dfe931bad2ab9a5ecdd0be97c0681d80c",
+        "attempts": 6553600,
+        "accepted": 494656,
+        "eligible_proposals": 1785606,
+        "unlike_bonds": 23178
+      },
+      {
+        "mcs": 300,
+        "frame_sha256": "91a96674a70d2d9d285d763dd2b03b91230ab66b67f492b3857d5112ced15874",
+        "attempts": 9830400,
+        "accepted": 686564,
+        "eligible_proposals": 2528717,
+        "unlike_bonds": 21520
+      },
+      {
+        "mcs": 500,
+        "frame_sha256": "23a2d6aca5f9ea80b20d4dba839b43d3b9151a0842000a2ad542355611cdf233",
+        "attempts": 16384000,
+        "accepted": 1043510,
+        "eligible_proposals": 3901254,
+        "unlike_bonds": 19560
+      },
+      {
+        "mcs": 1000,
+        "frame_sha256": "6a0602f832e3245141df8b3a131366b32d8d82a04eb93159a9cb4e987530aac8",
+        "attempts": 32768000,
+        "accepted": 1849787,
+        "eligible_proposals": 6955258,
+        "unlike_bonds": 17456
+      },
+      {
+        "mcs": 2000,
+        "frame_sha256": "e8a10c20a51876633edaca45086d7b1c92c8de355421b8ac9d85b53942143bb4",
+        "attempts": 65536000,
+        "accepted": 3321986,
+        "eligible_proposals": 12344365,
+        "unlike_bonds": 15372
+      },
+      {
+        "mcs": 3000,
+        "frame_sha256": "9c623ff90eced9c264d6f26842857d12b679c0d96b80f62f1971bff96ad88b1c",
+        "attempts": 98304000,
+        "accepted": 4706028,
+        "eligible_proposals": 17264517,
+        "unlike_bonds": 13848
+      },
+      {
+        "mcs": 5000,
+        "frame_sha256": "674a925e6645c666b6f85af219030c45b7264f2817ac7f4a5ff9f2ba317bc812",
+        "attempts": 163840000,
+        "accepted": 7326217,
+        "eligible_proposals": 26230440,
+        "unlike_bonds": 12978
+      },
+      {
+        "mcs": 10000,
+        "frame_sha256": "29e1e4917dda198792c6084961e5889d3a5099015a35c5e0b851ae3057d3488f",
+        "attempts": 327680000,
+        "accepted": 13656896,
+        "eligible_proposals": 47178183,
+        "unlike_bonds": 12106
+      },
+      {
+        "mcs": 15000,
+        "frame_sha256": "3afd5e635c2ce6a4ec8312055bd9b4c97edcfb72da174994a911eeef2ccc6aa6",
+        "attempts": 491520000,
+        "accepted": 19731797,
+        "eligible_proposals": 66341840,
+        "unlike_bonds": 10928
+      },
+      {
+        "mcs": 20000,
+        "frame_sha256": "b41a95f2623930d83852d68c50a232bc0b389055ea96a89c5a9dfe2ea1f16ed6",
+        "attempts": 655360000,
+        "accepted": 25566616,
+        "eligible_proposals": 84124752,
+        "unlike_bonds": 10378
+      },
+      {
+        "mcs": 30000,
+        "frame_sha256": "4dc73dbb8ead0da5eb79a21bde387ffecfb2b99ba2e2b8a0e9b21d841542223d",
+        "attempts": 983040000,
+        "accepted": 36709309,
+        "eligible_proposals": 116200819,
+        "unlike_bonds": 8948
+      },
+      {
+        "mcs": 50000,
+        "frame_sha256": "6be2b36d03a5ef1faffed0d16fbb0ce758e574a7d749adfc6b130f698764921a",
+        "attempts": 1638400000,
+        "accepted": 57745230,
+        "eligible_proposals": 172762229,
+        "unlike_bonds": 8094
+      },
+      {
+        "mcs": 75000,
+        "frame_sha256": "769af49b4ce6c53669023f84fa041b33390f7f954db718a0d77f6615647d9fd2",
+        "attempts": 2457600000,
+        "accepted": 83111734,
+        "eligible_proposals": 237089038,
+        "unlike_bonds": 7752
+      },
+      {
+        "mcs": 100000,
+        "frame_sha256": "f9427374bbb4ea1ce4f9ec052052248a2870884995f9a6ff3ee03d3a49ddac60",
+        "attempts": 3276800000,
+        "accepted": 108405803,
+        "eligible_proposals": 300524419,
+        "unlike_bonds": 7716
+      }
+    ]
+  },
+  "L032_r03": {
+    "site_count": 32768,
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "case_sha256": "25aeaa7435e01882694e859058c086263cd486eb6388add0e13b51ab4ebcd564",
+    "sites_file_sha256": "00c2ca43fcb82d3ae566e315eed42b014c9c5769a51cf11efa4ff0053e0fa214",
+    "kinetic_seed": 2232003,
+    "initial_seed": 1132003,
+    "occupations_sha256": "998ac7eb43fdb6ce3696ba1f69cff7c6c5ce6e00575346e5ee87de81165cb016",
+    "frames": [
+      {
+        "mcs": 0,
+        "frame_sha256": "b5f8d02fecf72b2bf397a51d3f6d32b99ab025c0d16860b6730040ac09c993a9",
+        "attempts": 0,
+        "accepted": 0,
+        "eligible_proposals": 0,
+        "unlike_bonds": 49036
+      },
+      {
+        "mcs": 1,
+        "frame_sha256": "cb0fcee629ad30a859f96946443cb9226fa48307469ce7631c665ba67d399600",
+        "attempts": 32768,
+        "accepted": 7938,
+        "eligible_proposals": 14763,
+        "unlike_bonds": 41892
+      },
+      {
+        "mcs": 3,
+        "frame_sha256": "76d2d9cba5690303d746da596f5de6dc50afb7113acb370a5b826231e5cd166c",
+        "attempts": 98304,
+        "accepted": 18830,
+        "eligible_proposals": 41451,
+        "unlike_bonds": 38302
+      },
+      {
+        "mcs": 10,
+        "frame_sha256": "17f9e95dbe5c6932fbf4dd6e38dc8635ec8a2a60624964a5f5e4915626e13b90",
+        "attempts": 327680,
+        "accepted": 46866,
+        "eligible_proposals": 125101,
+        "unlike_bonds": 34308
+      },
+      {
+        "mcs": 20,
+        "frame_sha256": "da40705b12d837fa33d2d1f9d2b1bc1f9aa277d32ab54d6a41ad19db0492a839",
+        "attempts": 655360,
+        "accepted": 80198,
+        "eligible_proposals": 234898,
+        "unlike_bonds": 31692
+      },
+      {
+        "mcs": 30,
+        "frame_sha256": "775eee634063b4c640d89959e3e8ef71cbbd59d183b8fb4312ca7985f50e5bc3",
+        "attempts": 983040,
+        "accepted": 110360,
+        "eligible_proposals": 337923,
+        "unlike_bonds": 30028
+      },
+      {
+        "mcs": 50,
+        "frame_sha256": "3be8d1004ab1c9718e145e30e48c4737d8f57c8b186a7abeec21353046712831",
+        "attempts": 1638400,
+        "accepted": 164212,
+        "eligible_proposals": 531133,
+        "unlike_bonds": 28258
+      },
+      {
+        "mcs": 100,
+        "frame_sha256": "fae5a2a41068b08cfbede4a6e03e64317a0f6caaba6427f9f60f14da2a04ca60",
+        "attempts": 3276800,
+        "accepted": 281371,
+        "eligible_proposals": 975309,
+        "unlike_bonds": 25908
+      },
+      {
+        "mcs": 200,
+        "frame_sha256": "b0f82fb9ae0f877a52f887a09f1076baf21ff97fabd42d259eadc63d16c3ddf6",
+        "attempts": 6553600,
+        "accepted": 489120,
+        "eligible_proposals": 1780167,
+        "unlike_bonds": 22960
+      },
+      {
+        "mcs": 300,
+        "frame_sha256": "482c14c73164dcecb5b0d8974fa6d61c90033b8bb427696ec89ef258366413df",
+        "attempts": 9830400,
+        "accepted": 683517,
+        "eligible_proposals": 2528572,
+        "unlike_bonds": 21820
+      },
+      {
+        "mcs": 500,
+        "frame_sha256": "0c9ef5962cfb96847d83c707637f4924374ae0846ef7a0c5d50044e6dea64510",
+        "attempts": 16384000,
+        "accepted": 1039073,
+        "eligible_proposals": 3906005,
+        "unlike_bonds": 20092
+      },
+      {
+        "mcs": 1000,
+        "frame_sha256": "f0cb0f192a31e180a0d0eccce9f7cc4e888225a1cdc5a4a12414a9f9252eada8",
+        "attempts": 32768000,
+        "accepted": 1859422,
+        "eligible_proposals": 7003962,
+        "unlike_bonds": 17502
+      },
+      {
+        "mcs": 2000,
+        "frame_sha256": "575a7c0b4f01f65ae086dbf16fa022ce6804593474bf5d03c399676ec0ff0d0c",
+        "attempts": 65536000,
+        "accepted": 3342764,
+        "eligible_proposals": 12425327,
+        "unlike_bonds": 15684
+      },
+      {
+        "mcs": 3000,
+        "frame_sha256": "7042314851052e232815a19ec4018950db137a0c695720f40bda56ddad97575a",
+        "attempts": 98304000,
+        "accepted": 4738385,
+        "eligible_proposals": 17327251,
+        "unlike_bonds": 14202
+      },
+      {
+        "mcs": 5000,
+        "frame_sha256": "c181a77b5a6733b5171a1f551b548bd384325c35f4ef30f9e70afaeb5a9198a9",
+        "attempts": 163840000,
+        "accepted": 7369509,
+        "eligible_proposals": 26281318,
+        "unlike_bonds": 13238
+      },
+      {
+        "mcs": 10000,
+        "frame_sha256": "71d3f88151544e33b2281f52d106b3a64ece3f5b42266e977ab7bb60c86ea70a",
+        "attempts": 327680000,
+        "accepted": 13687595,
+        "eligible_proposals": 47158068,
+        "unlike_bonds": 12042
+      },
+      {
+        "mcs": 15000,
+        "frame_sha256": "45f697288392d420783edd50c4a7a28700487fb33ee3ab93f6fe01dd58ebe66f",
+        "attempts": 491520000,
+        "accepted": 19761123,
+        "eligible_proposals": 66559989,
+        "unlike_bonds": 10970
+      },
+      {
+        "mcs": 20000,
+        "frame_sha256": "a2ee0524d86653c91b2f9a10689a277abbf71d4682e642a2d5b4fe1f3c1b3ddb",
+        "attempts": 655360000,
+        "accepted": 25671581,
+        "eligible_proposals": 84879157,
+        "unlike_bonds": 10846
+      },
+      {
+        "mcs": 30000,
+        "frame_sha256": "b26f90f68762bc1a564be0ffe34035ed64c1345de547d4e909312a3d3be43c19",
+        "attempts": 983040000,
+        "accepted": 37231900,
+        "eligible_proposals": 119863181,
+        "unlike_bonds": 9922
+      },
+      {
+        "mcs": 50000,
+        "frame_sha256": "ef5d1ddcd278429b703ed85c45b5d7bdefa6266db4b867943f14e42aa57f3e19",
+        "attempts": 1638400000,
+        "accepted": 59008912,
+        "eligible_proposals": 181360042,
+        "unlike_bonds": 8770
+      },
+      {
+        "mcs": 75000,
+        "frame_sha256": "640d9d6d6ea9d5c5149c529cb35c2ee9a9424976a1cc910efe82a1b75aa648bb",
+        "attempts": 2457600000,
+        "accepted": 84767883,
+        "eligible_proposals": 247026250,
+        "unlike_bonds": 7486
+      },
+      {
+        "mcs": 100000,
+        "frame_sha256": "69c2e92b8f5c03ae3671f829db57e16af86b70463ab021c94d89033defa5e487",
+        "attempts": 3276800000,
+        "accepted": 109695353,
+        "eligible_proposals": 307204735,
+        "unlike_bonds": 6602
+      }
+    ]
+  },
+  "L032_r04": {
+    "site_count": 32768,
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "case_sha256": "404ef45e93db98ebe1eb1122b7ff47d31e3a7bb458751f33ba06d582d5f150d8",
+    "sites_file_sha256": "73ac9a847b6f0d91e5138b4531a6b8ff5d30453dcc3982dedbc804bb648fdd6e",
+    "kinetic_seed": 2232004,
+    "initial_seed": 1132004,
+    "occupations_sha256": "a0b2dedb1b7cd5c5f054745ab8f42f6c1f4375edc44a7d8c6d054413a4a84940",
+    "frames": [
+      {
+        "mcs": 0,
+        "frame_sha256": "806358eba73b6bd7c63de6e532046885356a2adf8be18c54b31efd71a39917a0",
+        "attempts": 0,
+        "accepted": 0,
+        "eligible_proposals": 0,
+        "unlike_bonds": 49166
+      },
+      {
+        "mcs": 1,
+        "frame_sha256": "b049d2f09768d565e6b07b0d708ad1747aeefa9398b104a2a1ca717015d72410",
+        "attempts": 32768,
+        "accepted": 8112,
+        "eligible_proposals": 14837,
+        "unlike_bonds": 41940
+      },
+      {
+        "mcs": 3,
+        "frame_sha256": "a09e9f45b606e78f223e6d7d7a33442f13110b3fbc2c4996eac1bcdf54c49fb8",
+        "attempts": 98304,
+        "accepted": 18924,
+        "eligible_proposals": 41237,
+        "unlike_bonds": 38208
+      },
+      {
+        "mcs": 10,
+        "frame_sha256": "b2097ef7eb3c56cc0de025663f24c87cd21f53451a23024b2b7dc2329de93c8e",
+        "attempts": 327680,
+        "accepted": 47032,
+        "eligible_proposals": 124499,
+        "unlike_bonds": 34120
+      },
+      {
+        "mcs": 20,
+        "frame_sha256": "4cb1ebdbe5c2b53dcdf8eb7b224e54af646f27e72dbd5600f1f52f8c97429419",
+        "attempts": 655360,
+        "accepted": 80148,
+        "eligible_proposals": 233136,
+        "unlike_bonds": 31520
+      },
+      {
+        "mcs": 30,
+        "frame_sha256": "6cd4df51b977ba1c4bc659ebebf2d2cb19cb79b854adaee733f039041c6b54aa",
+        "attempts": 983040,
+        "accepted": 109487,
+        "eligible_proposals": 335449,
+        "unlike_bonds": 30084
+      },
+      {
+        "mcs": 50,
+        "frame_sha256": "8753f4dad2c180a8e0dc8f713507fe6e11370ae61d438437354f077ea6a2cf78",
+        "attempts": 1638400,
+        "accepted": 163465,
+        "eligible_proposals": 529205,
+        "unlike_bonds": 27982
+      },
+      {
+        "mcs": 100,
+        "frame_sha256": "997074744cf50ccd0db6c1267f864b09577e3c0e531446ccb0bf85eddbefc47b",
+        "attempts": 3276800,
+        "accepted": 281976,
+        "eligible_proposals": 974818,
+        "unlike_bonds": 25720
+      },
+      {
+        "mcs": 200,
+        "frame_sha256": "d536ded7a837014f4fddb7a783ee56b8a25925a2e4f3e744cff7d3cc2351b3ab",
+        "attempts": 6553600,
+        "accepted": 491660,
+        "eligible_proposals": 1776461,
+        "unlike_bonds": 23054
+      },
+      {
+        "mcs": 300,
+        "frame_sha256": "393854f36db72ea36a32a97f82ebe8f0b0b67124be8104a50b55b07dfa90d6fb",
+        "attempts": 9830400,
+        "accepted": 684280,
+        "eligible_proposals": 2519808,
+        "unlike_bonds": 21428
+      },
+      {
+        "mcs": 500,
+        "frame_sha256": "403be1013a7749a00aa8e9ffb8e2ba7b8a8cf6099c68fce5de2b15d2328d3e85",
+        "attempts": 16384000,
+        "accepted": 1047872,
+        "eligible_proposals": 3906028,
+        "unlike_bonds": 19864
+      },
+      {
+        "mcs": 1000,
+        "frame_sha256": "9b65a6d204d96b62d2cbc787005a6ac4c1eec67c6c8ad365cbe68c12af22bcb9",
+        "attempts": 32768000,
+        "accepted": 1867042,
+        "eligible_proposals": 7019654,
+        "unlike_bonds": 17694
+      },
+      {
+        "mcs": 2000,
+        "frame_sha256": "dcae3deb1e5e4ea99fc9d3758b20cbebe7acba089a06db02d45e37042a91ebb0",
+        "attempts": 65536000,
+        "accepted": 3354830,
+        "eligible_proposals": 12465337,
+        "unlike_bonds": 15184
+      },
+      {
+        "mcs": 3000,
+        "frame_sha256": "92a1070ff11b4207203b5e49fb619e7e9d299df858e4a751108df3d5858a3de0",
+        "attempts": 98304000,
+        "accepted": 4742233,
+        "eligible_proposals": 17387418,
+        "unlike_bonds": 14188
+      },
+      {
+        "mcs": 5000,
+        "frame_sha256": "2623fc636bd79888107aa84c99edba2cc319f6207d9c9e905755e7d51730171a",
+        "attempts": 163840000,
+        "accepted": 7373503,
+        "eligible_proposals": 26402808,
+        "unlike_bonds": 13164
+      },
+      {
+        "mcs": 10000,
+        "frame_sha256": "a9a363ffb9a38cfc888b39fbc741171c2a9ae8f14d9c38000042235b892a303e",
+        "attempts": 327680000,
+        "accepted": 13643630,
+        "eligible_proposals": 47173491,
+        "unlike_bonds": 11934
+      },
+      {
+        "mcs": 15000,
+        "frame_sha256": "6127db120286ca84daf47f29e0a55d09cfca360d7691f237c66d047005ddb0f8",
+        "attempts": 491520000,
+        "accepted": 19686859,
+        "eligible_proposals": 66456269,
+        "unlike_bonds": 10712
+      },
+      {
+        "mcs": 20000,
+        "frame_sha256": "56586d6dbfa1594ef87661b4eeaec64708293098a2e445fcca988016eacf98d4",
+        "attempts": 655360000,
+        "accepted": 25574869,
+        "eligible_proposals": 84615747,
+        "unlike_bonds": 10750
+      },
+      {
+        "mcs": 30000,
+        "frame_sha256": "0f1697f0936e8e9166e027bc676fafbdb4518a5b3bb8ad5568f1b86a981b0478",
+        "attempts": 983040000,
+        "accepted": 36850834,
+        "eligible_proposals": 117927005,
+        "unlike_bonds": 9576
+      },
+      {
+        "mcs": 50000,
+        "frame_sha256": "ecc178b3215e6bf7f4a40bfae6638b53c1a8487360ff06891ce8c1e95a59a691",
+        "attempts": 1638400000,
+        "accepted": 58425995,
+        "eligible_proposals": 178417829,
+        "unlike_bonds": 8600
+      },
+      {
+        "mcs": 75000,
+        "frame_sha256": "7c1f402fc9cb6e9a2babad7ecc4ffe44e875cc0a18c155430ba2fb99fe3b5123",
+        "attempts": 2457600000,
+        "accepted": 84314030,
+        "eligible_proposals": 245777326,
+        "unlike_bonds": 7782
+      },
+      {
+        "mcs": 100000,
+        "frame_sha256": "7c3c264deb68b537f8eeb14d7be3ca8cebbb045832fc6b10db380cdfd562b1e0",
+        "attempts": 3276800000,
+        "accepted": 109493809,
+        "eligible_proposals": 309514543,
+        "unlike_bonds": 7524
+      }
+    ]
+  },
+  "L064_r01": {
+    "site_count": 262144,
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "case_sha256": "e912bbc85529471c0df24b862ce1788a6e412cbd0a58e6602786e97a564484ac",
+    "sites_file_sha256": "2d027a297549c606d273d20a3a2aeaab3d9d310de7e6421f401aceb0a50c0ba5",
+    "kinetic_seed": 2264001,
+    "initial_seed": 1164001,
+    "occupations_sha256": "0924efa52ee00c29ff94575a1379ee8c42191ee9cc7778795b382b8e822235d1",
+    "frames": [
+      {
+        "mcs": 0,
+        "frame_sha256": "0ff3f62f602bb63c2fd663c7da67e27742dc266ee45ff920539fc891c4d68564",
+        "attempts": 0,
+        "accepted": 0,
+        "eligible_proposals": 0,
+        "unlike_bonds": 393480
+      },
+      {
+        "mcs": 1,
+        "frame_sha256": "cc5a17116c4834be2aaef877b936cf11bf0171ab9c22aa4271e62d4f0436be85",
+        "attempts": 262144,
+        "accepted": 64164,
+        "eligible_proposals": 118388,
+        "unlike_bonds": 335444
+      },
+      {
+        "mcs": 3,
+        "frame_sha256": "489bd0c991c79c6c04ae7b5f1d826932aa17ffc182c0c9cae7c0822cf723f7a5",
+        "attempts": 786432,
+        "accepted": 151199,
+        "eligible_proposals": 330529,
+        "unlike_bonds": 305506
+      },
+      {
+        "mcs": 10,
+        "frame_sha256": "710367415f4a92a3ad43a2eca666fc27a3c6ad43ea03fd30d7915743f76d64f4",
+        "attempts": 2621440,
+        "accepted": 377005,
+        "eligible_proposals": 999566,
+        "unlike_bonds": 273348
+      },
+      {
+        "mcs": 20,
+        "frame_sha256": "dfdd6aae617f8b3fdf6283fcacc89390bac43c451f7c5eb63ce7c4af6d608291",
+        "attempts": 5242880,
+        "accepted": 643208,
+        "eligible_proposals": 1875602,
+        "unlike_bonds": 253216
+      },
+      {
+        "mcs": 30,
+        "frame_sha256": "e798f366e21ffaae63fc9ccf50c5867e1e97f7502bd319628f7a947a6b62c51a",
+        "attempts": 7864320,
+        "accepted": 881105,
+        "eligible_proposals": 2699274,
+        "unlike_bonds": 241918
+      },
+      {
+        "mcs": 50,
+        "frame_sha256": "ec858ab2774bf8338c523d0c84b345a47abdf1cb46554bab37fee82ca50ea12f",
+        "attempts": 13107200,
+        "accepted": 1313617,
+        "eligible_proposals": 4249066,
+        "unlike_bonds": 225344
+      },
+      {
+        "mcs": 100,
+        "frame_sha256": "d97ec1f2e13e5f28a9aeeeebbe1a3afbc71d8e9c296f5d6c30f7bba7b8dfa26e",
+        "attempts": 26214400,
+        "accepted": 2268092,
+        "eligible_proposals": 7817189,
+        "unlike_bonds": 204492
+      },
+      {
+        "mcs": 200,
+        "frame_sha256": "af9fa66e1b24049d7c96f9130d8522905eefb76627452e70495a07eb3a00e76f",
+        "attempts": 52428800,
+        "accepted": 3959728,
+        "eligible_proposals": 14279296,
+        "unlike_bonds": 184672
+      },
+      {
+        "mcs": 300,
+        "frame_sha256": "5b4b375e5ad3f6bf2760ab7d8faa57fff8bba9ced4f81be60a2e3a6d8f1ce5f3",
+        "attempts": 78643200,
+        "accepted": 5493289,
+        "eligible_proposals": 20224345,
+        "unlike_bonds": 172938
+      },
+      {
+        "mcs": 500,
+        "frame_sha256": "3c1f4a0f57c6663984737b1c4ef2772906b823430efbf9f5f5b19b562cc80c42",
+        "attempts": 131072000,
+        "accepted": 8345254,
+        "eligible_proposals": 31241463,
+        "unlike_bonds": 158984
+      },
+      {
+        "mcs": 1000,
+        "frame_sha256": "0ece6c99c606bc182a574b16a8254c7156edf4b74719ed01b842634526b80d35",
+        "attempts": 262144000,
+        "accepted": 14889425,
+        "eligible_proposals": 56157557,
+        "unlike_bonds": 142406
+      },
+      {
+        "mcs": 2000,
+        "frame_sha256": "098724f7b1d1af523d678bcb7100cd7d3f2a71b2759009be100cb968ecec2551",
+        "attempts": 524288000,
+        "accepted": 26836549,
+        "eligible_proposals": 100246258,
+        "unlike_bonds": 124900
+      },
+      {
+        "mcs": 3000,
+        "frame_sha256": "b05cbd50196bb51167a03a6bc3603a955640394a241bcc53a908da54bb370f5d",
+        "attempts": 786432000,
+        "accepted": 38049301,
+        "eligible_proposals": 140308597,
+        "unlike_bonds": 115812
+      },
+      {
+        "mcs": 5000,
+        "frame_sha256": "bf5ce4454400503816e06a31ea2254947d357ae5941b0f1436438fa2e3603ab1",
+        "attempts": 1310720000,
+        "accepted": 59460055,
+        "eligible_proposals": 214319908,
+        "unlike_bonds": 106818
+      }
+    ]
+  },
+  "L064_r02": {
+    "site_count": 262144,
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "case_sha256": "8dfff4faca225b1a6ace95fb4d05379f7fe4e631225787710143209c41c3d5e9",
+    "sites_file_sha256": "f60f0b1b1b916ba0b546b85b7e944588400b26644a5db64f609fcda1e29ddca2",
+    "kinetic_seed": 2264002,
+    "initial_seed": 1164002,
+    "occupations_sha256": "99dba4c1f289785b061f37b17d72d43e7de601c670118738a1c971811cc24415",
+    "frames": [
+      {
+        "mcs": 0,
+        "frame_sha256": "0d61a09b869e9e23a1bdd3e87ee21f332907ae2b0deb01cf00f2759ac6f2bca0",
+        "attempts": 0,
+        "accepted": 0,
+        "eligible_proposals": 0,
+        "unlike_bonds": 393336
+      },
+      {
+        "mcs": 1,
+        "frame_sha256": "234e08d99ea08638bfb7cce23dd4970cd6269ff5d5212d86ffd46e5276efc284",
+        "attempts": 262144,
+        "accepted": 64224,
+        "eligible_proposals": 118807,
+        "unlike_bonds": 334486
+      },
+      {
+        "mcs": 3,
+        "frame_sha256": "d71dfada8890c20908c01e89f2dbcd906dafea27a74a0c04b126ae58ef478c69",
+        "attempts": 786432,
+        "accepted": 150607,
+        "eligible_proposals": 329980,
+        "unlike_bonds": 304974
+      },
+      {
+        "mcs": 10,
+        "frame_sha256": "d4d90b75f384f0a40916986f865ec6631025da7606acd268fcd35bdf9fe8157c",
+        "attempts": 2621440,
+        "accepted": 376043,
+        "eligible_proposals": 997331,
+        "unlike_bonds": 272396
+      },
+      {
+        "mcs": 20,
+        "frame_sha256": "9b73dca0fc0f0366de5ef7bac51207bba2784e1629575952f972b849f5e0d5a9",
+        "attempts": 5242880,
+        "accepted": 641390,
+        "eligible_proposals": 1870888,
+        "unlike_bonds": 253190
+      },
+      {
+        "mcs": 30,
+        "frame_sha256": "51481e4a9b264193960772a014e43ed918d137051ef5c2ed8d345d558b7e3a34",
+        "attempts": 7864320,
+        "accepted": 879307,
+        "eligible_proposals": 2693685,
+        "unlike_bonds": 240748
+      },
+      {
+        "mcs": 50,
+        "frame_sha256": "52393969133ef1e29d18b4a389490b1c5e40b273f97780917a9160f30c9bcbfb",
+        "attempts": 13107200,
+        "accepted": 1307470,
+        "eligible_proposals": 4242951,
+        "unlike_bonds": 225202
+      },
+      {
+        "mcs": 100,
+        "frame_sha256": "fd147a7c979226985ba98e9f279342e108f1da85190550632cd9e2a8d707cb64",
+        "attempts": 26214400,
+        "accepted": 2256205,
+        "eligible_proposals": 7802507,
+        "unlike_bonds": 204734
+      },
+      {
+        "mcs": 200,
+        "frame_sha256": "081ef68899f3b1d442dafecc91af38be85d2127e4c62fde042b384230bd7f685",
+        "attempts": 52428800,
+        "accepted": 3936004,
+        "eligible_proposals": 14258760,
+        "unlike_bonds": 184088
+      },
+      {
+        "mcs": 300,
+        "frame_sha256": "97a173ffe423ffea0432188b5b4599e5d5b3438e54458880bb2a775e84c65c6f",
+        "attempts": 78643200,
+        "accepted": 5479371,
+        "eligible_proposals": 20212974,
+        "unlike_bonds": 173154
+      },
+      {
+        "mcs": 500,
+        "frame_sha256": "ff5207d44462a9cf8bae93f964e536f2aae23c896fad837943aa12da8ce17659",
+        "attempts": 131072000,
+        "accepted": 8340353,
+        "eligible_proposals": 31241277,
+        "unlike_bonds": 158690
+      },
+      {
+        "mcs": 1000,
+        "frame_sha256": "d8e0ff7104f5e1c205289cc2553ef8a010730a3df433066d37a180350250c4d4",
+        "attempts": 262144000,
+        "accepted": 14860250,
+        "eligible_proposals": 56033588,
+        "unlike_bonds": 141928
+      },
+      {
+        "mcs": 2000,
+        "frame_sha256": "5eaf9322b04da87d68aab8cb98e820bd893243d51617e4a6d34c4411520ab870",
+        "attempts": 524288000,
+        "accepted": 26805451,
+        "eligible_proposals": 99986231,
+        "unlike_bonds": 125076
+      },
+      {
+        "mcs": 3000,
+        "frame_sha256": "135cb28c1a3192f1b46419251b9da3006a2755ac67566169f8603c2d6bf0e64e",
+        "attempts": 786432000,
+        "accepted": 38069149,
+        "eligible_proposals": 140162390,
+        "unlike_bonds": 116408
+      },
+      {
+        "mcs": 5000,
+        "frame_sha256": "5472cb7e8c9ca3d8fda2e3e6d41e0385cf935349771edfbc9dba5b4f15f25fa3",
+        "attempts": 1310720000,
+        "accepted": 59482529,
+        "eligible_proposals": 214161434,
+        "unlike_bonds": 106590
+      }
+    ]
+  },
+  "L064_r03": {
+    "site_count": 262144,
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "case_sha256": "7feaef00bb0747e776cf0e81c927fd8d418f46c4c1a0da2d8e23d43d270bc36d",
+    "sites_file_sha256": "78b76698f1762ab88a84941cfbc838bfa186f6e042ac3f44d107739986844181",
+    "kinetic_seed": 2264003,
+    "initial_seed": 1164003,
+    "occupations_sha256": "51a9fd19e77c5d738459a0aba55f64ef5fcba29b9f94eeb37c4c56371f3b6d21",
+    "frames": [
+      {
+        "mcs": 0,
+        "frame_sha256": "839d857046f3cfb989c2a4b097f8060167950fab0cbf01a9d63052e166a6a6e7",
+        "attempts": 0,
+        "accepted": 0,
+        "eligible_proposals": 0,
+        "unlike_bonds": 393322
+      },
+      {
+        "mcs": 1,
+        "frame_sha256": "678d5abf0ec46cd6805681d2d49b2a85c1ca54b79cbe7ee7d2cdb9bdb8b89a51",
+        "attempts": 262144,
+        "accepted": 64359,
+        "eligible_proposals": 118682,
+        "unlike_bonds": 335414
+      },
+      {
+        "mcs": 3,
+        "frame_sha256": "da08e38d3a928793e1d69697c17b30db0c46d37c86de2b0b6a23b3ddd32267b3",
+        "attempts": 786432,
+        "accepted": 151714,
+        "eligible_proposals": 331850,
+        "unlike_bonds": 306082
+      },
+      {
+        "mcs": 10,
+        "frame_sha256": "975c1f50f09c1b37bde540577d3483500acc41a9adf467f82fbcaff38c2d83c4",
+        "attempts": 2621440,
+        "accepted": 377507,
+        "eligible_proposals": 999779,
+        "unlike_bonds": 273084
+      },
+      {
+        "mcs": 20,
+        "frame_sha256": "70a60b9b0af21c43af8fb1a2fce36544e75034b3015ebefbcb4ed1921efc8d2d",
+        "attempts": 5242880,
+        "accepted": 641181,
+        "eligible_proposals": 1873036,
+        "unlike_bonds": 253042
+      },
+      {
+        "mcs": 30,
+        "frame_sha256": "4c14ff74a7a09061e86e20d44e6c3e2384f1767dae8a4527392d0ea7772d4c92",
+        "attempts": 7864320,
+        "accepted": 878672,
+        "eligible_proposals": 2695883,
+        "unlike_bonds": 241930
+      },
+      {
+        "mcs": 50,
+        "frame_sha256": "fde0c1fa80d2031b232a47d4491230253598093be4f5172ea453717c25e70c1f",
+        "attempts": 13107200,
+        "accepted": 1310774,
+        "eligible_proposals": 4251088,
+        "unlike_bonds": 225812
+      },
+      {
+        "mcs": 100,
+        "frame_sha256": "fd61d8a0b1e3bb71b10840fcef2383dc4c33290cb12d5d4935fa1fc813f609ae",
+        "attempts": 26214400,
+        "accepted": 2262941,
+        "eligible_proposals": 7824717,
+        "unlike_bonds": 205572
+      },
+      {
+        "mcs": 200,
+        "frame_sha256": "63e7a5d52930ea037195b53e474c80bcc2d871ad2dbe385f41246e6caf0f2f74",
+        "attempts": 52428800,
+        "accepted": 3945529,
+        "eligible_proposals": 14278382,
+        "unlike_bonds": 184504
+      },
+      {
+        "mcs": 300,
+        "frame_sha256": "76ce1dee3154dc370d3751cb2c38098b0d16107f7ce72871f44876cbe930e2b0",
+        "attempts": 78643200,
+        "accepted": 5491265,
+        "eligible_proposals": 20233140,
+        "unlike_bonds": 172604
+      },
+      {
+        "mcs": 500,
+        "frame_sha256": "19fa2c77b5bf5a6b1db6e3c83b4d3c44347b14d7dd9ed4a433edd0d7358a1d89",
+        "attempts": 131072000,
+        "accepted": 8351086,
+        "eligible_proposals": 31234084,
+        "unlike_bonds": 158354
+      },
+      {
+        "mcs": 1000,
+        "frame_sha256": "33eb81b532cde35d5705066d561dbb1388281899763a981e6211770d76efafe5",
+        "attempts": 262144000,
+        "accepted": 14861594,
+        "eligible_proposals": 55923840,
+        "unlike_bonds": 139404
+      },
+      {
+        "mcs": 2000,
+        "frame_sha256": "7cc0007edb34eb3999e4cbd345eedc19cdd74579c4f1c4d4e4f986f767f58dbf",
+        "attempts": 524288000,
+        "accepted": 26739506,
+        "eligible_proposals": 99417865,
+        "unlike_bonds": 123342
+      },
+      {
+        "mcs": 3000,
+        "frame_sha256": "275075830ce19207dbe89623ea94fe61a1b75e3de835347c22783a804abeae92",
+        "attempts": 786432000,
+        "accepted": 37864673,
+        "eligible_proposals": 138756996,
+        "unlike_bonds": 114648
+      },
+      {
+        "mcs": 5000,
+        "frame_sha256": "d5dba46488fb489e13362c7f2299cc863963fb2ecd7fd023e4436794e6994816",
+        "attempts": 1310720000,
+        "accepted": 59042667,
+        "eligible_proposals": 211343107,
+        "unlike_bonds": 105500
+      }
+    ]
+  },
+  "L064_r04": {
+    "site_count": 262144,
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "case_sha256": "169c7d36e7aed571872e6eb89ac506a67d9ee49be47490eacd700fb40448fe8c",
+    "sites_file_sha256": "064a627225d3cd229cef5a75e4c3646934ab842ca373468fe102d95dbd41c68e",
+    "kinetic_seed": 2264004,
+    "initial_seed": 1164004,
+    "occupations_sha256": "5ada872628fed992e317a3d68c35c1d063cec1853f759cbd94c5db5d2de1c7dd",
+    "frames": [
+      {
+        "mcs": 0,
+        "frame_sha256": "2ba1528fbbdeda62f53e20ad0f4b0328734828b908a48f029a68855233de7ffa",
+        "attempts": 0,
+        "accepted": 0,
+        "eligible_proposals": 0,
+        "unlike_bonds": 392948
+      },
+      {
+        "mcs": 1,
+        "frame_sha256": "0471067bc27869db6427f988cc4f2d1ca970268f00557e820d6c79063c92924b",
+        "attempts": 262144,
+        "accepted": 64251,
+        "eligible_proposals": 119002,
+        "unlike_bonds": 335082
+      },
+      {
+        "mcs": 3,
+        "frame_sha256": "cab048f84a336a4d09db1c90c9c8513c17620c5970c13dd01261167ab56a0b68",
+        "attempts": 786432,
+        "accepted": 151413,
+        "eligible_proposals": 331318,
+        "unlike_bonds": 305726
+      },
+      {
+        "mcs": 10,
+        "frame_sha256": "90eff2ff9f2e54ce71bba84be9413cf81037f18e6af484497f1baff6f04ca019",
+        "attempts": 2621440,
+        "accepted": 377890,
+        "eligible_proposals": 998531,
+        "unlike_bonds": 272790
+      },
+      {
+        "mcs": 20,
+        "frame_sha256": "1856085d60b9fb2a148b38361660599441cef063b37606266f9bf132867d489c",
+        "attempts": 5242880,
+        "accepted": 643613,
+        "eligible_proposals": 1872256,
+        "unlike_bonds": 253492
+      },
+      {
+        "mcs": 30,
+        "frame_sha256": "7736752136b339bb120d2c1123eb3762a61f5e04f4908f4ecabc82ad005712fb",
+        "attempts": 7864320,
+        "accepted": 882214,
+        "eligible_proposals": 2697111,
+        "unlike_bonds": 242418
+      },
+      {
+        "mcs": 50,
+        "frame_sha256": "ac9159ef1974038312256a07376cfea8ebb4bc1ea157a0917421eb24e1bca331",
+        "attempts": 13107200,
+        "accepted": 1315445,
+        "eligible_proposals": 4254141,
+        "unlike_bonds": 226528
+      },
+      {
+        "mcs": 100,
+        "frame_sha256": "369cb0cebe59fdaf5ba5562c506562ba79775fb3e914408d72fea492870b8b27",
+        "attempts": 26214400,
+        "accepted": 2270604,
+        "eligible_proposals": 7829055,
+        "unlike_bonds": 205028
+      },
+      {
+        "mcs": 200,
+        "frame_sha256": "71dcc529f66a3e7ac1f0f3bd0446a53a72b391c0f5326d57a129093dd60840ec",
+        "attempts": 52428800,
+        "accepted": 3957443,
+        "eligible_proposals": 14298779,
+        "unlike_bonds": 184352
+      },
+      {
+        "mcs": 300,
+        "frame_sha256": "80afc57b25953c6407a6b40604ed14dfb3feae62d67444c90bcf11a8a173262c",
+        "attempts": 78643200,
+        "accepted": 5493370,
+        "eligible_proposals": 20232512,
+        "unlike_bonds": 172754
+      },
+      {
+        "mcs": 500,
+        "frame_sha256": "19aebe7b26e3a3bfb13ddb34abcd7d71bef81312dd381fed31aa792d91a544e7",
+        "attempts": 131072000,
+        "accepted": 8343233,
+        "eligible_proposals": 31208441,
+        "unlike_bonds": 158530
+      },
+      {
+        "mcs": 1000,
+        "frame_sha256": "d42895477ebba13863ed396afa3d8d8fa1e997eeb1e3bd247c83816593707540",
+        "attempts": 262144000,
+        "accepted": 14876139,
+        "eligible_proposals": 56066811,
+        "unlike_bonds": 141032
+      },
+      {
+        "mcs": 2000,
+        "frame_sha256": "ff35bb079c69d54fa1287af2000207376c1369d7c30dc320f1f8100ca74a7b34",
+        "attempts": 524288000,
+        "accepted": 26851541,
+        "eligible_proposals": 100164980,
+        "unlike_bonds": 124770
+      },
+      {
+        "mcs": 3000,
+        "frame_sha256": "5eec5b7ca58104b3788e39cc83b26a136261748bb9f9a0be2498811237b0b543",
+        "attempts": 786432000,
+        "accepted": 38097892,
+        "eligible_proposals": 140353308,
+        "unlike_bonds": 116256
+      },
+      {
+        "mcs": 5000,
+        "frame_sha256": "764ddff2f936fad904140c2d3274a9a95206125a76ddb36b4c5669b387d5fbf2",
+        "attempts": 1310720000,
+        "accepted": 59482959,
+        "eligible_proposals": 214263963,
+        "unlike_bonds": 104870
+      }
+    ]
+  }
+}

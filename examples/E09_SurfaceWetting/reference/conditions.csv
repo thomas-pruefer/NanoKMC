@@ -1,0 +1,9 @@
+wall,attraction,end,late_geometry_valid,paths,independent_units,angle,se,time_test,preparation_test,all_test_windows_geometry,status
+smooth,0.3,600000,4,4,4,117.33398647107731,4.299205026455514,False,False,True,Geometry-valid finite-time estimate
+smooth,0.5,600000,4,4,4,90.22986190384422,2.1052710768357574,False,False,True,Geometry-valid finite-time estimate
+smooth,0.7,600000,4,4,4,60.242171822849734,2.795784492623814,False,False,True,Geometry-valid finite-time estimate
+smooth,0.9,120000,3,4,3,31.6131125998497,2.2228686888517855,,,,Geometry-valid finite-time estimate
+rough,0.3,600000,6,6,3,140.41083029766168,3.246063912485642,False,False,True,Geometry-valid finite-time estimate
+rough,0.5,600000,6,6,3,94.13539869898098,2.0277173364686876,False,False,True,Geometry-valid finite-time estimate
+rough,0.7,600000,6,6,3,51.45994257529852,1.973144354169496,False,False,True,Geometry-valid finite-time estimate
+rough,0.9,120000,0,6,0,,,,,,No compact-cap estimate

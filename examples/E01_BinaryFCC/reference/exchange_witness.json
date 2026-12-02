@@ -1,0 +1,319 @@
+{
+  "model": "Periodic FCC with first-neighbour exchange, symmetric pair matrix",
+  "coordinate_unit": "a/2",
+  "signed_offset_source_to_destination": [
+    -1,
+    0,
+    1
+  ],
+  "temperatures": [
+    0.5,
+    1.0
+  ],
+  "pair_matrix": [
+    [
+      -0.5,
+      0.0
+    ],
+    [
+      0.0,
+      -0.5
+    ]
+  ],
+  "donor_site": 2,
+  "acceptor_site": 15874,
+  "actual_event": false,
+  "species_A_before": 5,
+  "species_A_after": 2,
+  "H_before": -33411.0,
+  "H_after_hypothetical_swap": -33408.0,
+  "delta": 3.0,
+  "all_undirected_edges": 98304,
+  "source_shell_before": [
+    {
+      "offset": [
+        -1,
+        -1,
+        0
+      ],
+      "site_id": 16370,
+      "label": "B"
+    },
+    {
+      "offset": [
+        -1,
+        0,
+        -1
+      ],
+      "site_id": 15873,
+      "label": "A"
+    },
+    {
+      "offset": [
+        -1,
+        0,
+        1
+      ],
+      "site_id": 15874,
+      "label": "B"
+    },
+    {
+      "offset": [
+        -1,
+        1,
+        0
+      ],
+      "site_id": 15890,
+      "label": "B"
+    },
+    {
+      "offset": [
+        0,
+        -1,
+        -1
+      ],
+      "site_id": 497,
+      "label": "B"
+    },
+    {
+      "offset": [
+        0,
+        -1,
+        1
+      ],
+      "site_id": 498,
+      "label": "B"
+    },
+    {
+      "offset": [
+        0,
+        1,
+        -1
+      ],
+      "site_id": 17,
+      "label": "B"
+    },
+    {
+      "offset": [
+        0,
+        1,
+        1
+      ],
+      "site_id": 18,
+      "label": "A"
+    },
+    {
+      "offset": [
+        1,
+        -1,
+        0
+      ],
+      "site_id": 1010,
+      "label": "B"
+    },
+    {
+      "offset": [
+        1,
+        0,
+        -1
+      ],
+      "site_id": 513,
+      "label": "A"
+    },
+    {
+      "offset": [
+        1,
+        0,
+        1
+      ],
+      "site_id": 514,
+      "label": "A"
+    },
+    {
+      "offset": [
+        1,
+        1,
+        0
+      ],
+      "site_id": 530,
+      "label": "A"
+    }
+  ],
+  "destination_shell_after": [
+    {
+      "offset": [
+        -1,
+        -1,
+        0
+      ],
+      "site_id": 15858,
+      "label": "B"
+    },
+    {
+      "offset": [
+        -1,
+        0,
+        -1
+      ],
+      "site_id": 15362,
+      "label": "B"
+    },
+    {
+      "offset": [
+        -1,
+        0,
+        1
+      ],
+      "site_id": 15363,
+      "label": "A"
+    },
+    {
+      "offset": [
+        -1,
+        1,
+        0
+      ],
+      "site_id": 15378,
+      "label": "B"
+    },
+    {
+      "offset": [
+        0,
+        -1,
+        -1
+      ],
+      "site_id": 16370,
+      "label": "B"
+    },
+    {
+      "offset": [
+        0,
+        -1,
+        1
+      ],
+      "site_id": 16371,
+      "label": "B"
+    },
+    {
+      "offset": [
+        0,
+        1,
+        -1
+      ],
+      "site_id": 15890,
+      "label": "B"
+    },
+    {
+      "offset": [
+        0,
+        1,
+        1
+      ],
+      "site_id": 15891,
+      "label": "B"
+    },
+    {
+      "offset": [
+        1,
+        -1,
+        0
+      ],
+      "site_id": 498,
+      "label": "B"
+    },
+    {
+      "offset": [
+        1,
+        0,
+        -1
+      ],
+      "site_id": 2,
+      "label": "B"
+    },
+    {
+      "offset": [
+        1,
+        0,
+        1
+      ],
+      "site_id": 3,
+      "label": "B"
+    },
+    {
+      "offset": [
+        1,
+        1,
+        0
+      ],
+      "site_id": 18,
+      "label": "A"
+    }
+  ],
+  "pooled_witness_classes": [
+    -7,
+    -6,
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "number_of_pooled_witnesses": 106,
+  "acceptance_given_proposal": {
+    "0.5": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.1353352832366127,
+      0.01831563888873418,
+      0.0024787521766663585,
+      0.00033546262790251185,
+      4.5399929762484854e-05,
+      6.14421235332821e-06,
+      8.315287191035679e-07
+    ],
+    "1.0": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.36787944117144233,
+      0.1353352832366127,
+      0.049787068367863944,
+      0.01831563888873418,
+      0.006737946999085467,
+      0.0024787521766663585,
+      0.0009118819655545162
+    ]
+  },
+  "inputs_sha256": {
+    "simulation/cases/A20/sites.csv": "35d77f3c3ef18760880b31d501626dcca0c099ae5010ac14abb4294def1fde02",
+    "simulation/results/full/A20_T050/occupations.u8": "d8ab2b04182015c3900f57da904770bcda74f48ab534fe9c0604492186889fed",
+    "validation/reference/full/exchange_witnesses.csv": "e70b40227078b672c8a2689896b9e50c2dc802d5cef1df7a888c69d3855e8e4b",
+    "validation/reference/full/bond_identities.csv": "4edcf66cf5a47667857ffc8a69ed57b5d05dcb8ed3df27e63838299335d0c7c0",
+    "simulation/cases/A20/K5_A20_T050_binary_nn.toml": "12223b8220dd2ed1d14a962e23d943198067980697940d2560e70aa5abdb044b",
+    "simulation/cases/A20/K5_A20_T100_binary_nn.toml": "c6c3d17b52a78862d24b83e1bc06132f9db7734f3b20a1907863fd0ed2a10cbb"
+  },
+  "figures_sha256": {
+    "fcc_shell.png": "45891141ed17fcebec694e71b669472b31a00ef56b03656f3015fa5ee076cf00",
+    "witnessed_exchange.png": "8f3914767e83caa2d0c5e9f73a86a91f059a07f73fae573a2ec7ad2ece8db650",
+    "acceptance.png": "d3d5851c894b032c4998765a7b8bbfc53215e8c1980ea08b14c34004fa19a02a"
+  }
+}

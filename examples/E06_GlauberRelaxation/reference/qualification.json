@@ -1,0 +1,178 @@
+{
+  "generator": {
+    "states": 256,
+    "off_diagonal_transitions": 2048,
+    "local_rates": [
+      {
+        "triplet": [
+          1,
+          1,
+          1
+        ],
+        "delta_beta_H": 2.0,
+        "forward": 0.11920292202211757,
+        "reverse": 0.8807970779778824,
+        "ratio": 0.1353352832366127,
+        "boltzmann": 0.1353352832366127
+      },
+      {
+        "triplet": [
+          -1,
+          1,
+          1
+        ],
+        "delta_beta_H": -0.0,
+        "forward": 0.5,
+        "reverse": 0.5,
+        "ratio": 1.0,
+        "boltzmann": 1.0
+      },
+      {
+        "triplet": [
+          1,
+          1,
+          -1
+        ],
+        "delta_beta_H": -0.0,
+        "forward": 0.5,
+        "reverse": 0.5,
+        "ratio": 1.0,
+        "boltzmann": 1.0
+      },
+      {
+        "triplet": [
+          1,
+          -1,
+          1
+        ],
+        "delta_beta_H": -2.0,
+        "forward": 0.8807970779778824,
+        "reverse": 0.11920292202211757,
+        "ratio": 7.389056098930649,
+        "boltzmann": 7.38905609893065
+      },
+      {
+        "triplet": [
+          1,
+          -1,
+          -1
+        ],
+        "delta_beta_H": -0.0,
+        "forward": 0.5,
+        "reverse": 0.5,
+        "ratio": 1.0,
+        "boltzmann": 1.0
+      },
+      {
+        "triplet": [
+          -1,
+          -1,
+          1
+        ],
+        "delta_beta_H": -0.0,
+        "forward": 0.5,
+        "reverse": 0.5,
+        "ratio": 1.0,
+        "boltzmann": 1.0
+      },
+      {
+        "triplet": [
+          -1,
+          1,
+          -1
+        ],
+        "delta_beta_H": -2.0,
+        "forward": 0.8807970779778824,
+        "reverse": 0.11920292202211757,
+        "ratio": 7.389056098930649,
+        "boltzmann": 7.38905609893065
+      },
+      {
+        "triplet": [
+          -1,
+          -1,
+          -1
+        ],
+        "delta_beta_H": 2.0,
+        "forward": 0.11920292202211757,
+        "reverse": 0.8807970779778824,
+        "ratio": 0.1353352832366127,
+        "boltzmann": 0.1353352832366127
+      }
+    ],
+    "max_generator_error": 2.220446049250313e-15,
+    "max_pair_flux_error": 1.734723475976807e-18,
+    "finite_ring_c1": 0.46564925098236054
+  },
+  "event_replay": {
+    "attempts": 65000,
+    "selected": 21605,
+    "flips": 7030,
+    "selection_z": -0.5130976815083471,
+    "split_event_identity": true,
+    "observed": [
+      703,
+      1081,
+      714,
+      1053,
+      1049,
+      684,
+      1053,
+      693
+    ],
+    "expected": [
+      697.873506978487,
+      1043.8333333333348,
+      705.6285590950282,
+      1047.9166666666697,
+      1043.8333333333348,
+      712.821735231849,
+      1047.9166666666697,
+      695.5192492685521
+    ],
+    "z": [
+      0.1964054367948993,
+      1.1645404804249773,
+      0.32314502326357986,
+      0.15894433248506856,
+      0.16188679324289318,
+      -1.107166368547094,
+      0.15894433248506856,
+      -0.09669771597341462
+    ],
+    "split_ticks": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      3,
+      7,
+      9,
+      13,
+      22,
+      400,
+      2000,
+      65000
+    ],
+    "zero_interval_verified": true
+  },
+  "asymmetric_spectator_sites": [
+    2,
+    5
+  ],
+  "aligned_zero_T": {
+    "key": [
+      61891,
+      81,
+      0
+    ],
+    "native_seed": 1260426044,
+    "worker": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "n": 8,
+    "gamma": 1.0,
+    "attempts": 355,
+    "selected": 106,
+    "flips": 0
+  }
+}

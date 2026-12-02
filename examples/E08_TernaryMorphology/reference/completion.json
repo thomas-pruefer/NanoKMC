@@ -1,0 +1,125 @@
+{
+  "complete": true,
+  "trajectories": [
+    {
+      "L": 32,
+      "c": 0.1,
+      "rep": 0,
+      "requested": 4800,
+      "achieved": 4800.0,
+      "complete": true,
+      "reason": null,
+      "native_status": "stopped"
+    },
+    {
+      "L": 32,
+      "c": 0.1,
+      "rep": 1,
+      "requested": 4800,
+      "achieved": 4800.0,
+      "complete": true,
+      "reason": null,
+      "native_status": "stopped"
+    },
+    {
+      "L": 32,
+      "c": 0.1,
+      "rep": 2,
+      "requested": 4800,
+      "achieved": 4800.0,
+      "complete": true,
+      "reason": null,
+      "native_status": "stopped"
+    },
+    {
+      "L": 32,
+      "c": 0.4,
+      "rep": 0,
+      "requested": 4800,
+      "achieved": 4800.0,
+      "complete": true,
+      "reason": null,
+      "native_status": "stopped"
+    },
+    {
+      "L": 32,
+      "c": 0.4,
+      "rep": 1,
+      "requested": 4800,
+      "achieved": 4800.0,
+      "complete": true,
+      "reason": null,
+      "native_status": "stopped"
+    },
+    {
+      "L": 32,
+      "c": 0.4,
+      "rep": 2,
+      "requested": 4800,
+      "achieved": 4800.0,
+      "complete": true,
+      "reason": null,
+      "native_status": "stopped"
+    },
+    {
+      "L": 32,
+      "c": 0.8,
+      "rep": 0,
+      "requested": 4800,
+      "achieved": 4800.0,
+      "complete": true,
+      "reason": null,
+      "native_status": "stopped"
+    },
+    {
+      "L": 32,
+      "c": 0.8,
+      "rep": 1,
+      "requested": 4800,
+      "achieved": 4800.0,
+      "complete": true,
+      "reason": null,
+      "native_status": "stopped"
+    },
+    {
+      "L": 32,
+      "c": 0.8,
+      "rep": 2,
+      "requested": 4800,
+      "achieved": 4800.0,
+      "complete": true,
+      "reason": null,
+      "native_status": "stopped"
+    },
+    {
+      "L": 48,
+      "c": 0.1,
+      "rep": 0,
+      "requested": 4800,
+      "achieved": 4800.0,
+      "complete": true,
+      "reason": null,
+      "native_status": "stopped"
+    },
+    {
+      "L": 48,
+      "c": 0.4,
+      "rep": 0,
+      "requested": 4800,
+      "achieved": 4800.0,
+      "complete": true,
+      "reason": null,
+      "native_status": "stopped"
+    },
+    {
+      "L": 48,
+      "c": 0.8,
+      "rep": 0,
+      "requested": 4800,
+      "achieved": 4800.0,
+      "complete": true,
+      "reason": null,
+      "native_status": "stopped"
+    }
+  ]
+}

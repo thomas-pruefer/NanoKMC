@@ -1,0 +1,564 @@
+{
+  "cases": {
+    "quick": {
+      "case": "A20_T050",
+      "sites": 16384,
+      "stream_sha256": "806cfd1a0983c5a02f61893a0cf32399de178dd716e9c11520dee26af9fc131e",
+      "frames": [
+        {
+          "scalars": {
+            "observation_index": "0",
+            "target_mcs": "0",
+            "actual_mcs": "0.0",
+            "accepted_exchanges": "0",
+            "unlike_edges": "31482",
+            "selected_proposals": "0",
+            "eligible_edges": "31482",
+            "count_0": "3277",
+            "count_1": "13107",
+            "frame_offset_bytes": "0"
+          },
+          "sha256": "c72241c350c907a249c42f847ac669b78284f838b2bba06138979c59400b8bf5"
+        },
+        {
+          "scalars": {
+            "observation_index": "1",
+            "target_mcs": "1",
+            "actual_mcs": "1.00002228588027",
+            "accepted_exchanges": "2530",
+            "unlike_edges": "28056",
+            "selected_proposals": "4916",
+            "eligible_edges": "28056",
+            "count_0": "3277",
+            "count_1": "13107",
+            "frame_offset_bytes": "16384"
+          },
+          "sha256": "4bdb2127b000561ccebe65a909116fe3f1f13e311f619e2bfe3f5c87722db95c"
+        },
+        {
+          "scalars": {
+            "observation_index": "2",
+            "target_mcs": "10",
+            "actual_mcs": "10.0002549122152",
+            "accepted_exchanges": "10786",
+            "unlike_edges": "21122",
+            "selected_proposals": "40382",
+            "eligible_edges": "21122",
+            "count_0": "3277",
+            "count_1": "13107",
+            "frame_offset_bytes": "32768"
+          },
+          "sha256": "f4f4135feceb184ac8a295c919c783456efcc9ad83ff2959f3dd273357f36b4b"
+        },
+        {
+          "scalars": {
+            "observation_index": "3",
+            "target_mcs": "100",
+            "actual_mcs": "100.000225454488",
+            "accepted_exchanges": "29720",
+            "unlike_edges": "15706",
+            "selected_proposals": "298456",
+            "eligible_edges": "15706",
+            "count_0": "3277",
+            "count_1": "13107",
+            "frame_offset_bytes": "49152"
+          },
+          "sha256": "7a2e85ae6d2338fba1b7b9bc6a37e7ab1fc785163e414acc0268ff076d578a9d"
+        }
+      ],
+      "resolved_sha256": "698baeace5fe91227d2b83ba24f83bea5032b7f1e7437764ac558e40abf8a729",
+      "model_sha256": "206188a50ed6fdf2ec55319366f64f65f722bbbca662775229b073ee687750db"
+    },
+    "cold": {
+      "case": "A20_T050",
+      "sites": 1048576,
+      "stream_sha256": "34aa94de991b4ddc276da2592623168da4262cf46bd720521f612ed86872fae6",
+      "frames": [
+        {
+          "scalars": {
+            "observation_index": "0",
+            "target_mcs": "0",
+            "actual_mcs": "0.0",
+            "accepted_exchanges": "0",
+            "unlike_edges": "2012366",
+            "selected_proposals": "0",
+            "eligible_edges": "2012366",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "0"
+          },
+          "sha256": "ee1dd80a01d0fa55133c5ba71b64d15712b7d2e272a868558a5fa6188f6f8f19"
+        },
+        {
+          "scalars": {
+            "observation_index": "1",
+            "target_mcs": "1",
+            "actual_mcs": "1.00000278330631",
+            "accepted_exchanges": "163771",
+            "unlike_edges": "1794472",
+            "selected_proposals": "314461",
+            "eligible_edges": "1794472",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "1048576"
+          },
+          "sha256": "c7a7e9c7577f16112ec457b9ec49c191c3657d397763b477e49cfffca8ef8bb7"
+        },
+        {
+          "scalars": {
+            "observation_index": "2",
+            "target_mcs": "3",
+            "actual_mcs": "3.00000029584657",
+            "accepted_exchanges": "352442",
+            "unlike_edges": "1601552",
+            "selected_proposals": "876611",
+            "eligible_edges": "1601552",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "2097152"
+          },
+          "sha256": "e9b5f1d1745ad28a0da0f4d29810b14c042dc483165f7087dfe42f6348644716"
+        },
+        {
+          "scalars": {
+            "observation_index": "3",
+            "target_mcs": "10",
+            "actual_mcs": "10.0000016150186",
+            "accepted_exchanges": "681058",
+            "unlike_edges": "1345020",
+            "selected_proposals": "2565661",
+            "eligible_edges": "1345020",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "3145728"
+          },
+          "sha256": "e07a3edf4974ec454b3070726f82bac3e0c6404c661d4bea977e9a8c7d7e32c0"
+        },
+        {
+          "scalars": {
+            "observation_index": "4",
+            "target_mcs": "30",
+            "actual_mcs": "30.0000043492369",
+            "accepted_exchanges": "1100136",
+            "unlike_edges": "1153394",
+            "selected_proposals": "6651950",
+            "eligible_edges": "1153394",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "4194304"
+          },
+          "sha256": "17a6d078f057bdf1a64ddf8e5115f7dd924bb1dcc717717dfe5ccf33fd207e33"
+        },
+        {
+          "scalars": {
+            "observation_index": "5",
+            "target_mcs": "100",
+            "actual_mcs": "100.000003287691",
+            "accepted_exchanges": "1864769",
+            "unlike_edges": "1000268",
+            "selected_proposals": "19009619",
+            "eligible_edges": "1000268",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "5242880"
+          },
+          "sha256": "c62bca8bf472a5cafcb2445c0c195c89a492aa3132f44419f85ae662bc907073"
+        },
+        {
+          "scalars": {
+            "observation_index": "6",
+            "target_mcs": "300",
+            "actual_mcs": "300.000006232921",
+            "accepted_exchanges": "3250112",
+            "unlike_edges": "876844",
+            "selected_proposals": "49911809",
+            "eligible_edges": "876844",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "6291456"
+          },
+          "sha256": "597252ea443a4c5152c9dc88eac7933cf074a95c72a514cf9aeae1e2172addb2"
+        },
+        {
+          "scalars": {
+            "observation_index": "7",
+            "target_mcs": "1000",
+            "actual_mcs": "1000.00000672179",
+            "accepted_exchanges": "6619923",
+            "unlike_edges": "751890",
+            "selected_proposals": "143409950",
+            "eligible_edges": "751890",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "7340032"
+          },
+          "sha256": "fa56c980a7e3021aab17ace77e686802614741737437a62a8f7e119263019756"
+        },
+        {
+          "scalars": {
+            "observation_index": "8",
+            "target_mcs": "3000",
+            "actual_mcs": "3000.00000153801",
+            "accepted_exchanges": "13820667",
+            "unlike_edges": "639152",
+            "selected_proposals": "371666248",
+            "eligible_edges": "639152",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "8388608"
+          },
+          "sha256": "3aecf5ce77a09b106ace6c3885b21e455ae484e17f1ef43ae8ce8ed3f47495ff"
+        },
+        {
+          "scalars": {
+            "observation_index": "9",
+            "target_mcs": "5000",
+            "actual_mcs": "5000.00000192935",
+            "accepted_exchanges": "19842306",
+            "unlike_edges": "591126",
+            "selected_proposals": "576157753",
+            "eligible_edges": "591126",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "9437184"
+          },
+          "sha256": "9d11df935cd73ef7eb6604b3afcb9580f452f9223aaad39925f0308bba37a589"
+        },
+        {
+          "scalars": {
+            "observation_index": "10",
+            "target_mcs": "10000",
+            "actual_mcs": "10000.0000060986",
+            "accepted_exchanges": "32910751",
+            "unlike_edges": "527768",
+            "selected_proposals": "1039113299",
+            "eligible_edges": "527768",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "10485760"
+          },
+          "sha256": "b6c2d994efd5f5f4869dc04727d5c1407c74d96c81baa6e5294d1d585acb2549"
+        },
+        {
+          "scalars": {
+            "observation_index": "11",
+            "target_mcs": "15000",
+            "actual_mcs": "15000.0000041185",
+            "accepted_exchanges": "44489583",
+            "unlike_edges": "493332",
+            "selected_proposals": "1463498969",
+            "eligible_edges": "493332",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "11534336"
+          },
+          "sha256": "a7eed92a0dc22ca4fd4901c3dd0d2800b2b9b5a6ddb78e28c177a8412ad6e03d"
+        },
+        {
+          "scalars": {
+            "observation_index": "12",
+            "target_mcs": "20000",
+            "actual_mcs": "20000.0000001849",
+            "accepted_exchanges": "55178485",
+            "unlike_edges": "469650",
+            "selected_proposals": "1863918173",
+            "eligible_edges": "469650",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "12582912"
+          },
+          "sha256": "b82fed0dd7e3a4f1c1ea0b8273c62b647013f1079c519eeb8d11c82f4431ffe2"
+        },
+        {
+          "scalars": {
+            "observation_index": "13",
+            "target_mcs": "25000",
+            "actual_mcs": "25000.0000059268",
+            "accepted_exchanges": "65327312",
+            "unlike_edges": "451766",
+            "selected_proposals": "2247406236",
+            "eligible_edges": "451766",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "13631488"
+          },
+          "sha256": "cef267e09895dae2d16dd6ab4c333bb59cda335b4daa40cfaa56b97aee44c023"
+        },
+        {
+          "scalars": {
+            "observation_index": "14",
+            "target_mcs": "30000",
+            "actual_mcs": "30000.0000126465",
+            "accepted_exchanges": "75011759",
+            "unlike_edges": "436574",
+            "selected_proposals": "2617133778",
+            "eligible_edges": "436574",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "14680064"
+          },
+          "sha256": "88bfb940ea14c90f24ec6df945a85a53ab3c0c68c8e9ac3992d5a31f3d756bb6"
+        }
+      ],
+      "resolved_sha256": "c2db85b5039b6f8bc7af2124a281646173c8fdaf39c8b55f99aa6179547db3f7",
+      "model_sha256": "8c051f58f3f7511a02ce156ff7efdbb614aa3559c43c7c0f6aec35a364638af5"
+    },
+    "warm": {
+      "case": "A20_T100",
+      "sites": 1048576,
+      "stream_sha256": "517d77d57fb04e681d1f67314df756aa8f3659001c9811c48fce48ce8f4b8d28",
+      "frames": [
+        {
+          "scalars": {
+            "observation_index": "0",
+            "target_mcs": "0",
+            "actual_mcs": "0.0",
+            "accepted_exchanges": "0",
+            "unlike_edges": "2012366",
+            "selected_proposals": "0",
+            "eligible_edges": "2012366",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "0"
+          },
+          "sha256": "ee1dd80a01d0fa55133c5ba71b64d15712b7d2e272a868558a5fa6188f6f8f19"
+        },
+        {
+          "scalars": {
+            "observation_index": "1",
+            "target_mcs": "1",
+            "actual_mcs": "1.00000012295678",
+            "accepted_exchanges": "197835",
+            "unlike_edges": "1834336",
+            "selected_proposals": "317945",
+            "eligible_edges": "1834336",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "1048576"
+          },
+          "sha256": "ff1bf2ada37a4eae808fceec24b42f1436fdcc6ee6e9ee48583a1a38c1703007"
+        },
+        {
+          "scalars": {
+            "observation_index": "2",
+            "target_mcs": "3",
+            "actual_mcs": "3.00000203500383",
+            "accepted_exchanges": "483396",
+            "unlike_edges": "1685626",
+            "selected_proposals": "901688",
+            "eligible_edges": "1685626",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "2097152"
+          },
+          "sha256": "89ad9c03aa06e2b34071cfa29cbb82f44dee0415687187ef9d062362bc3ac5ad"
+        },
+        {
+          "scalars": {
+            "observation_index": "3",
+            "target_mcs": "10",
+            "actual_mcs": "10.0000031772954",
+            "accepted_exchanges": "1178934",
+            "unlike_edges": "1465302",
+            "selected_proposals": "2719755",
+            "eligible_edges": "1465302",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "3145728"
+          },
+          "sha256": "c73264d3723c7822524a05b4cd75b9b1818f0ce57cf4feb38d97714747acf8c9"
+        },
+        {
+          "scalars": {
+            "observation_index": "4",
+            "target_mcs": "30",
+            "actual_mcs": "30.0000041108852",
+            "accepted_exchanges": "2478985",
+            "unlike_edges": "1236980",
+            "selected_proposals": "7151625",
+            "eligible_edges": "1236980",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "4194304"
+          },
+          "sha256": "ae27136b19e0fa4636614096f91ca0c3659a17d47676317f01c3366d76a27d76"
+        },
+        {
+          "scalars": {
+            "observation_index": "5",
+            "target_mcs": "100",
+            "actual_mcs": "100.000004249686",
+            "accepted_exchanges": "5467449",
+            "unlike_edges": "1003408",
+            "selected_proposals": "19915536",
+            "eligible_edges": "1003408",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "5242880"
+          },
+          "sha256": "ceda30650246e62ee6f2876b14335b5ec2cb4b3ab2dab71583ab139e5de7fa78"
+        },
+        {
+          "scalars": {
+            "observation_index": "6",
+            "target_mcs": "300",
+            "actual_mcs": "300.000004394966",
+            "accepted_exchanges": "11635872",
+            "unlike_edges": "833202",
+            "selected_proposals": "49992534",
+            "eligible_edges": "833202",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "6291456"
+          },
+          "sha256": "e1a64bb3c14b27a84ca9b0d3adee9692063be8546628030518117b2021a08d3e"
+        },
+        {
+          "scalars": {
+            "observation_index": "7",
+            "target_mcs": "1000",
+            "actual_mcs": "1000.00000372189",
+            "accepted_exchanges": "28238815",
+            "unlike_edges": "664846",
+            "selected_proposals": "135490325",
+            "eligible_edges": "664846",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "7340032"
+          },
+          "sha256": "ddbc0ff0f6ef3d32c00984bf4e0b5a33fff46d08f72b83939f6c79cba7b3bc4e"
+        },
+        {
+          "scalars": {
+            "observation_index": "8",
+            "target_mcs": "3000",
+            "actual_mcs": "3000.00000764556",
+            "accepted_exchanges": "66098922",
+            "unlike_edges": "538162",
+            "selected_proposals": "331728555",
+            "eligible_edges": "538162",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "8388608"
+          },
+          "sha256": "3c5b4087aeccd739a9bd24806217f70a1d1ff1a059825d633b8765fcb615572d"
+        },
+        {
+          "scalars": {
+            "observation_index": "9",
+            "target_mcs": "5000",
+            "actual_mcs": "5000.00001095236",
+            "accepted_exchanges": "99560200",
+            "unlike_edges": "484400",
+            "selected_proposals": "501705960",
+            "eligible_edges": "484400",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "9437184"
+          },
+          "sha256": "194a9a8f3ff496f1c71b53aa43c981987fca90ef809f6b4eff3f39233e7322df"
+        },
+        {
+          "scalars": {
+            "observation_index": "10",
+            "target_mcs": "10000",
+            "actual_mcs": "10000.0000053348",
+            "accepted_exchanges": "174409280",
+            "unlike_edges": "416476",
+            "selected_proposals": "872331454",
+            "eligible_edges": "416476",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "10485760"
+          },
+          "sha256": "638d8e62fd0a0bde62919645ecdf9db6945fd185035a5ed0086c8d780168fb86"
+        },
+        {
+          "scalars": {
+            "observation_index": "11",
+            "target_mcs": "15000",
+            "actual_mcs": "15000.0000130203",
+            "accepted_exchanges": "243344865",
+            "unlike_edges": "383024",
+            "selected_proposals": "1203845915",
+            "eligible_edges": "383024",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "11534336"
+          },
+          "sha256": "e4ca7a825a5741c4b17da345942ff715f3b353385193c6664589916a1df699e8"
+        },
+        {
+          "scalars": {
+            "observation_index": "12",
+            "target_mcs": "20000",
+            "actual_mcs": "20000.0000132979",
+            "accepted_exchanges": "308877276",
+            "unlike_edges": "359044",
+            "selected_proposals": "1512538559",
+            "eligible_edges": "359044",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "12582912"
+          },
+          "sha256": "26bcf9bec1256a8dc67224512f437b95be98bc9bd2c69fcdd1f8a2ebf23a26f8"
+        },
+        {
+          "scalars": {
+            "observation_index": "13",
+            "target_mcs": "25000",
+            "actual_mcs": "25000.0000052118",
+            "accepted_exchanges": "372073124",
+            "unlike_edges": "341768",
+            "selected_proposals": "1804607996",
+            "eligible_edges": "341768",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "13631488"
+          },
+          "sha256": "a9fe30f399566ca37dcdf433e615053399dc7c3b25d61de04151aa78e5cfed18"
+        },
+        {
+          "scalars": {
+            "observation_index": "14",
+            "target_mcs": "30000",
+            "actual_mcs": "30000.0000049368",
+            "accepted_exchanges": "433105149",
+            "unlike_edges": "329588",
+            "selected_proposals": "2083353485",
+            "eligible_edges": "329588",
+            "count_0": "209715",
+            "count_1": "838861",
+            "frame_offset_bytes": "14680064"
+          },
+          "sha256": "e230962940816c4045292f40ab3c5726a3aad329718a7b8a75bcfebf7d99c68a"
+        }
+      ],
+      "resolved_sha256": "b97aa0866e22c52685d2bc782108288ed67cf8dc496e2b681d666e88724c3544",
+      "model_sha256": "6d9880950e9d919dfb5f9237b172ce147ab3908ac7c38bbbbcba9c780552a8dd"
+    }
+  },
+  "sites_csv_sha256": {
+    "quick": "35d77f3c3ef18760880b31d501626dcca0c099ae5010ac14abb4294def1fde02",
+    "full": "64bce4398692547c631f0a90bb50bcb5ff41ddfd1922d13ddfbcc8399606e341"
+  },
+  "configs": {
+    "A20_T050_full.toml": "a8b057c78b927058b593d8ae1998ce28f4088de95637c222488de2adb243d8d3",
+    "A20_T100_full.toml": "341e715601909ac3ca51e9d1cee9ca993efaedaeca3c8c0e019b9ef11e4d9f2a",
+    "quick.toml": "34d4aa8b2554f052d80769bdfce5a2b9746c399a65a905d0f766a22b2d3ba9f4"
+  },
+  "resolved_fields": [
+    "schema",
+    "species",
+    "lattice",
+    "units",
+    "initial",
+    "exchange",
+    "law",
+    "run",
+    "observe",
+    "input_sha256",
+    "selection",
+    "tools"
+  ]
+}

@@ -1,41 +1,23 @@
-# Build trees
-build/
+# CMake workspaces and local installs
+/build/
+/build-*/
+/install/
+/dist/
 cmake-build-*/
-CMakeCache.txt
 CMakeFiles/
+CMakeCache.txt
 
-# NanoKMC generated run output
-**/log.dat
-**/evaluation/*.csv
-**/evaluation/*.sce
-**/evaluation/Rasmol/
-**/evaluation/OnefileRasmol/
-**/evaluation/BlenderSimple/
-**/evaluation/CSV/
-**/evaluation/AxialCompositionProfile/
-**/evaluation/CylindricalCompositionProfile/
-**/evaluation/SphericalCompositionProfile/
-**/evaluation/ProjectedCompositionXZ/
-**/output/bit/*.dat
-**/output/bit/*.zip
-**/output/*.zip
-
-# Benchmark generated results
-benchmark/results/
-validation/_runs/
-validation/_output_run/
-validation/_profile_axis_run/
-
-# Python
+# Output from the first calculation, analysis and local environments
+/results/
+/generated/
 __pycache__/
-*.pyc
+*.py[cod]
+.venv/
+.mpl-cache/
+.mplconfig/
 
-# Editors / OS
+# Local tools and editors
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
-validation/_rate_category_limits/
-validation/_input_validation/
-dist/
-install/

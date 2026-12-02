@@ -1,0 +1,353 @@
+{
+  "complete": true,
+  "generation": {
+    "k": 7,
+    "half_grid_side": 128,
+    "conventional_cells_per_axis": 64,
+    "sites": 1048576,
+    "A": 209715,
+    "B": 838861,
+    "A_init_seed": 71020,
+    "evolution_seed": 1,
+    "initial_u8_sha256": "ee1dd80a01d0fa55133c5ba71b64d15712b7d2e272a868558a5fa6188f6f8f19",
+    "sites_csv_sha256": "64bce4398692547c631f0a90bb50bcb5ff41ddfd1922d13ddfbcc8399606e341"
+  },
+  "environment": {
+    "os": "Windows-10-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 158 Stepping 13, GenuineIntel",
+    "logical_cpus": 16,
+    "python": "3.10.11",
+    "free_disk_bytes": 46141399040,
+    "affinity": "Inherited; no affinity was imposed",
+    "native_policy": "paper",
+    "compiler": "MSYS2 UCRT64 GCC 16.2.0, C++17, effective -O1; accepted executable digest"
+  },
+  "worker_info": {
+    "name": "NanoKMC",
+    "version": "0.2.0-rc.1",
+    "public_case_protocol": 1,
+    "compiler_policy": "paper",
+    "case_bundle_sha256": "e133af36e56d3d095523983afcd238ea9cdfe99bc77a462d73342111aa225d8b",
+    "profiling": false
+  },
+  "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+  "host_memory": {
+    "total_physical_bytes": 68646756352,
+    "available_physical_bytes": 52342145024
+  },
+  "profile": "full",
+  "results": {
+    "A20_T050": {
+      "case": "A20_T050_full.toml",
+      "case_sha256": "a8b057c78b927058b593d8ae1998ce28f4088de95637c222488de2adb243d8d3",
+      "ordinary_worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+      "timing_seconds": {
+        "advance_seconds": 243.6279203,
+        "evolution_seconds": 243.6305066,
+        "prepare_seconds": 4.077127499971539,
+        "export_seconds": 0.0057134999660775065,
+        "process_seconds": 243.88258979993407,
+        "end_to_end_seconds": 247.96551339991856,
+        "outer_cli_seconds": 248.1323825001018
+      },
+      "host_at_start": {
+        "total_physical_bytes": 68646756352,
+        "available_physical_bytes": 52342145024
+      },
+      "memory": {
+        "sample_interval_seconds": 0.25,
+        "samples": 965,
+        "sampled_tree_peak_working_set_bytes": 150937600,
+        "per_executable_max_process_peak_working_set_bytes": {
+          "nanokmc.exe": 128118784,
+          "python.exe": 19865600
+        },
+        "interpretation": "Tree sums count shared pages per process and are sampled. Per-process peak is the OS high-water mark observed while the process was live."
+      },
+      "frames": [
+        {
+          "target": 0,
+          "reached": 0.0,
+          "sha256": "ee1dd80a01d0fa55133c5ba71b64d15712b7d2e272a868558a5fa6188f6f8f19",
+          "accepted": 0,
+          "proposals": 0,
+          "unlike_edges": 2012366
+        },
+        {
+          "target": 1,
+          "reached": 1.00000278330631,
+          "sha256": "c7a7e9c7577f16112ec457b9ec49c191c3657d397763b477e49cfffca8ef8bb7",
+          "accepted": 163771,
+          "proposals": 314461,
+          "unlike_edges": 1794472
+        },
+        {
+          "target": 3,
+          "reached": 3.00000029584657,
+          "sha256": "e9b5f1d1745ad28a0da0f4d29810b14c042dc483165f7087dfe42f6348644716",
+          "accepted": 352442,
+          "proposals": 876611,
+          "unlike_edges": 1601552
+        },
+        {
+          "target": 10,
+          "reached": 10.0000016150186,
+          "sha256": "e07a3edf4974ec454b3070726f82bac3e0c6404c661d4bea977e9a8c7d7e32c0",
+          "accepted": 681058,
+          "proposals": 2565661,
+          "unlike_edges": 1345020
+        },
+        {
+          "target": 30,
+          "reached": 30.0000043492369,
+          "sha256": "17a6d078f057bdf1a64ddf8e5115f7dd924bb1dcc717717dfe5ccf33fd207e33",
+          "accepted": 1100136,
+          "proposals": 6651950,
+          "unlike_edges": 1153394
+        },
+        {
+          "target": 100,
+          "reached": 100.000003287691,
+          "sha256": "c62bca8bf472a5cafcb2445c0c195c89a492aa3132f44419f85ae662bc907073",
+          "accepted": 1864769,
+          "proposals": 19009619,
+          "unlike_edges": 1000268
+        },
+        {
+          "target": 300,
+          "reached": 300.000006232921,
+          "sha256": "597252ea443a4c5152c9dc88eac7933cf074a95c72a514cf9aeae1e2172addb2",
+          "accepted": 3250112,
+          "proposals": 49911809,
+          "unlike_edges": 876844
+        },
+        {
+          "target": 1000,
+          "reached": 1000.00000672179,
+          "sha256": "fa56c980a7e3021aab17ace77e686802614741737437a62a8f7e119263019756",
+          "accepted": 6619923,
+          "proposals": 143409950,
+          "unlike_edges": 751890
+        },
+        {
+          "target": 3000,
+          "reached": 3000.00000153801,
+          "sha256": "3aecf5ce77a09b106ace6c3885b21e455ae484e17f1ef43ae8ce8ed3f47495ff",
+          "accepted": 13820667,
+          "proposals": 371666248,
+          "unlike_edges": 639152
+        },
+        {
+          "target": 5000,
+          "reached": 5000.00000192935,
+          "sha256": "9d11df935cd73ef7eb6604b3afcb9580f452f9223aaad39925f0308bba37a589",
+          "accepted": 19842306,
+          "proposals": 576157753,
+          "unlike_edges": 591126
+        },
+        {
+          "target": 10000,
+          "reached": 10000.0000060986,
+          "sha256": "b6c2d994efd5f5f4869dc04727d5c1407c74d96c81baa6e5294d1d585acb2549",
+          "accepted": 32910751,
+          "proposals": 1039113299,
+          "unlike_edges": 527768
+        },
+        {
+          "target": 15000,
+          "reached": 15000.0000041185,
+          "sha256": "a7eed92a0dc22ca4fd4901c3dd0d2800b2b9b5a6ddb78e28c177a8412ad6e03d",
+          "accepted": 44489583,
+          "proposals": 1463498969,
+          "unlike_edges": 493332
+        },
+        {
+          "target": 20000,
+          "reached": 20000.0000001849,
+          "sha256": "b82fed0dd7e3a4f1c1ea0b8273c62b647013f1079c519eeb8d11c82f4431ffe2",
+          "accepted": 55178485,
+          "proposals": 1863918173,
+          "unlike_edges": 469650
+        },
+        {
+          "target": 25000,
+          "reached": 25000.0000059268,
+          "sha256": "cef267e09895dae2d16dd6ab4c333bb59cda335b4daa40cfaa56b97aee44c023",
+          "accepted": 65327312,
+          "proposals": 2247406236,
+          "unlike_edges": 451766
+        },
+        {
+          "target": 30000,
+          "reached": 30000.0000126465,
+          "sha256": "88bfb940ea14c90f24ec6df945a85a53ab3c0c68c8e9ac3992d5a31f3d756bb6",
+          "accepted": 75011759,
+          "proposals": 2617133778,
+          "unlike_edges": 436574
+        }
+      ],
+      "byte_count": 16795933,
+      "pre_relocation_json_sha256": {
+        "resolved.json": "4c052e3d7dc1ca4a3ef073d726e3b9e596b24019a54f8dbf1551544a8bec17f5",
+        "run.json": "1bd05fd9016b78c39a0ec210538461e283910a1e903594e605260e73126e77d7"
+      },
+      "occupation_u8_sha256": "34aa94de991b4ddc276da2592623168da4262cf46bd720521f612ed86872fae6"
+    },
+    "A20_T100": {
+      "case": "A20_T100_full.toml",
+      "case_sha256": "341e715601909ac3ca51e9d1cee9ca993efaedaeca3c8c0e019b9ef11e4d9f2a",
+      "ordinary_worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+      "timing_seconds": {
+        "advance_seconds": 395.9882321,
+        "evolution_seconds": 395.9911766,
+        "prepare_seconds": 4.002237700042315,
+        "export_seconds": 0.0060541999991983175,
+        "process_seconds": 396.254807600053,
+        "end_to_end_seconds": 400.26325370010454,
+        "outer_cli_seconds": 400.4247979000211
+      },
+      "host_at_start": {
+        "total_physical_bytes": 68646756352,
+        "available_physical_bytes": 52382306304
+      },
+      "memory": {
+        "sample_interval_seconds": 0.25,
+        "samples": 1553,
+        "sampled_tree_peak_working_set_bytes": 151076864,
+        "per_executable_max_process_peak_working_set_bytes": {
+          "nanokmc.exe": 128196608,
+          "python.exe": 19816448
+        },
+        "interpretation": "Tree sums count shared pages per process and are sampled. Per-process peak is the OS high-water mark observed while the process was live."
+      },
+      "frames": [
+        {
+          "target": 0,
+          "reached": 0.0,
+          "sha256": "ee1dd80a01d0fa55133c5ba71b64d15712b7d2e272a868558a5fa6188f6f8f19",
+          "accepted": 0,
+          "proposals": 0,
+          "unlike_edges": 2012366
+        },
+        {
+          "target": 1,
+          "reached": 1.00000012295678,
+          "sha256": "ff1bf2ada37a4eae808fceec24b42f1436fdcc6ee6e9ee48583a1a38c1703007",
+          "accepted": 197835,
+          "proposals": 317945,
+          "unlike_edges": 1834336
+        },
+        {
+          "target": 3,
+          "reached": 3.00000203500383,
+          "sha256": "89ad9c03aa06e2b34071cfa29cbb82f44dee0415687187ef9d062362bc3ac5ad",
+          "accepted": 483396,
+          "proposals": 901688,
+          "unlike_edges": 1685626
+        },
+        {
+          "target": 10,
+          "reached": 10.0000031772954,
+          "sha256": "c73264d3723c7822524a05b4cd75b9b1818f0ce57cf4feb38d97714747acf8c9",
+          "accepted": 1178934,
+          "proposals": 2719755,
+          "unlike_edges": 1465302
+        },
+        {
+          "target": 30,
+          "reached": 30.0000041108852,
+          "sha256": "ae27136b19e0fa4636614096f91ca0c3659a17d47676317f01c3366d76a27d76",
+          "accepted": 2478985,
+          "proposals": 7151625,
+          "unlike_edges": 1236980
+        },
+        {
+          "target": 100,
+          "reached": 100.000004249686,
+          "sha256": "ceda30650246e62ee6f2876b14335b5ec2cb4b3ab2dab71583ab139e5de7fa78",
+          "accepted": 5467449,
+          "proposals": 19915536,
+          "unlike_edges": 1003408
+        },
+        {
+          "target": 300,
+          "reached": 300.000004394966,
+          "sha256": "e1a64bb3c14b27a84ca9b0d3adee9692063be8546628030518117b2021a08d3e",
+          "accepted": 11635872,
+          "proposals": 49992534,
+          "unlike_edges": 833202
+        },
+        {
+          "target": 1000,
+          "reached": 1000.00000372189,
+          "sha256": "ddbc0ff0f6ef3d32c00984bf4e0b5a33fff46d08f72b83939f6c79cba7b3bc4e",
+          "accepted": 28238815,
+          "proposals": 135490325,
+          "unlike_edges": 664846
+        },
+        {
+          "target": 3000,
+          "reached": 3000.00000764556,
+          "sha256": "3c5b4087aeccd739a9bd24806217f70a1d1ff1a059825d633b8765fcb615572d",
+          "accepted": 66098922,
+          "proposals": 331728555,
+          "unlike_edges": 538162
+        },
+        {
+          "target": 5000,
+          "reached": 5000.00001095236,
+          "sha256": "194a9a8f3ff496f1c71b53aa43c981987fca90ef809f6b4eff3f39233e7322df",
+          "accepted": 99560200,
+          "proposals": 501705960,
+          "unlike_edges": 484400
+        },
+        {
+          "target": 10000,
+          "reached": 10000.0000053348,
+          "sha256": "638d8e62fd0a0bde62919645ecdf9db6945fd185035a5ed0086c8d780168fb86",
+          "accepted": 174409280,
+          "proposals": 872331454,
+          "unlike_edges": 416476
+        },
+        {
+          "target": 15000,
+          "reached": 15000.0000130203,
+          "sha256": "e4ca7a825a5741c4b17da345942ff715f3b353385193c6664589916a1df699e8",
+          "accepted": 243344865,
+          "proposals": 1203845915,
+          "unlike_edges": 383024
+        },
+        {
+          "target": 20000,
+          "reached": 20000.0000132979,
+          "sha256": "26bcf9bec1256a8dc67224512f437b95be98bc9bd2c69fcdd1f8a2ebf23a26f8",
+          "accepted": 308877276,
+          "proposals": 1512538559,
+          "unlike_edges": 359044
+        },
+        {
+          "target": 25000,
+          "reached": 25000.0000052118,
+          "sha256": "a9fe30f399566ca37dcdf433e615053399dc7c3b25d61de04151aa78e5cfed18",
+          "accepted": 372073124,
+          "proposals": 1804607996,
+          "unlike_edges": 341768
+        },
+        {
+          "target": 30000,
+          "reached": 30000.0000049368,
+          "sha256": "e230962940816c4045292f40ab3c5726a3aad329718a7b8a75bcfebf7d99c68a",
+          "accepted": 433105149,
+          "proposals": 2083353485,
+          "unlike_edges": 329588
+        }
+      ],
+      "byte_count": 16795945,
+      "pre_relocation_json_sha256": {
+        "resolved.json": "744adc675bcb820800697567a6d8ec5558be3e3024d7eaa57f0c1e75ad04f025",
+        "run.json": "c3428ad454da88a8026f31a8239201e48f9f80297505030156c363187dcd9958"
+      },
+      "occupation_u8_sha256": "517d77d57fb04e681d1f67314df756aa8f3659001c9811c48fce48ce8f4b8d28"
+    }
+  }
+}

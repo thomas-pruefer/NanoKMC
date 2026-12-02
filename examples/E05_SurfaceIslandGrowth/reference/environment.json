@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0-rc.1",
+  "source": "Stage12a_AttributionAndLicensing",
+  "worker": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+  "source_manifest": "bf5327045715ffdb7094ba329f21a70849818f50b97a37e80ddbbf9378c660c9",
+  "host": "Intel Core i9-9900K, Windows x86-64",
+  "compiler": "MSYS2 UCRT64 GCC 16.2.0, C++17 Release, effective -O1",
+  "cpu_affinity": "OS default",
+  "profiling": "off",
+  "primary_jobs": 5,
+  "published_size_jobs": 2,
+  "python": "3.10.11",
+  "dependencies": {
+    "numpy": "2.2.6",
+    "matplotlib": "3.10.9",
+    "Pillow": "12.3.0",
+    "pypdf": "6.19.0"
+  },
+  "analysis_replay_seconds": 3.7168392000021413,
+  "figure_generation_seconds": 1.092245800071396,
+  "serial_roundtrip_us": {
+    "advance": 20.423,
+    "read": 23.825,
+    "apply": 22.891
+  }
+}

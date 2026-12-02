@@ -1,0 +1,22 @@
+{
+  "rho0.5_C1": {
+    "matched_bins": 15,
+    "rmse_to_drawn_solid": 0.001495847721636804
+  },
+  "rho0.5_C3": {
+    "matched_bins": 15,
+    "rmse_to_drawn_solid": 0.25021773148547527
+  },
+  "rho0.25_C2": {
+    "matched_bins": 15,
+    "rmse_to_drawn_solid": 0.12664062179081131
+  },
+  "rho0.5_C2": {
+    "matched_bins": 15,
+    "rmse_to_drawn_solid": 0.03563273639012206
+  },
+  "rho0.75_C2": {
+    "matched_bins": 15,
+    "rmse_to_drawn_solid": 0.012395556465683499
+  }
+}

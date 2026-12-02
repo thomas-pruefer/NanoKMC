@@ -1,27 +1,20 @@
 cff-version: 1.2.0
-title: NanoKMC
+title: "NanoKMC — Numerical Algorithms for Non-equilibrium Dynamics using Highly Optimised Kinetic Monte Carlo"
+repository-code: "https://github.com/thomas-pruefer/NanoKMC"
 message: >-
-  If you use NanoKMC in scientific work, please cite this software release.
-  When the accompanying NanoKMC method paper is available, cite that paper as
-  well when referring to the method or scientific results.
+  Cite this version and retain the executable and case hashes when reporting
+  results obtained with NanoKMC.
 type: software
 authors:
   - family-names: Prüfer
     given-names: Thomas
-version: 0.1.0
-date-released: 2026-09-23
-doi: 10.5281/zenodo.22916915
-repository-code: https://github.com/thomas-pruefer/NanoKMC
-url: https://doi.org/10.5281/zenodo.22916915
+version: 1.0.0
 license: BSD-3-Clause
 abstract: >-
-  Single-core C++17 research software for lattice kinetic Monte Carlo of
-  conserved nearest-neighbour exchange on periodic FCC lattices. NanoKMC
-  provides six solver architectures spanning blind proposals, structural
-  active-event filtering, partial filtering, coarse rate categories, and exact
-  finite-rate classes. The release includes a validated homogeneous binary
-  nearest-neighbour model and an extensible Active-Filtered local-environment
-  backend for richer local physics and multi-species extensions.
+  C++17 software for conserved pair exchange on regular periodic lattices.
+  The Newman-Barkema solver supports input-driven structural eligibility,
+  local acceptance models, independent observations and exact attempted-clock
+  continuation. Additional methods implement the binary FCC reference model.
 keywords:
   - kinetic Monte Carlo
   - lattice kinetic Monte Carlo
