@@ -1,0 +1,72 @@
+{
+  "run": "L032_r01",
+  "slice_axis": "z",
+  "slice_index": 16,
+  "frames": {
+    "0": {
+      "occupations_sha256": "9fc5020ea3c9bbfef56a090d3fccbb27a7948917af51be5d8c635505eaa449a5",
+      "frame_offset_bytes": 0,
+      "native_unlike_edges": 49202
+    },
+    "1000": {
+      "occupations_sha256": "edf9840db74e96dd09757c938bd5765253dcc4b7326b53555cc5995b4e3a186b",
+      "frame_offset_bytes": 360448,
+      "native_unlike_edges": 17180
+    },
+    "100000": {
+      "occupations_sha256": "2cf5a0f9f683c016d29ffe0a84906732c19ddba56a15da6313a044ab37527f05",
+      "frame_offset_bytes": 688128,
+      "native_unlike_edges": 7658
+    }
+  },
+  "measurement": {
+    "mcs": 1000,
+    "slice_z": 16,
+    "unlike_pair_xyz": [
+      [
+        15,
+        17,
+        16
+      ],
+      [
+        16,
+        17,
+        16
+      ]
+    ],
+    "single_frame_filtered_first_zero": 5.050752552127728
+  },
+  "numpy": "2.2.6",
+  "matplotlib": "3.10.9",
+  "pillow": "12.3.0",
+  "images": {
+    "coarsening.webp": {
+      "dimensions_px": [
+        1890,
+        1006
+      ],
+      "sha256": "44757d33ba50de87653a0332fa5c19d9107e564c24b9bcd2835c8cc7d8fa5af4"
+    },
+    "exponents.webp": {
+      "dimensions_px": [
+        1995,
+        761
+      ],
+      "sha256": "d289490a032ab3435c7ec2af95b1cbde5670b13e3b9b21f3432f6a4a7a81b4bc"
+    },
+    "growth.webp": {
+      "dimensions_px": [
+        1995,
+        831
+      ],
+      "sha256": "d1ac5c15c5f4720a19bdf8279b3be54df72b12b303a91aab30a2d893f9b34c78"
+    },
+    "measurement.webp": {
+      "dimensions_px": [
+        1890,
+        621
+      ],
+      "sha256": "2032576668817c8d22f3e94060e92cc4076196a762feb28c5be4ce3b70aaadb1"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "encoding": "Sorted compact JSON of ordered job identity, targets, non-timing native rows and frame SHA-256; excludes warm-ups",
+  "sha256": "0057d707bd95b19ab06957101115923ddbeae93ce0342f88be69258c1214aac5"
+}

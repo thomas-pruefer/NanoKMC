@@ -1,0 +1,98 @@
+[
+  {
+    "id": "long_B200_s01",
+    "group": "long_B200",
+    "cells": 5,
+    "B": 200,
+    "V": 1,
+    "ratio": 100,
+    "replica": 1,
+    "initial_seed": 2120000,
+    "seed": 2420000,
+    "mcs": 1288831
+  },
+  {
+    "id": "long_B200_s02",
+    "group": "long_B200",
+    "cells": 5,
+    "B": 200,
+    "V": 1,
+    "ratio": 100,
+    "replica": 2,
+    "initial_seed": 2120001,
+    "seed": 2420001,
+    "mcs": 1288831
+  },
+  {
+    "id": "long_B200_s03",
+    "group": "long_B200",
+    "cells": 5,
+    "B": 200,
+    "V": 1,
+    "ratio": 100,
+    "replica": 3,
+    "initial_seed": 2120002,
+    "seed": 2420002,
+    "mcs": 1288831
+  },
+  {
+    "id": "long_B200_s04",
+    "group": "long_B200",
+    "cells": 5,
+    "B": 200,
+    "V": 1,
+    "ratio": 100,
+    "replica": 4,
+    "initial_seed": 2120003,
+    "seed": 2420003,
+    "mcs": 1288831
+  },
+  {
+    "id": "long_B450_s01",
+    "group": "long_B450",
+    "cells": 5,
+    "B": 450,
+    "V": 1,
+    "ratio": 100,
+    "replica": 1,
+    "initial_seed": 2145000,
+    "seed": 2445000,
+    "mcs": 580745
+  },
+  {
+    "id": "long_B450_s02",
+    "group": "long_B450",
+    "cells": 5,
+    "B": 450,
+    "V": 1,
+    "ratio": 100,
+    "replica": 2,
+    "initial_seed": 2145001,
+    "seed": 2445001,
+    "mcs": 580745
+  },
+  {
+    "id": "long_B450_s03",
+    "group": "long_B450",
+    "cells": 5,
+    "B": 450,
+    "V": 1,
+    "ratio": 100,
+    "replica": 3,
+    "initial_seed": 2145002,
+    "seed": 2445002,
+    "mcs": 580745
+  },
+  {
+    "id": "long_B450_s04",
+    "group": "long_B450",
+    "cells": 5,
+    "B": 450,
+    "V": 1,
+    "ratio": 100,
+    "replica": 4,
+    "initial_seed": 2145003,
+    "seed": 2445003,
+    "mcs": 580745
+  }
+]

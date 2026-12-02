@@ -1,0 +1,50 @@
+[
+  {
+    "name": "N1024_r25",
+    "code": 40,
+    "n": 1024,
+    "rho": 0.25,
+    "paths": 1024,
+    "block_size": 32
+  },
+  {
+    "name": "N1024_r50",
+    "code": 40,
+    "n": 1024,
+    "rho": 0.5,
+    "paths": 1536,
+    "block_size": 32
+  },
+  {
+    "name": "N1024_r75",
+    "code": 40,
+    "n": 1024,
+    "rho": 0.75,
+    "paths": 1024,
+    "block_size": 32
+  },
+  {
+    "name": "N2048_r25",
+    "code": 40,
+    "n": 2048,
+    "rho": 0.25,
+    "paths": 384,
+    "block_size": 16
+  },
+  {
+    "name": "N2048_r50",
+    "code": 40,
+    "n": 2048,
+    "rho": 0.5,
+    "paths": 384,
+    "block_size": 16
+  },
+  {
+    "name": "N2048_r75",
+    "code": 40,
+    "n": 2048,
+    "rho": 0.75,
+    "paths": 384,
+    "block_size": 16
+  }
+]

@@ -1,0 +1,2114 @@
+[
+  {
+    "id": "warm-A20_T050-binary_nn-ordinary-0",
+    "files": {
+      "result/run.json": "f6fd0e8ee21b78a3abd1de6c27450a523a8bec05e2782baf2072c5920983fb81",
+      "result/observations.csv": "d347f7de17bf50f6c370e996590ea8fbd5a7d0cb292bd85e5a99009ee8fe408a",
+      "result/native/evaluation/Benchmark.csv": "d6c79875903d932b3c4408ebc0d676e3f7e7e89fd1917d5851855091f2d482f1",
+      "measurement.json": "15acac7e65eb40cb34449f2e15c2c5adf35cfda4926d69b853457830c5b1cf15",
+      "input/case.toml": "1d8593d3278f8514529a7b949ff7f0db0103684ab263eea1fe7282649823f8fd"
+    }
+  },
+  {
+    "id": "warm-A20_T050-binary_nn-detailed-0",
+    "files": {
+      "result/run.json": "b3720388b7dfd1ea951bc343e6f0d57f25f237fbad5b2cb01c9f443482e1d9af",
+      "result/observations.csv": "4aa68a6a414ee99522cf2fdc4c85271a1854cc305e95d5015033dbaf0a1469a2",
+      "result/native/evaluation/Benchmark.csv": "fd197b5a49d74558527d80b9b0b159132d80f1f99a088c67f5bcd6969f68e633",
+      "measurement.json": "fc6ff805f35fe19f0528681b20480fc61835ce188396d21ea5e614fb67f9865e",
+      "input/case.toml": "1c4ae664c2441ec59dc306fe0617f3994d36f5056664a71d5cc8d7a98b136963",
+      "result/native/evaluation/profile/segments.csv": "3dc21c9626c67294d4626c08f64535d268b654ce6dc398dcddfbb16a6142ea01",
+      "result/native/evaluation/profile/boundaries.csv": "6e1e16ff5c2f92ef2c54513b1f6745ecb5ff3f8830e416f044ea3b7ad2078b5b",
+      "result/native/evaluation/profile/samples.csv": "55811d2969386cc1bf1c594667a9d245176de958277db09576f26f409c38985f",
+      "result/native/evaluation/profile/progress.csv": "9874a87d76e7f219361f67076d75fc89bcd56be08ec05b2e85fb2eece23d46ee"
+    }
+  },
+  {
+    "id": "A-A20_T050-classical-ordinary-1",
+    "files": {
+      "result/run.json": "a9099e9191d951fa89f307d249465cd28daf662b0af4dbd7f3224079c4182c19",
+      "result/observations.csv": "02cf45494d08f2044c563571c07ab9ba34ed2e9942dfcf06bf122f9eb23b18b5",
+      "result/native/evaluation/Benchmark.csv": "1ba7f1b885759af75439b46086d04c65271348ff23a301c0344280873103d90a",
+      "measurement.json": "8dfcd6e841645f1e1933ccd80e4af36fe5270a9517ede562ba848c61a21f7027",
+      "input/case.toml": "d9cbc5ee3bb2b85433eee41e2d188bdad2f728b00090619860ca41cf176e7d4e"
+    }
+  },
+  {
+    "id": "A-A20_T050-generic-ordinary-1",
+    "files": {
+      "result/run.json": "9e9c4b90d70a674ad7abc038deae8608aaab27f7f718787052e4339631ea28fe",
+      "result/observations.csv": "9d4786ba96ad9b370c17095daecf1854c45882e98125e3dda20bdba1a7e58506",
+      "result/native/evaluation/Benchmark.csv": "19aebf2693ad6fba539a7990289e82614a0a3d098256538511bbdb80557dc9a1",
+      "measurement.json": "27438eee7465f8baba322370ef7e78a1c89e44d585129dd5abceb34b9808eb69",
+      "input/case.toml": "8cfea6fc1f7948712f5309989ed7741a373838b11d9f10c9940aa9ab42c07093"
+    }
+  },
+  {
+    "id": "A-A20_T050-binary_nn-ordinary-1",
+    "files": {
+      "result/run.json": "89dbfd0862d74e49a5441bf2be9ba8f1370d71229bd8e646d7e6df64c53097c5",
+      "result/observations.csv": "2f92413ad3a7bfb109bd57c53e1bcd2cd979c277d4bfd86754395b22b61d454e",
+      "result/native/evaluation/Benchmark.csv": "1bd3709e5d30f82c239dd77a258d5ce64ae6e9255a2c30900199d4b0e7dca4df",
+      "measurement.json": "0f0c26ecee97cf7e2ea73043ccf4eb1db08ee120c28964a029e1595bbe44c894",
+      "input/case.toml": "80445f37396f4ef436541028f6e3215f8cbbb655398ba8f9af5dec95420cf063"
+    }
+  },
+  {
+    "id": "A-A20_T050-partial_filter-ordinary-1",
+    "files": {
+      "result/run.json": "c2f761dc3b76bcca10facffce65e8dab8372b05d516367bc5940910653bc801f",
+      "result/observations.csv": "858e8ddc12eb27af368200f79cdc1dd35e5ed0f8e47ab96b2410c589cd628226",
+      "result/native/evaluation/Benchmark.csv": "63c99b52be00ded8e4c1693b2362502a090527d285632d25a9078efd2e669f97",
+      "measurement.json": "5b03f17fe690909370d8656185c8c256c98deab8f9aebb754bf7bc1c0c95cafd",
+      "input/case.toml": "e8116838146f25b9269982aefe183f75922bea7c83f7e796224e20dd293c531a"
+    }
+  },
+  {
+    "id": "A-A20_T050-rate_category-ordinary-1",
+    "files": {
+      "result/run.json": "5edbd0e3246941247b6d1456b6c2af8b31608db27f0f863189a4d719b241a4a9",
+      "result/observations.csv": "485c36a46b59254a1d480ee7b12f3487eb48bdf4fad23a7f1033958a49563259",
+      "result/native/evaluation/Benchmark.csv": "aa7f22575aff154e161ec27a6b6b2a51372527582c0fc4187078939a2db63f9f",
+      "measurement.json": "5812a3845658b4f873df1bfe6853f8a2b8b12fc9fbdbb9ffd9453c0019a682c0",
+      "input/case.toml": "812f1ad6e5c4e57f4a920d380493c9b8b40cbc618d6cb6b861a1d89a915ac9d2"
+    }
+  },
+  {
+    "id": "A-A20_T050-exact_class-ordinary-1",
+    "files": {
+      "result/run.json": "97192884ea5b6965cfdedd0cc499500c1aeeb3cc5e3493a0f7f0d8e6e1550951",
+      "result/observations.csv": "c1fc74ceee0cfc59d81cea1dd2969652ab49f98f99f2bda9eb9a9f317d406786",
+      "result/native/evaluation/Benchmark.csv": "489e98c32c2ed535a4326fcc718504ef2e7932b9b2e8a39a349709476b0843b2",
+      "measurement.json": "d83348a9bdf1ff7ea242dd779f20eba19e24f1f316ee6c5197b1c55b11d3a97b",
+      "input/case.toml": "54e10b41224a33a42a24e842c1349743725c155da8c39b05bd72b07af6146b65"
+    }
+  },
+  {
+    "id": "A-A20_T100-binary_nn-ordinary-1",
+    "files": {
+      "result/run.json": "97ede6cb4fead369a8afaa514f80655b665643dfd4b58a4d9379c9cf0227968a",
+      "result/observations.csv": "d349b27f60ddd8f70d1bbfe7a570c08bb6975cfc3c145ddd28105ec8bf18f536",
+      "result/native/evaluation/Benchmark.csv": "c895d40ed8a508a6f412ef790d3b7dee02791f6206e313e890dfdb4ea10a5188",
+      "measurement.json": "53dd44f51bd595d7644135a138deedfa18f235d721b3f76e8ba344db8d4d25a1",
+      "input/case.toml": "55726d2c63d8832f93fccb079a11a76738967706ba0699d47fb6bf756ca3bec8"
+    }
+  },
+  {
+    "id": "A-A20_T100-partial_filter-ordinary-1",
+    "files": {
+      "result/run.json": "a1a581fc920a39cf9441850443995ec1f311efbc4ecb8353c4bd99f994d59de6",
+      "result/observations.csv": "2bd0e9266677d95128e5e3ce55e1a687a8f93e3a18f574ac2095ea6e092c225a",
+      "result/native/evaluation/Benchmark.csv": "82040bb4159d92339914bd721c26da6f87571a110f779c6fd9d0187c73fe5faf",
+      "measurement.json": "ed2404fee46d63911100870c4a2ee157fb9de3ab9e932a23818358991971470c",
+      "input/case.toml": "a135a96c0260493b16c4fe4e1670b86a5ef6a3705a031c63ac58554d3f1332f0"
+    }
+  },
+  {
+    "id": "A-A20_T100-rate_category-ordinary-1",
+    "files": {
+      "result/run.json": "24b080844f14083aec5f1b08d237c4c656257e17afbf465478f3191f5a150d8b",
+      "result/observations.csv": "d1e7bc0f1a38a08012b4c2685e31fba8bbd82afff74c80e1f752493cc6a8c8a8",
+      "result/native/evaluation/Benchmark.csv": "48213c3e98d3b6d0b98fba0ddef072699e4d526acb605e216642f3e3a6981fd7",
+      "measurement.json": "0b22469e42d38f6f98581ce32596777281e8ba65e134da9f1a3ed60382172e44",
+      "input/case.toml": "7161cffb810cc94d0081bc99414e915c295247b163708a63ab91d699a7ca12e0"
+    }
+  },
+  {
+    "id": "A-A20_T100-exact_class-ordinary-1",
+    "files": {
+      "result/run.json": "95697641429bba0c956c527c16523792e07c3afcc32daf5dc84f4d0b6e38c87b",
+      "result/observations.csv": "5d7057483b981ef4d7d73207beba006cbb53e18e2cea9a2cb781f6562018c8c3",
+      "result/native/evaluation/Benchmark.csv": "24173ee1f20d1e130a3430621234d09c01ffec6a0643be9db4397ed3f8588858",
+      "measurement.json": "58ebc47cd4194f0b253fff6f52a08eb02a86152c95debafe91f1fca1f670f8ce",
+      "input/case.toml": "5f1848f9c90e207c9d26d67d7f29c8c7c6f8c83595b78bedd99618ed5b6123fc"
+    }
+  },
+  {
+    "id": "A-A20_T100-classical-ordinary-1",
+    "files": {
+      "result/run.json": "3289c52901aee27cbfd4f5b9bd113411bd773604894a1e2a47a4b8378bd83fd4",
+      "result/observations.csv": "da56220208b46f4a01cb82ba6aa83181602bd332bfd47f526eccfe096aae604e",
+      "result/native/evaluation/Benchmark.csv": "8791903711d9dd599deb64c3ed04c236bc383f48dc6447331c36d0c57681fcf6",
+      "measurement.json": "30498bd45de2b9fde1ffc1dae4205553294a46e703a851b26b16f196b923f50a",
+      "input/case.toml": "1e5c16407e97ec7f563fdf997aaf83de8b94474c023087a8bb2b53431370163e"
+    }
+  },
+  {
+    "id": "A-A20_T100-generic-ordinary-1",
+    "files": {
+      "result/run.json": "3bf8b9855b72e5e10f59be67cf0ec5a4dd6267a9987fa08b2fdd3fb5d995b8d8",
+      "result/observations.csv": "290a7517c1bad8af0d940ccc022118f23f33db4f1e696187969ea120d142281f",
+      "result/native/evaluation/Benchmark.csv": "8e56ede5f0cf326cc28e35dde9b9e66050087e6f1e1e42caf306fb2d2f1fd885",
+      "measurement.json": "1e1912f57ee961c935345064622a8ec2cdfecbc62d793d26321b925c579dba92",
+      "input/case.toml": "866dbd7cc093fe247118532511865a206ca8a0cb227c86f2f21ea6301bf94d2f"
+    }
+  },
+  {
+    "id": "A-A40_T050-rate_category-ordinary-1",
+    "files": {
+      "result/run.json": "05c48fdef2db00fb062f3fa2c69af1f9a215f8e7ab65e2c96b9f94a8239d94e2",
+      "result/observations.csv": "a774cb6979e36f7201e25cc9f22a59502cc4bbfcbd961bfad1726518a92214f7",
+      "result/native/evaluation/Benchmark.csv": "a4eb64c82adc0a700c03c6840b85d6b256f6bd79db1d0257ae4f09def463b1a9",
+      "measurement.json": "ea16494616e2756653748d7b80fbdf88af8074398f05ce90ee640b2e6eaeb802",
+      "input/case.toml": "812f1ad6e5c4e57f4a920d380493c9b8b40cbc618d6cb6b861a1d89a915ac9d2"
+    }
+  },
+  {
+    "id": "A-A40_T050-exact_class-ordinary-1",
+    "files": {
+      "result/run.json": "e4928bbf2c67596e742b96638df161c004fb00679a25d3046c1c553ab1bdad15",
+      "result/observations.csv": "4f3b461c4a9430f1d8eacac8ad58a095e36863191f5ffe8b26c6ac56710f6f37",
+      "result/native/evaluation/Benchmark.csv": "f9c8e8514b803eb1848123933b05eb94ca9d65b3808d0d33f4714e6ccf09415b",
+      "measurement.json": "2fa9cb6d1bc953195bb5224ae52196723aef1d7b6e36bc045b2646cb41449b3c",
+      "input/case.toml": "54e10b41224a33a42a24e842c1349743725c155da8c39b05bd72b07af6146b65"
+    }
+  },
+  {
+    "id": "A-A40_T050-classical-ordinary-1",
+    "files": {
+      "result/run.json": "bfdc44cfad7f1228f7ff5a3493022802715a19b73de360cfaa7a9ff6a5f1df00",
+      "result/observations.csv": "e7b6ebc8a2c5f86e5afa1a726812f14d4d964715d59be167acedd05c351666e1",
+      "result/native/evaluation/Benchmark.csv": "be60a62d153eb335f75c4507680e753e3d8df71de290737fd52a9e65871878aa",
+      "measurement.json": "fb60c5af9ba3151532ce06e4dd929ef2924428adecef1fdfa483584d67e8bbed",
+      "input/case.toml": "d9cbc5ee3bb2b85433eee41e2d188bdad2f728b00090619860ca41cf176e7d4e"
+    }
+  },
+  {
+    "id": "A-A40_T050-generic-ordinary-1",
+    "files": {
+      "result/run.json": "8a55a6f3e1c5b8aa2b24f206a98df6276d78d480829d8a4d3b7a0ccf9c43fef0",
+      "result/observations.csv": "2afa422ac79a6c89af67455d7d18dd3cc2d6f768b43ac13a843e1850aed70983",
+      "result/native/evaluation/Benchmark.csv": "4e296814be62d476ca0b32808c47fbff9629566623791a8855422c8776c1bba1",
+      "measurement.json": "f23dc2bc8d5a58735724a682fed9fbdea80d9b0168cf1bf2830b0aee3398d9af",
+      "input/case.toml": "8cfea6fc1f7948712f5309989ed7741a373838b11d9f10c9940aa9ab42c07093"
+    }
+  },
+  {
+    "id": "A-A40_T050-binary_nn-ordinary-1",
+    "files": {
+      "result/run.json": "bf1475206dec0a582c413122e23f6d07d917ac0708605686f390152249b6ce2b",
+      "result/observations.csv": "a1a205416c4d296e88d3de122013352ed671f7a1041e2dc0f57599ff355c514b",
+      "result/native/evaluation/Benchmark.csv": "f9ce3aa092cf90ae5825bec8ab7958961ab93355dfd7a767622d5f6706ca07ba",
+      "measurement.json": "f1e3ed70c76001b0dcb69450b5f0f3b54c6142288a93342a0b042d731da61dad",
+      "input/case.toml": "80445f37396f4ef436541028f6e3215f8cbbb655398ba8f9af5dec95420cf063"
+    }
+  },
+  {
+    "id": "A-A40_T050-partial_filter-ordinary-1",
+    "files": {
+      "result/run.json": "f09d15d7cf01e652c8c655d1f2fee1d08169d9633b91fecd9f7c03533e2cfddd",
+      "result/observations.csv": "a790d8de0bd89ac306dc84f4293d5e6bd19e48e30f1aba13ce06e6b4eb0ead2d",
+      "result/native/evaluation/Benchmark.csv": "bdeaebdf21252c14213ddb3d966016d8e2599a2ed3549465abd892ef5b80899b",
+      "measurement.json": "2c17eab7309fefe32a36a14557e3e69de13ecb50432f412003a55d1b5ebf8b01",
+      "input/case.toml": "e8116838146f25b9269982aefe183f75922bea7c83f7e796224e20dd293c531a"
+    }
+  },
+  {
+    "id": "A-A40_T100-classical-ordinary-1",
+    "files": {
+      "result/run.json": "117a65c1ef8dc1b0ea8f61acd992290478e87d76e08b8c743ea64a15999d6c44",
+      "result/observations.csv": "d4c3432e00369ad22ccddfb5b92bf36e7c34386ad82df91801cb03302d5a98cf",
+      "result/native/evaluation/Benchmark.csv": "246312ea576da5b615ce3a668dd5f0058ff6c749fdfa70aba378dbfa3cebcbd6",
+      "measurement.json": "6f4d28ff74a69e07d674660543da902a240fb18f7805ada78ad67f3795a1b6a4",
+      "input/case.toml": "1e5c16407e97ec7f563fdf997aaf83de8b94474c023087a8bb2b53431370163e"
+    }
+  },
+  {
+    "id": "A-A40_T100-generic-ordinary-1",
+    "files": {
+      "result/run.json": "485362c2efeccd870e0028a42c893ccd529fdb5e02837e467b10d248780ecf29",
+      "result/observations.csv": "d5321f229d48d13b9d779e525b5891714dfabc4e01f9ca374ec779faec61f8a5",
+      "result/native/evaluation/Benchmark.csv": "ea90184dafbc4418a7e1fe40ad1f4156a1bfd1f6b3f09b2ea2be0f11b4bac508",
+      "measurement.json": "d90f8ef7c51e5b51b294e70ae8c8cfb6fead41ff2b21b27153f5d5f2947bef9c",
+      "input/case.toml": "866dbd7cc093fe247118532511865a206ca8a0cb227c86f2f21ea6301bf94d2f"
+    }
+  },
+  {
+    "id": "A-A40_T100-binary_nn-ordinary-1",
+    "files": {
+      "result/run.json": "52bd4b981d2c5add2019c98867866d0d939ebaf7a4a159b13b90fd3fb28b71f1",
+      "result/observations.csv": "4da108af1556b6ce9aca6b912bebfc12012389b247f110ae1a3c329ab3020546",
+      "result/native/evaluation/Benchmark.csv": "f0ad814be50c546eb681acde24c1e62907a3d2e09b196bf5694ab35724041607",
+      "measurement.json": "dfb814b41e8da4e7c615668f627cb16ca5bad72d0098ebce6b3a5ffb40e2c7e9",
+      "input/case.toml": "55726d2c63d8832f93fccb079a11a76738967706ba0699d47fb6bf756ca3bec8"
+    }
+  },
+  {
+    "id": "A-A40_T100-partial_filter-ordinary-1",
+    "files": {
+      "result/run.json": "eac4c36ae15b64ae8fd2eafd02d26e8aa1ed711c2ed8217f3c23d3306f5f15a4",
+      "result/observations.csv": "1da03afa392880f936ecc0ef1445a95b1d2afa1e0917f6eb86107458bfa5353c",
+      "result/native/evaluation/Benchmark.csv": "617b944d0a387e881ea646dbed94645c595223751548b19ba286201ce1f3e0d1",
+      "measurement.json": "ea04d11dd0bc8eb55ff36b3833e41de0bde821a03e35050d6c0fb9ca0e7e1e78",
+      "input/case.toml": "a135a96c0260493b16c4fe4e1670b86a5ef6a3705a031c63ac58554d3f1332f0"
+    }
+  },
+  {
+    "id": "A-A40_T100-rate_category-ordinary-1",
+    "files": {
+      "result/run.json": "11756a30c5f8d39d0057072d9556b5ba7a9c7bce1fcfe34d1ef688ee60517518",
+      "result/observations.csv": "75bf5e78f0c3247f66a416b53d10a17ff56ea0e2a01a5d8368c2d02850eacd06",
+      "result/native/evaluation/Benchmark.csv": "8c6d64e449fa729574f0bfa04c6932ae6e9caf8dfdc1a285b3207ff969a58607",
+      "measurement.json": "da3da0b533f08cc055636c2db6be6570a742dac1f75d6fd9196bf387bb6d325c",
+      "input/case.toml": "7161cffb810cc94d0081bc99414e915c295247b163708a63ab91d699a7ca12e0"
+    }
+  },
+  {
+    "id": "A-A40_T100-exact_class-ordinary-1",
+    "files": {
+      "result/run.json": "56668ccc138542646937243b14404f527918db6cf0537baa2fd9c7e87d7d76d9",
+      "result/observations.csv": "5faac4f092ab5b068b3aadfe62ef1e248da7927da6112c0b3ba2a07b68933c48",
+      "result/native/evaluation/Benchmark.csv": "d728b31707d4e673f0437c646d04e9065089bb7975b6d68906b31a9d73ca56b1",
+      "measurement.json": "d4fbda2ed467e0762715a7a4a6afed3ee60cc790d652ad841fb49cd8e83edfda",
+      "input/case.toml": "5f1848f9c90e207c9d26d67d7f29c8c7c6f8c83595b78bedd99618ed5b6123fc"
+    }
+  },
+  {
+    "id": "A-A20_T100-generic-ordinary-2",
+    "files": {
+      "result/run.json": "36c5ba5f4bd71805638ac7351f46776e0244826762996d0c0c3f79b2f4f87966",
+      "result/observations.csv": "ef9b62bf682213c904c7d02958fc144c6a0e44f04b4becbcf9060c76fb6cc601",
+      "result/native/evaluation/Benchmark.csv": "1cdf635c0d6b0046e6160d25dc3af2132d5d921b206a14ca3f877b8367e6f34c",
+      "measurement.json": "0fa9a10b74edf860aa7b7f63b4a637c372fc5c0414ec0f2612e9847306f1996f",
+      "input/case.toml": "866dbd7cc093fe247118532511865a206ca8a0cb227c86f2f21ea6301bf94d2f"
+    }
+  },
+  {
+    "id": "A-A20_T100-binary_nn-ordinary-2",
+    "files": {
+      "result/run.json": "2119af6f6c23dc4a72f91a8282545998f144772557aa1ef833f78b4ccb68f981",
+      "result/observations.csv": "c8841fe127d1d227c2de9bb5e6dc4f277b4c1042e15580f6d91c2a4258a5698e",
+      "result/native/evaluation/Benchmark.csv": "5cf0c5fa58d9eb3ad8f42807bab8c41aa62cc1056da7072a904c17ddb3fe2145",
+      "measurement.json": "3b1d153bbbc2ed7dc0190f40906dcfdca98dec5b659195c249da912f86ff3912",
+      "input/case.toml": "55726d2c63d8832f93fccb079a11a76738967706ba0699d47fb6bf756ca3bec8"
+    }
+  },
+  {
+    "id": "A-A20_T100-partial_filter-ordinary-2",
+    "files": {
+      "result/run.json": "afdc0a9cf63aabab915a6b47c99906ca166eb85e2c8665e786bdbc5577576532",
+      "result/observations.csv": "2aa550272f4c93fd70a9f25f990d47c24a06f697fbe971ad9e282fe757b4b045",
+      "result/native/evaluation/Benchmark.csv": "82804ed395f581c855a7410aec927293406d19c96d7cec0868a535646fbdc2e2",
+      "measurement.json": "249c6dd971d6eb840095bcd455882390362588141eb5c8a9c2c309295f498ab7",
+      "input/case.toml": "a135a96c0260493b16c4fe4e1670b86a5ef6a3705a031c63ac58554d3f1332f0"
+    }
+  },
+  {
+    "id": "A-A20_T100-rate_category-ordinary-2",
+    "files": {
+      "result/run.json": "23934e6c8d5b49581cf6f0723c5df6be7d70f800edf034f8048f7c48b1463bc8",
+      "result/observations.csv": "30153ac82cda773b4949ecc83b6f0018a6d7a28afeeca21f06a22e792641191c",
+      "result/native/evaluation/Benchmark.csv": "5a388dd012766ecc07da91b97a44339f1aa86c96a0e0382f97eb784fd20ce1c5",
+      "measurement.json": "291fce7627098d994240716f7d39fc4ccbd595a1a4d2781f446330b6d838b7c3",
+      "input/case.toml": "7161cffb810cc94d0081bc99414e915c295247b163708a63ab91d699a7ca12e0"
+    }
+  },
+  {
+    "id": "A-A20_T100-exact_class-ordinary-2",
+    "files": {
+      "result/run.json": "cbe24fe92082efa2ae2f6eafe9c55636c7e22afdc4529acb8284d5eac8d4cb4b",
+      "result/observations.csv": "b410128b20f42b0930d7dfced7e37598e68fe2a9427525f9cd8071391ddbe510",
+      "result/native/evaluation/Benchmark.csv": "db76706731f5dbfde0b96033223fd3d0e44a9c78b1093b946e5ef813b0fac3de",
+      "measurement.json": "96425d3b631bde42ba76aefc6f3d2fbcd291cc62b65e73dc26b8f8b3569c89ef",
+      "input/case.toml": "5f1848f9c90e207c9d26d67d7f29c8c7c6f8c83595b78bedd99618ed5b6123fc"
+    }
+  },
+  {
+    "id": "A-A20_T100-classical-ordinary-2",
+    "files": {
+      "result/run.json": "eec5a0dbfd8e80918f2b1aafa3c8031a9cbcb15c79b9dca45d0aa45c3b1109d4",
+      "result/observations.csv": "86e86984cc00d02d2f4c0683dc0f92280273bbd7091eb409228aa10d78f4812a",
+      "result/native/evaluation/Benchmark.csv": "3d3b52285408735edb22d04fed466d9ba2e84c9a89118247de4d6568efbed49d",
+      "measurement.json": "fbe43a7dc20ad1d7342b867f45aa83883aaf864ef5b6901e61cf18588c1f748f",
+      "input/case.toml": "1e5c16407e97ec7f563fdf997aaf83de8b94474c023087a8bb2b53431370163e"
+    }
+  },
+  {
+    "id": "A-A40_T050-partial_filter-ordinary-2",
+    "files": {
+      "result/run.json": "05c0a05d8044fa2ae128857d1afa5bff08583522745bb9dd0881bd8133b0743c",
+      "result/observations.csv": "83028b6683a13a6c39d318d6cca00568d1891d86163ada15caa5f89246e42212",
+      "result/native/evaluation/Benchmark.csv": "e8fe4c8917f416c42d7cbae049b0b73c6a75d2ccb417fce6dc31b5ba0cbaa644",
+      "measurement.json": "52e9f9b30bc5f21663b7a76a10a6199ba755d32aabf7001ffd26673852234ed6",
+      "input/case.toml": "e8116838146f25b9269982aefe183f75922bea7c83f7e796224e20dd293c531a"
+    }
+  },
+  {
+    "id": "A-A40_T050-rate_category-ordinary-2",
+    "files": {
+      "result/run.json": "10e0b926276726ac78a0f321c3f9492239984653533d047f2d5a8f27798b0539",
+      "result/observations.csv": "c76fc91c7ac9647c6833190804f6e9758e439cfbdcd4d292a37fa48c3c9d037d",
+      "result/native/evaluation/Benchmark.csv": "c0bee035258ee45842da281aec8960e38cb013f82b5333a38eb197fc1ee7e38c",
+      "measurement.json": "10e496ad9bda61053802bb29c5305db2077801a0e8d60dd3bed0390e519a09f9",
+      "input/case.toml": "812f1ad6e5c4e57f4a920d380493c9b8b40cbc618d6cb6b861a1d89a915ac9d2"
+    }
+  },
+  {
+    "id": "A-A40_T050-exact_class-ordinary-2",
+    "files": {
+      "result/run.json": "154ca5938f657e176dffa069a7247c76e3a3add50f6440cea774eb6a3946431a",
+      "result/observations.csv": "b1d24d72baeb6a7237763b226894e1ebbc64432dbe80cbe796aca0aa0815018c",
+      "result/native/evaluation/Benchmark.csv": "75b4a580f3f4b6a953b7ac2a6cd1b872fc04e75fae68df2e4ec0aff5f1d42674",
+      "measurement.json": "6975f5bdb86f7ff7c2836e1090199ef60faec7458a1c3f6b2d8b6beb60c4df69",
+      "input/case.toml": "54e10b41224a33a42a24e842c1349743725c155da8c39b05bd72b07af6146b65"
+    }
+  },
+  {
+    "id": "A-A40_T050-classical-ordinary-2",
+    "files": {
+      "result/run.json": "60c2d6da04eb74ae5f9a51eef3ea40bda0a5f46d9bd63762da807d024f748542",
+      "result/observations.csv": "0be87d1e4347166121d109a25949d1183d34c38c1b99f1f55d8311a5b6ce26aa",
+      "result/native/evaluation/Benchmark.csv": "a36b31dd9040e3071e9a8ff8a58ee664597a502138756762b5571422a576b751",
+      "measurement.json": "3fa3bf140a3b63aaa448e39966a9e8454cd8bc1cbb736635fb48ae195eee00ef",
+      "input/case.toml": "d9cbc5ee3bb2b85433eee41e2d188bdad2f728b00090619860ca41cf176e7d4e"
+    }
+  },
+  {
+    "id": "A-A40_T050-generic-ordinary-2",
+    "files": {
+      "result/run.json": "ba2584307a9f0ad20a5049ca1cf4080c3c3d866f0f5c68d859bcd8a5dc41cbe9",
+      "result/observations.csv": "c7a5ada1353758f438aff52c468c45fe5150888bb779de3c90110a25eaeeed2a",
+      "result/native/evaluation/Benchmark.csv": "b3a965460e73c09288ba79d2679a2d1a2b93b961ba516b79adcd50852cb29de0",
+      "measurement.json": "57e6fd4eba0c30a3554e993b3288b34b95f633048322dbb7bb3cbfcc204c1745",
+      "input/case.toml": "8cfea6fc1f7948712f5309989ed7741a373838b11d9f10c9940aa9ab42c07093"
+    }
+  },
+  {
+    "id": "A-A40_T050-binary_nn-ordinary-2",
+    "files": {
+      "result/run.json": "84821efc5ba21f57f6ba6443bc51c3dcb5177cd2e1441bdfdbb600c8d6e95481",
+      "result/observations.csv": "400f188c9a9a0e3a2dff3cc39932f09b52fb4e6d28c15cbccd81c95cc2758c72",
+      "result/native/evaluation/Benchmark.csv": "ea966de863bc6aa31414a806d37b2883178dd4cedb6342924549a6d93b325479",
+      "measurement.json": "4e2ba7cbd3cabc6645fabe463e8b957573179d198531b70c3b48e0bf141ea705",
+      "input/case.toml": "80445f37396f4ef436541028f6e3215f8cbbb655398ba8f9af5dec95420cf063"
+    }
+  },
+  {
+    "id": "A-A40_T100-exact_class-ordinary-2",
+    "files": {
+      "result/run.json": "1f548b2cb6167305ab93af7ecd3314a97e9284896d7b00c567457a50c5e30dae",
+      "result/observations.csv": "afde9a147af605d94eb31eca351774e9359cf9264a0de1c1776d83f94473d6f8",
+      "result/native/evaluation/Benchmark.csv": "7942b02fddd6a370ec98fe476af113c23e2704b0910bcf12960b566209b57515",
+      "measurement.json": "9ead8ce8fe7d057c31564ef0b56a2b6552fa10215896869cf86ac3f8b9ecfd9b",
+      "input/case.toml": "5f1848f9c90e207c9d26d67d7f29c8c7c6f8c83595b78bedd99618ed5b6123fc"
+    }
+  },
+  {
+    "id": "A-A40_T100-classical-ordinary-2",
+    "files": {
+      "result/run.json": "c541c3750d999900487b2ebff97f74068e3b1fce24b2f72b55d4b85883a97747",
+      "result/observations.csv": "b3ea07bdaa133260dff4711a19cb42158b763df0f156958e10d7a97f3a72dd1f",
+      "result/native/evaluation/Benchmark.csv": "88cf39dc6dc80c1a45d759a6092d39f34341ff1f7fe2ca71a5473046bad7b2e2",
+      "measurement.json": "f4ca9ed5146599c450fe61a1da880d60169e6e8a98e99f12b9dfe4d6442c2b71",
+      "input/case.toml": "1e5c16407e97ec7f563fdf997aaf83de8b94474c023087a8bb2b53431370163e"
+    }
+  },
+  {
+    "id": "A-A40_T100-generic-ordinary-2",
+    "files": {
+      "result/run.json": "354ef0bc70686cdaf086e8b5cb950e9361e338e8a13dbfb19c62df79b2c68821",
+      "result/observations.csv": "eaed8c4f87ebafaccd3d75768ba86b6667372ef49452403940d192841662096e",
+      "result/native/evaluation/Benchmark.csv": "49eb020c96bca953f92f101304e1f0a208764aa8bd69688d3e83be44b5023d95",
+      "measurement.json": "0735abc50a29ef238687b7ac9301681cb42aa6acb084f27945a80412b8901d04",
+      "input/case.toml": "866dbd7cc093fe247118532511865a206ca8a0cb227c86f2f21ea6301bf94d2f"
+    }
+  },
+  {
+    "id": "A-A40_T100-binary_nn-ordinary-2",
+    "files": {
+      "result/run.json": "62a9470654975c618be21493d4624183557d7879f228460928861647875b1d8b",
+      "result/observations.csv": "0245950465be2630f353bd157c13a10680cfb4a63a20f8b81e6aabfe27ec7b32",
+      "result/native/evaluation/Benchmark.csv": "ec69516a63fc1d63391164267cc52a6e82ddc6b8c2aa9cc59498fa0c700504f4",
+      "measurement.json": "40461595c0de2c9b45158dbaeaa30779f2506e9ec91b8b7fc54d08acd32789d8",
+      "input/case.toml": "55726d2c63d8832f93fccb079a11a76738967706ba0699d47fb6bf756ca3bec8"
+    }
+  },
+  {
+    "id": "A-A40_T100-partial_filter-ordinary-2",
+    "files": {
+      "result/run.json": "ad29e595156c3d8458238702ad109b75ddac6f3e12caeba18ff12f62753cf26e",
+      "result/observations.csv": "9ec94bc97c02c199bdeba3886b1e602515a8b814dd7c564a2b1c670c2f36b047",
+      "result/native/evaluation/Benchmark.csv": "5cf3564993c866e8ab3e3bc23fe5e6a748647860debe2caea76c9dbe5fe980d6",
+      "measurement.json": "97c682e02cdad47c6353cab0c3dae9b7b480c99e7fcf9d857dbff9bb5b73cd03",
+      "input/case.toml": "a135a96c0260493b16c4fe4e1670b86a5ef6a3705a031c63ac58554d3f1332f0"
+    }
+  },
+  {
+    "id": "A-A40_T100-rate_category-ordinary-2",
+    "files": {
+      "result/run.json": "96b76d79d1f22cfbd7554f5942774c491e9206d042d5543204bfddf284b8a9db",
+      "result/observations.csv": "b2c6afb2e913900e9f255ce880c66b7ac7a78eab3dbd060676bd2eeb3e05aeda",
+      "result/native/evaluation/Benchmark.csv": "f8f3e7839482ae4ddeb38c0783dd16336ebb8cd8b5f3afb2b54704b9e19d3598",
+      "measurement.json": "eeeab19d30d69df55e8c5d2778cf35552dcf819d47fd0ad07ef7580f907a0d7d",
+      "input/case.toml": "7161cffb810cc94d0081bc99414e915c295247b163708a63ab91d699a7ca12e0"
+    }
+  },
+  {
+    "id": "A-A20_T050-generic-ordinary-2",
+    "files": {
+      "result/run.json": "1d4dd3cda655f418fe51072585864a084e7441cfa94ed0235369858956e71e46",
+      "result/observations.csv": "5d40bd327510c05d6e3b8242a6338f4fb49bee0e597f6bcd680e8ef8c6b0f326",
+      "result/native/evaluation/Benchmark.csv": "18e1619c4e12d87da48e3d54e8c04c4951563a6cb72c265228b7ee06e186f738",
+      "measurement.json": "7c707b14084b79442133bf7df7948148201f8e1267c1ed9d8d02a0af8a903a03",
+      "input/case.toml": "8cfea6fc1f7948712f5309989ed7741a373838b11d9f10c9940aa9ab42c07093"
+    }
+  },
+  {
+    "id": "A-A20_T050-binary_nn-ordinary-2",
+    "files": {
+      "result/run.json": "8adf49c8ce62a733117458af617b71ee3badc0ef9fd65fb7b3aa221e14fccaeb",
+      "result/observations.csv": "94cbfea572e2ad0546186070f849a21f47c73a0c919b25e367307896a3ce440f",
+      "result/native/evaluation/Benchmark.csv": "29f2f796cc7c7c54abc36606689172f9aeebc85df1ea6a9b3731a9155276dc9d",
+      "measurement.json": "35fd41a2001a585be955e89eca458b580db73d41a3835afaae33ea0d19634347",
+      "input/case.toml": "80445f37396f4ef436541028f6e3215f8cbbb655398ba8f9af5dec95420cf063"
+    }
+  },
+  {
+    "id": "A-A20_T050-partial_filter-ordinary-2",
+    "files": {
+      "result/run.json": "1abd8c766ee1653b831464d1b51953d0258e55a2aae031f15c9cf0bce38bb420",
+      "result/observations.csv": "4deb4fe1ec1bb989dd45682dcbce36ebd6614e8248461329b324c6e239b04b29",
+      "result/native/evaluation/Benchmark.csv": "c35a3b8cac6fd167d96d66daa3b3ce2c26688c9db3c245cecb04b503a27dc88c",
+      "measurement.json": "83a3346bcf457969bb9aa8ec71d08e86540c312b786f5cfe9e8b652c865721d6",
+      "input/case.toml": "e8116838146f25b9269982aefe183f75922bea7c83f7e796224e20dd293c531a"
+    }
+  },
+  {
+    "id": "A-A20_T050-rate_category-ordinary-2",
+    "files": {
+      "result/run.json": "30160f4ab908c01ff577c9a096550c252d8955823a48c86b7723cbaabe947f87",
+      "result/observations.csv": "776a36f876dd222951092ec849833772c9ac689298f5692b5bb9075930125c23",
+      "result/native/evaluation/Benchmark.csv": "29300e08171de2fc188045dd5ded57f4031201f53672a2a7191c4f5aa6449803",
+      "measurement.json": "0a98ba788b01b0c8b14fe5805692aca90264044b2e9544ac411ccbd5aef470ea",
+      "input/case.toml": "812f1ad6e5c4e57f4a920d380493c9b8b40cbc618d6cb6b861a1d89a915ac9d2"
+    }
+  },
+  {
+    "id": "A-A20_T050-exact_class-ordinary-2",
+    "files": {
+      "result/run.json": "7bbbd35844f35f99321d730a7c77731b72cc2b9ec4b3ab1a96529c9795b0ce63",
+      "result/observations.csv": "a72fa1caaf886183ea88b79df46c2478a247ff5a7b23e0760bceee4ac7d91065",
+      "result/native/evaluation/Benchmark.csv": "06acb2846490c433c0d146e525a37dd13395cc9fa94297a5c5130286e4496ee9",
+      "measurement.json": "2474c09ba7841fbf75c3c1a60fc1468ca4129cf32f4a346d9b4ffc63af608519",
+      "input/case.toml": "54e10b41224a33a42a24e842c1349743725c155da8c39b05bd72b07af6146b65"
+    }
+  },
+  {
+    "id": "A-A20_T050-classical-ordinary-2",
+    "files": {
+      "result/run.json": "7d198841d47be1e71d39db32c6b0adac603c13df7ee0c71384d005d781e9a2c1",
+      "result/observations.csv": "e20f5f8d00b56fc588de05af34262f9641a2dbf550913ea4e57da13199ac794b",
+      "result/native/evaluation/Benchmark.csv": "c345afefa7f3d6f3c5d610f04498badd70819e61a2c22b018d3b4ea0127fc2a5",
+      "measurement.json": "f4b4781246cc111481eb0296f4a2c2e208fc6756633cf4833586911078526de6",
+      "input/case.toml": "d9cbc5ee3bb2b85433eee41e2d188bdad2f728b00090619860ca41cf176e7d4e"
+    }
+  },
+  {
+    "id": "A-A40_T050-binary_nn-ordinary-3",
+    "files": {
+      "result/run.json": "5ecefaf43322766de949eeb6cf0da0b94445e6b22b544dcaa8969bbcaf05b145",
+      "result/observations.csv": "029d5e937627d643ec171b4be902579ec46cd5a527e344e690f620f2032e9ba6",
+      "result/native/evaluation/Benchmark.csv": "d14e9296b3f54eae5fd54c710f1a4c943dbd54520b2db704e6c627c561bb9e78",
+      "measurement.json": "8ca1aa76621442f86675304c45e9d07815421b0c60b56eab3d07e891c086a5c3",
+      "input/case.toml": "80445f37396f4ef436541028f6e3215f8cbbb655398ba8f9af5dec95420cf063"
+    }
+  },
+  {
+    "id": "A-A40_T050-partial_filter-ordinary-3",
+    "files": {
+      "result/run.json": "c0c05aa1a281bcd8ce9a2a1513c354226cd962f1693d21366b2b6c142e875153",
+      "result/observations.csv": "067308feaccb53fe03f409be9eec1abece1a3413de9f367e7f46dbc099f36593",
+      "result/native/evaluation/Benchmark.csv": "3a2baddab9f684f23c2b8e3ee9a5589d6abb7c9b5d0e7ddb8f57ad4ce06f452d",
+      "measurement.json": "be14633babebeedfa217d1c4a535bfb3e8e9e978e3ead3443a0477ea799ddbd3",
+      "input/case.toml": "e8116838146f25b9269982aefe183f75922bea7c83f7e796224e20dd293c531a"
+    }
+  },
+  {
+    "id": "A-A40_T050-rate_category-ordinary-3",
+    "files": {
+      "result/run.json": "7c2b76503c0f97113e1e73581d9a98f3476470331dfe170135c24f7e817cfead",
+      "result/observations.csv": "b5a1a970bb44a0fb72a55efe0ce3c10fbc8848b0ae9569ca86152eca071f1178",
+      "result/native/evaluation/Benchmark.csv": "c8bdaa5478693bd2fd65960cb9921a2a6887b4e98fa26916cf41388563417fcf",
+      "measurement.json": "9ba32671fce908f7504de4dfde88c2c7b37ab8244ae16dc69b041e872de3f61a",
+      "input/case.toml": "812f1ad6e5c4e57f4a920d380493c9b8b40cbc618d6cb6b861a1d89a915ac9d2"
+    }
+  },
+  {
+    "id": "A-A40_T050-exact_class-ordinary-3",
+    "files": {
+      "result/run.json": "3d46b757d92b16938a363396deb51d5e6dae26efe8620473c4b694a6e04cad20",
+      "result/observations.csv": "8dcfdcd640a14250a1a56c23b5c2a92f16302c77f6657950ea6265af7f1caace",
+      "result/native/evaluation/Benchmark.csv": "da2ef9de1a558c8dd82c137ca2dc19704193abf641c86f9ba5e165870de2c777",
+      "measurement.json": "58541d3089959b948feaf83cb6bca8bd32dfc1b85d62eebf23af6c9b7a2e37b5",
+      "input/case.toml": "54e10b41224a33a42a24e842c1349743725c155da8c39b05bd72b07af6146b65"
+    }
+  },
+  {
+    "id": "A-A40_T050-classical-ordinary-3",
+    "files": {
+      "result/run.json": "08e29d9514660501cbea4be4bbefceff18efe0840532c6ededc038cd01fc7337",
+      "result/observations.csv": "606692aedff5b5ab046dbd82eb8d451038c26df059486eb38debe88de51c3114",
+      "result/native/evaluation/Benchmark.csv": "496f30aafcbd79ea63bce876192542c0855e4f592d020a4f416968039a931bd8",
+      "measurement.json": "d59236e7960bbedc46c6f0a8ba0c5d4ab59892927bdd5d9535849e517570467b",
+      "input/case.toml": "d9cbc5ee3bb2b85433eee41e2d188bdad2f728b00090619860ca41cf176e7d4e"
+    }
+  },
+  {
+    "id": "A-A40_T050-generic-ordinary-3",
+    "files": {
+      "result/run.json": "f653e0a00f7cf5e4ae37c7769d3ad475aed338b4550658f7f6fb0520f02a2cc0",
+      "result/observations.csv": "96e37f0acb827245c4cad3a92cf4488ca53847c48a1fe1dac3af2435ecd35b8b",
+      "result/native/evaluation/Benchmark.csv": "8a0e9068247aec56019568543b56896318c4f718b2aa9876d101954ca379ff35",
+      "measurement.json": "87ed98c7fbac60bb16fdbf837fdf118132692e64fbf4c8d6d41fa76648b60a4e",
+      "input/case.toml": "8cfea6fc1f7948712f5309989ed7741a373838b11d9f10c9940aa9ab42c07093"
+    }
+  },
+  {
+    "id": "A-A40_T100-rate_category-ordinary-3",
+    "files": {
+      "result/run.json": "834d496ad01909c67ac056a8eb133fe9c95cb529f2b04637f78b296b20053766",
+      "result/observations.csv": "b37ce3f25a38169c2fd712c1b4d8bbc20c24299ca3aef0cd68a72dffb5f423de",
+      "result/native/evaluation/Benchmark.csv": "c53bface94b03b7b53f546385325288dbce0ff206a85e6b4af5d722194342b86",
+      "measurement.json": "607ad6d28c836054d9edbc98191a52311391eabea6c296ff3e66d543e42acf9b",
+      "input/case.toml": "7161cffb810cc94d0081bc99414e915c295247b163708a63ab91d699a7ca12e0"
+    }
+  },
+  {
+    "id": "A-A40_T100-exact_class-ordinary-3",
+    "files": {
+      "result/run.json": "cfc7ce3127a1a9a69861e1faada626aab3d63fd0f46aab0d99e34715065d0b7c",
+      "result/observations.csv": "22c473d4a2874505c9fa561aed9de98fda5ce7a8ec02abe959b6b757bd329272",
+      "result/native/evaluation/Benchmark.csv": "370e1bb83dab9420775c1bf0fb46b51b7a07e99a0bd6c4c216a84dfd01ad57d0",
+      "measurement.json": "bc1ffa30758f9e15ce3a0435f85ad0eec411116920235e69bfd0b058e29a3e05",
+      "input/case.toml": "5f1848f9c90e207c9d26d67d7f29c8c7c6f8c83595b78bedd99618ed5b6123fc"
+    }
+  },
+  {
+    "id": "A-A40_T100-classical-ordinary-3",
+    "files": {
+      "result/run.json": "34130f9f49155a0873e6ff05519a88a341afb699c8e66344cf7e31463f723a02",
+      "result/observations.csv": "bef1709c7de899104456114264932b9369ea19d27e23ede01c624d532e83c42a",
+      "result/native/evaluation/Benchmark.csv": "097dd03cadf3c4df5e0007a880e069a2f1576e326de7e211a8a5274fc8c8735c",
+      "measurement.json": "a2dab3bfa4c840bb2c60b8e975f521dded8933f382aa7182ef5afe7010636349",
+      "input/case.toml": "1e5c16407e97ec7f563fdf997aaf83de8b94474c023087a8bb2b53431370163e"
+    }
+  },
+  {
+    "id": "A-A40_T100-generic-ordinary-3",
+    "files": {
+      "result/run.json": "63116cb2a5e824910ed952e08b7fb64f2afd4cd040056c36d2c69148f049c90c",
+      "result/observations.csv": "02e6b02eaf8c0796371f0225a7584fec582d35c7dd99019750cc8361940037a3",
+      "result/native/evaluation/Benchmark.csv": "4db9d24eb5ebd0866010492f5f7ab7cf1fbc6a5a980476c171d151bafbd820c3",
+      "measurement.json": "54c8f166c204072fbc055eeb37b3d7e0b3889592c6c8f028fc5e57a47a7115e0",
+      "input/case.toml": "866dbd7cc093fe247118532511865a206ca8a0cb227c86f2f21ea6301bf94d2f"
+    }
+  },
+  {
+    "id": "A-A40_T100-binary_nn-ordinary-3",
+    "files": {
+      "result/run.json": "309b248d066eafdec611d95a7dcb2b55b9061d956cd4bf7a771b6ee2c364c254",
+      "result/observations.csv": "4cf1b8df8f2cde222eeae8be7f3a16f20b98e255512dc9adb9ad18567fa8cd01",
+      "result/native/evaluation/Benchmark.csv": "adeef7b9e4456fcbca539d9f40f5880f40c522129c42fd00530bbdf719e2f680",
+      "measurement.json": "6b2494861dffe58241471f1ae5a64cfab1b97ef0db790dea3ba185d609504720",
+      "input/case.toml": "55726d2c63d8832f93fccb079a11a76738967706ba0699d47fb6bf756ca3bec8"
+    }
+  },
+  {
+    "id": "A-A40_T100-partial_filter-ordinary-3",
+    "files": {
+      "result/run.json": "c7fe6e5a5518b772617028fb2c223ec3ffe83f8fa46e31a284b88770649705e9",
+      "result/observations.csv": "d55890f9ad09787d31af6218e75282d21947cfb1e3de9f9d4ce33f893d9f3a75",
+      "result/native/evaluation/Benchmark.csv": "33b7551caec444a32e18372617138d6c7669b408ab245f7dac89a7d1a3511f1a",
+      "measurement.json": "0b4ca323bdd80419268d0bf5c9cf4a54e861699bb5e00ca24395e10e0189e1ef",
+      "input/case.toml": "a135a96c0260493b16c4fe4e1670b86a5ef6a3705a031c63ac58554d3f1332f0"
+    }
+  },
+  {
+    "id": "A-A20_T050-classical-ordinary-3",
+    "files": {
+      "result/run.json": "837e2fc1c028b2b73da69d7cd25b130a2f412655d917ef3816d7e92c2a1aa54b",
+      "result/observations.csv": "fe61288a22746cbf870e48397193a224f932451ede470e71d4b0f6e4e22de6d7",
+      "result/native/evaluation/Benchmark.csv": "9ee549e09be6268b80ac37e6309cbec1f6d4fa4e226213b343189add9baee739",
+      "measurement.json": "1b866f1903945d49b1c560b685fc47cdc788d9ea52a5aa2ce45bb9418a62280d",
+      "input/case.toml": "d9cbc5ee3bb2b85433eee41e2d188bdad2f728b00090619860ca41cf176e7d4e"
+    }
+  },
+  {
+    "id": "A-A20_T050-generic-ordinary-3",
+    "files": {
+      "result/run.json": "c059c202198cb9c15695ff1556179425cafa5350c1c4fbf935d999bf27acff94",
+      "result/observations.csv": "bc028ab3a34618c98c0de83db9b44f751d5aa011fdcd274cedfe0bd13329b26f",
+      "result/native/evaluation/Benchmark.csv": "f17971f9c2bcb6038e600cf97e49a3b0aecf5d5baad4f0012c99e752b75a1e65",
+      "measurement.json": "6a9ef5934b3d53a79667df73dd2de212ff503d04f5a43851d9b1f6f750106d26",
+      "input/case.toml": "8cfea6fc1f7948712f5309989ed7741a373838b11d9f10c9940aa9ab42c07093"
+    }
+  },
+  {
+    "id": "A-A20_T050-binary_nn-ordinary-3",
+    "files": {
+      "result/run.json": "95e95011fd3477565cfe16030f6f634bfde77bf0f688e1a45a44157110ddcb13",
+      "result/observations.csv": "b4e76cca99c9c1c14830b1d8bd4b13f977d7088f824e8ac72b6f19c7d3ab2165",
+      "result/native/evaluation/Benchmark.csv": "a2f231e4803a6607cb8fb8a97b75279be7b4bc5944e17dfd00e16d3e36151b84",
+      "measurement.json": "eb592f3a23be5ea607a4f4a307a243cc24b3bd3591b437d4df0829c6f1e43cc7",
+      "input/case.toml": "80445f37396f4ef436541028f6e3215f8cbbb655398ba8f9af5dec95420cf063"
+    }
+  },
+  {
+    "id": "A-A20_T050-partial_filter-ordinary-3",
+    "files": {
+      "result/run.json": "3ade5c64c00c5548aeedc068bc1e185e6d2fdd3aeb7e7b0eeb114f180cb24ff5",
+      "result/observations.csv": "96ea9437eebb37a0adf79d7321f2cf0e10692655935f4f72dc87193114dcb28f",
+      "result/native/evaluation/Benchmark.csv": "1ca64b3530bc14e6fd695e202fa42288d1464adb6a59ba5085aebd49d3a211ac",
+      "measurement.json": "04d49c58bbcfccce972e57ae0ee40052b6f04583615d61464e0ae496911bdfad",
+      "input/case.toml": "e8116838146f25b9269982aefe183f75922bea7c83f7e796224e20dd293c531a"
+    }
+  },
+  {
+    "id": "A-A20_T050-rate_category-ordinary-3",
+    "files": {
+      "result/run.json": "d764ffd4c8a472811c6effe46881ad5f9d70438b37a6d65c15dc1be7f33c68da",
+      "result/observations.csv": "0992aee1e61cbfdca28501ddd076d94170ff5be92a6902a72130b4b78d298d3b",
+      "result/native/evaluation/Benchmark.csv": "a960c460af3d78fbf207991b22e5975afc90cd3e71a7f52a9bc55cd7730a91ed",
+      "measurement.json": "5333aaa850a3391a08618f07a095a776303f5a5bedbb2a16f1ce12f7144468de",
+      "input/case.toml": "812f1ad6e5c4e57f4a920d380493c9b8b40cbc618d6cb6b861a1d89a915ac9d2"
+    }
+  },
+  {
+    "id": "A-A20_T050-exact_class-ordinary-3",
+    "files": {
+      "result/run.json": "762077ae1ca75001880c0a4419a3f02c76d0289f39f4a81453621452c4f24d32",
+      "result/observations.csv": "9b88c921e7b88f07fe510c7f80900c671d530cfa16b89ba29440dd9e231ad955",
+      "result/native/evaluation/Benchmark.csv": "198844824f297e613b2ecb92283bb6881b9dc81c306824c6ee1aa866e4436c3f",
+      "measurement.json": "9721c9fb0b89f8fa6c9f92d4477becc88b91d8a7ba641eb80277ccfae4ba34f3",
+      "input/case.toml": "54e10b41224a33a42a24e842c1349743725c155da8c39b05bd72b07af6146b65"
+    }
+  },
+  {
+    "id": "A-A20_T100-binary_nn-ordinary-3",
+    "files": {
+      "result/run.json": "461110e980c1290acc2131294711d8e8af971b673ec97448ea8909c77133bcc6",
+      "result/observations.csv": "474acfe49d7bdf28f87c86bdbdf20e317da22580d8f7e44bc06aa9eb4847793a",
+      "result/native/evaluation/Benchmark.csv": "8cc155380c6b8021beed896577bdc36f4708c2b617fbd782b6e76efa1a6f1662",
+      "measurement.json": "f7943181d76af4659248bd4e9ee728b685fee0c45ff35fae6dd7a60beeb17954",
+      "input/case.toml": "55726d2c63d8832f93fccb079a11a76738967706ba0699d47fb6bf756ca3bec8"
+    }
+  },
+  {
+    "id": "A-A20_T100-partial_filter-ordinary-3",
+    "files": {
+      "result/run.json": "53530f03a7cda9ada192ec739466b9e1e76b1196d85a82004080e43b6f68c47d",
+      "result/observations.csv": "7aa57b940a0449ebf3ca8e13d6372aba3aa5ea8e4d2a03857663f45eab2e5f5c",
+      "result/native/evaluation/Benchmark.csv": "7dfdd29b3b2809674f1e3d75d5fb3df335438b75b0b996a7765b1350d572f335",
+      "measurement.json": "b89afd6803acc6009514f378f12bf2e13fdc044e187c149427ffc42dffb6d509",
+      "input/case.toml": "a135a96c0260493b16c4fe4e1670b86a5ef6a3705a031c63ac58554d3f1332f0"
+    }
+  },
+  {
+    "id": "A-A20_T100-rate_category-ordinary-3",
+    "files": {
+      "result/run.json": "581832455516468397f88c7dfde8c97961ca15d898b277be36ee434fa2d9494f",
+      "result/observations.csv": "2b74d6cb65ec572c53f91ebfea3e6b8b3544d5985bd97820bc03075084e77198",
+      "result/native/evaluation/Benchmark.csv": "d01be40b2955de7daed20dcfa6a29efa4abd5f2822091091a5abb3e37b4ff91b",
+      "measurement.json": "28da2055400fe033b8582b9be46187f1b317b87cdfb5ee4cf3d4374e8e14cc13",
+      "input/case.toml": "7161cffb810cc94d0081bc99414e915c295247b163708a63ab91d699a7ca12e0"
+    }
+  },
+  {
+    "id": "A-A20_T100-exact_class-ordinary-3",
+    "files": {
+      "result/run.json": "4f3c0aea9287b5b90f9d19494c43b752fe34e3f0b8657cc95b592fc613b6cd37",
+      "result/observations.csv": "23ba6aa58be1887f126fda73e44ba78f18b78eb95a482c4671254f40b9602719",
+      "result/native/evaluation/Benchmark.csv": "64fce9d01e39179f1dde02012b4e8203dd218364771a48cf31d800905189fd23",
+      "measurement.json": "ed5308900b799914ffaf6ee4afac1c72a9ddabfe6f358125084b18fe4ef8cefb",
+      "input/case.toml": "5f1848f9c90e207c9d26d67d7f29c8c7c6f8c83595b78bedd99618ed5b6123fc"
+    }
+  },
+  {
+    "id": "A-A20_T100-classical-ordinary-3",
+    "files": {
+      "result/run.json": "fe0c8be63992ae6a9c7e3e9bde32da04fe8e5a38d1a03b94b27e3df62597bb85",
+      "result/observations.csv": "6bcbf600cf57210af345d7d4ba0a0bdee4cdc50e13e4158460dec812705d3c2b",
+      "result/native/evaluation/Benchmark.csv": "c37c62013b7fb37f862727cd312813b9d47f5d73ebb2cbcd3c40d9cb6cd40833",
+      "measurement.json": "af3aca4ec21dc742ea9976462c2b14a8ac7904acb710c4a80ea412c1cfccbe73",
+      "input/case.toml": "1e5c16407e97ec7f563fdf997aaf83de8b94474c023087a8bb2b53431370163e"
+    }
+  },
+  {
+    "id": "A-A20_T100-generic-ordinary-3",
+    "files": {
+      "result/run.json": "07e76545daf2c4b91929dc1792fd51601c50f0f22cd972455aca075848c59260",
+      "result/observations.csv": "c5d6f2567f9973b05933576f170c218677c748fe4bcac3389e6575e67283b6db",
+      "result/native/evaluation/Benchmark.csv": "a02442ad5a8bbe11eb8561e0b37aed622c7539e6ede5f8ce9f42eb62ebc1d6b3",
+      "measurement.json": "0848f66077ec204cee95a005bf420a4255f05573f5dba49730f71ea6c813f290",
+      "input/case.toml": "866dbd7cc093fe247118532511865a206ca8a0cb227c86f2f21ea6301bf94d2f"
+    }
+  },
+  {
+    "id": "C-A20_T050-classical-ordinary-1",
+    "files": {
+      "result/run.json": "8456c3ba6957a188d9d84f241296946cbdecd8e33d58353f3c3c6afb6407900d",
+      "result/observations.csv": "65666e2d6c682f1fac9521f85dfeda087f9c71e3738ab102a7e2acfdd59a96a9",
+      "result/native/evaluation/Benchmark.csv": "c61d77ed23145a0161a88bb54ab93335d493a0bf9567fa829d6b1d9ad9dd0462",
+      "measurement.json": "9d941325e2111934c902b3303ae327c3939ec270453d35c4b1a7eb1bb6017640",
+      "input/case.toml": "4ce0c2c410990d7d71955398f6ffaa0d11de858003908d1bdda17ef60615ce4c",
+      "result/occupations.u8": "2a3b9e89afe419ed115bb79aa24351754dac1cf7845e93ddeba560ff104860f5"
+    }
+  },
+  {
+    "id": "C-A20_T050-classical-off-1",
+    "files": {
+      "result/run.json": "6a237d2d2bee29610b4902cb1e45adce54826d2226a3d9c20bd1725224bea17e",
+      "result/observations.csv": "357f8e0a640f23f6bfecf7c11e352157a8565f5ba32986baa2e91b45fc6338e3",
+      "result/native/evaluation/Benchmark.csv": "7053f9bd50b7dc3faa58ea473515a55816fde6119b74916adc1681e067c1ae33",
+      "measurement.json": "36c1fe45e671ea2024480655ebb2b552e9cffa81a777289b6e2e8d1ccd736460",
+      "input/case.toml": "4ce0c2c410990d7d71955398f6ffaa0d11de858003908d1bdda17ef60615ce4c",
+      "result/occupations.u8": "2a3b9e89afe419ed115bb79aa24351754dac1cf7845e93ddeba560ff104860f5"
+    }
+  },
+  {
+    "id": "C-A20_T050-classical-summary-1",
+    "files": {
+      "result/run.json": "8feaee8b74d705610e5ad911eca7d2e4a67728cb433f2d60582520e000d8d932",
+      "result/observations.csv": "977fc24fa7917210757039d754ea159a7a62f111fd91010f8ddecfc9ab39e1bb",
+      "result/native/evaluation/Benchmark.csv": "d8cbc9281776bd3f3b3968ecf501a1103efa42ec3e0797154e810c6831fce2c6",
+      "measurement.json": "fbdc7d72000207f0e20b43d91a71cf219703518a5c86043ff1adf38e0c1c23a2",
+      "input/case.toml": "b44010c4632e99412bba7aabf7b6de4f89ce02985c705f9a73c7c6104886acd4",
+      "result/occupations.u8": "2a3b9e89afe419ed115bb79aa24351754dac1cf7845e93ddeba560ff104860f5",
+      "result/native/evaluation/profile/segments.csv": "134b037ae3d3a26ca46c471054e847ccb1df91dc677a7eed4ff0e55679069c61",
+      "result/native/evaluation/profile/boundaries.csv": "448bf95b86ed0094e716bac020d7296d15846ef35b5c57f1ad9e1c9a9fc1e681"
+    }
+  },
+  {
+    "id": "C-A20_T050-classical-detailed-1",
+    "files": {
+      "result/run.json": "ba807961b250a702df1f51a28831c108656bf857a4d8c46714b6012817220830",
+      "result/observations.csv": "7f5e1ef4b3be5f44c9897d62a462a5ef1041aeb7cb19b1df7f7d8183c0cd9b6b",
+      "result/native/evaluation/Benchmark.csv": "7e88bfaf4cdb6cbef8d5edeb0c9325a8085a10e2d96460881013113e9a63635c",
+      "measurement.json": "f9addb2dc2af1b06aac9c896116a3a8c75bf4d37a69ba6800793ec7b93d604e6",
+      "input/case.toml": "6fa38df2a47fe5d78be7fa48c675249a52c18a04c79a92470e7831947cf0a47f",
+      "result/occupations.u8": "2a3b9e89afe419ed115bb79aa24351754dac1cf7845e93ddeba560ff104860f5",
+      "result/native/evaluation/profile/segments.csv": "6585cb25ca5a86cde2b32adc19cbef293664b48c263556e51dc5e6445079e9ac",
+      "result/native/evaluation/profile/boundaries.csv": "21c6577d6e909314bbedec79091b91fdb0c1fb6e8cbb7dcf24511fb3d9163d5b",
+      "result/native/evaluation/profile/samples.csv": "bf92d9070ea42dacb17012bd21061efd05a9b2e6f3609bf523a0a32ffaaf1d1f",
+      "result/native/evaluation/profile/progress.csv": "3006a1cea50292a0a48d9e2cc6ea9fa58ad12cf7cad8b550114754b12d16645d"
+    }
+  },
+  {
+    "id": "C-A20_T050-generic-off-1",
+    "files": {
+      "result/run.json": "613c676bd41f9e24a33fb0c581f3cb935a6773b1dc44909aae6b61646db0db12",
+      "result/observations.csv": "70db1e38e2371af15f052481fd73643c836d17c2e29efcc69ebe0ec977e9c515",
+      "result/native/evaluation/Benchmark.csv": "30f3587d9a0f9b2e8df1089249fd89c4b8c97b83c3ba64ceb6c9fc2b65e27bf0",
+      "measurement.json": "4a578cbb26fb37f6b91c7d41e3879a34ef355503a57b4396b9caf4d0291c9d59",
+      "input/case.toml": "3eb3245f3bea551e771903924ea3339245fe99f736c9e1c509b9cbcb2d42c11d",
+      "result/occupations.u8": "3b2f8990dc343af5acad4e21fd35bad60a3eb9b69936a6ea4cde07e2d6b26902"
+    }
+  },
+  {
+    "id": "C-A20_T050-generic-summary-1",
+    "files": {
+      "result/run.json": "1fc96d4a1374549d505e3a01d6fd34fb124eef011ea2d6ee6b579b9e8a153acd",
+      "result/observations.csv": "39a552560e9a7b71ed0b9993a153e01186c1f4e743bfef2d621707c9f2d525c3",
+      "result/native/evaluation/Benchmark.csv": "3d686a7c0df4f3480d602dd9680625c77a01fd4ed3fed11a992b8196eb12e0a4",
+      "measurement.json": "a7790f2e451617ff36597f97f95e3d34c2ab2d54973ca2ba885d11f5432eaffd",
+      "input/case.toml": "90c4fa0f6b7d3ce0efe2b7c1a24663126c3eb7f84d694e17d1853752db6b44fc",
+      "result/occupations.u8": "3b2f8990dc343af5acad4e21fd35bad60a3eb9b69936a6ea4cde07e2d6b26902",
+      "result/native/evaluation/profile/segments.csv": "8271fd66bb2830702739a1a98b471b7137faea6faccd8d2e80790c544ede688e",
+      "result/native/evaluation/profile/boundaries.csv": "6d8523e043dc2612c41ca11bb3f1d2937d2c93257df70b6d783013a2083affbe"
+    }
+  },
+  {
+    "id": "C-A20_T050-generic-detailed-1",
+    "files": {
+      "result/run.json": "23560e712d9c2dd348fc5db3754f97b30b83f020b871346b429dbb7950a099ce",
+      "result/observations.csv": "05e7499535895991df3f50dad1d12ca2766982a7060d0d6d52bf1810607fe9bf",
+      "result/native/evaluation/Benchmark.csv": "81d7f0e8d22346a040d8bd05d567bf53faf09daa63d7daf690432b8fc5470474",
+      "measurement.json": "71ba00fce44d24677c1015abcf488066e06f851c75434c6f04fe4cf9fa016c6a",
+      "input/case.toml": "bc213ec86f2551bdbaf6c9ebab254d564e13d23931c82b1dda9e78d34b12f662",
+      "result/occupations.u8": "3b2f8990dc343af5acad4e21fd35bad60a3eb9b69936a6ea4cde07e2d6b26902",
+      "result/native/evaluation/profile/segments.csv": "7425a6ce0c801a01f8e9e80d7c1c528a2bc08a75d90c4791eada560ef61344c6",
+      "result/native/evaluation/profile/boundaries.csv": "43e83ba6def30d0755a83fed50599c51a72f1885a6b21861d605d4e5d2882893",
+      "result/native/evaluation/profile/samples.csv": "26b6a7887b37fc1e2cab1bb3d42d382badaaafcffb5de405a05794f000128e27",
+      "result/native/evaluation/profile/progress.csv": "260218458ca61b00d04d58f0fe5a7a4dae582d11b2d37dbecddcdbedef3d8b9b"
+    }
+  },
+  {
+    "id": "C-A20_T050-generic-ordinary-1",
+    "files": {
+      "result/run.json": "0d9b6855153829f0c2151a8bc3eb29d2471373096d389266466f360c778e3fe1",
+      "result/observations.csv": "3676cd7e433e9e4c02d259bf2e6064f3bff5186379884bb858df7c9cf89ea210",
+      "result/native/evaluation/Benchmark.csv": "2e4eed571e30aac3f83577d588b66f0a088cf5f02642bc5aa0c4deacd5b4570c",
+      "measurement.json": "a5b95dfe4ca016eb7510fd78465b7ad69b9b61ec0a84e77ad874f3d607d9b07b",
+      "input/case.toml": "3eb3245f3bea551e771903924ea3339245fe99f736c9e1c509b9cbcb2d42c11d",
+      "result/occupations.u8": "3b2f8990dc343af5acad4e21fd35bad60a3eb9b69936a6ea4cde07e2d6b26902"
+    }
+  },
+  {
+    "id": "C-A20_T050-binary_nn-summary-1",
+    "files": {
+      "result/run.json": "123216bcd2b65a1b8c2e9ee5ba169d846d9f355bb985f8795523844b88cd0362",
+      "result/observations.csv": "e10be677916ccc83727ce4978b69d09ddb936733c8aabc524627eb1645fc6471",
+      "result/native/evaluation/Benchmark.csv": "382b08403fa15c500e5f588df15a2ea174637498fb05cb8eebe52b983abe4014",
+      "measurement.json": "f45604a7735da8ff358627a133d04f8ef74b833260682a92fe6288bcc3342272",
+      "input/case.toml": "7c27c6973650f9ef4c7b2f53befb3bdfa1c188a5edf77481b9b7fd951789330c",
+      "result/occupations.u8": "3b2f8990dc343af5acad4e21fd35bad60a3eb9b69936a6ea4cde07e2d6b26902",
+      "result/native/evaluation/profile/segments.csv": "7d4d1248a44e9e7693a6074a3a67e6e47e4e16d89aae33aba7eb7b72c6c66a74",
+      "result/native/evaluation/profile/boundaries.csv": "74768a70c0aa4d1e06aff430a7110fa157081d79bef687b238c34e3e98ade98e"
+    }
+  },
+  {
+    "id": "C-A20_T050-binary_nn-detailed-1",
+    "files": {
+      "result/run.json": "c7a92cd6e25f19755518fffc3031c31e49c86fda89ba849462c44ad69992ba85",
+      "result/observations.csv": "cb2505c3de1f49e8f78c4230467a79a03054b59a8e098a36fbe7af12b311b8e1",
+      "result/native/evaluation/Benchmark.csv": "a67b19ff86523b32acee477bb945cc53b94ccd82aad0632b87be1add73d6ac51",
+      "measurement.json": "612e9e85c76bc1e2ce460809e2095aa511ce38c7f16b579721b88af40fa10589",
+      "input/case.toml": "a14a11f328a37c4292f942592c25ec825ffd8a39d49d1be2b0a74755f0882c0c",
+      "result/occupations.u8": "3b2f8990dc343af5acad4e21fd35bad60a3eb9b69936a6ea4cde07e2d6b26902",
+      "result/native/evaluation/profile/segments.csv": "5e874c0c657d0d2ee021b73e12e2eb1a830f6c4aaa1866d2432f27a11d951cd6",
+      "result/native/evaluation/profile/boundaries.csv": "4a7607cd30e1d836c6b7b43573178efddc70677a4fc411da00b67a93fafed00c",
+      "result/native/evaluation/profile/samples.csv": "aadcbb369d40d70b2e2c63341ca5a9a8c9e98a2ab3dbb14f7ab44a36cbf56637",
+      "result/native/evaluation/profile/progress.csv": "77f24ca636fbab60d80c36f904fdc4044d23c25e5218e1aa68e487f9c486f036"
+    }
+  },
+  {
+    "id": "C-A20_T050-binary_nn-ordinary-1",
+    "files": {
+      "result/run.json": "9f6d028d922ce5357b1fbb0e29e71cb7d1e363c32d2cb5e8d9b29799175b23f7",
+      "result/observations.csv": "a9fd860ae8a5b8158abba6c652008f99c232d097702d19435f20526b0a017f24",
+      "result/native/evaluation/Benchmark.csv": "7554e50f08a525efcd3c266b594c7c84530243a0724c344f83b1bc896f17acbe",
+      "measurement.json": "f5bc273ac9d998f235610cf375962b8ebce1bf19f0c9b1e0dc3412b4966d0455",
+      "input/case.toml": "2a5c32842c3e2454f361276948a41ee88bbe8eded5a0f4d4a82ececd9cc0b0fc",
+      "result/occupations.u8": "3b2f8990dc343af5acad4e21fd35bad60a3eb9b69936a6ea4cde07e2d6b26902"
+    }
+  },
+  {
+    "id": "C-A20_T050-binary_nn-off-1",
+    "files": {
+      "result/run.json": "f39cba1287ad89bb9b2686816265136f7b2c267a3a377a93f257ad2dd06ab6d9",
+      "result/observations.csv": "538deafb6e381f34517f1311f6a18198b4732af96bf9c0c2234708b3c99b72ab",
+      "result/native/evaluation/Benchmark.csv": "28ef03f48ea6c245156615d311e0c3d949f296e72a5c0e7718228c4582e166e2",
+      "measurement.json": "19c5e767e9a368f3baee3b143d20661869aad6040a4682f141f93edf7713f9e6",
+      "input/case.toml": "2a5c32842c3e2454f361276948a41ee88bbe8eded5a0f4d4a82ececd9cc0b0fc",
+      "result/occupations.u8": "3b2f8990dc343af5acad4e21fd35bad60a3eb9b69936a6ea4cde07e2d6b26902"
+    }
+  },
+  {
+    "id": "C-A20_T050-partial_filter-detailed-1",
+    "files": {
+      "result/run.json": "d96951e7ba13452beae8a12ab88a4541632e7a3978e833a62444b33721d26e03",
+      "result/observations.csv": "02cceb24bdefeec2423fa725627b19f8d97c8c4cf471ec6bcffed8bf820dd4e0",
+      "result/native/evaluation/Benchmark.csv": "7ae2bee0164933e0c35336d74f3c643b1c7873db72b4ce3773facca23ec9f7fd",
+      "measurement.json": "ab36a9bfe4423043ba0ebdec3f3487998c0a3e09425059c61c14a1c8944ae36f",
+      "input/case.toml": "fdf3c217d52c4f4a9b59b033d209c22835d47e174864419823f53fda74caca52",
+      "result/occupations.u8": "b5eadb5db2e596d07cc9a9eda438fd484a7ba4b7d0ea55313f2ee16bacfaa487",
+      "result/native/evaluation/profile/segments.csv": "c43b73ace99ae4f90039377905dd73a844dfb641b8c0eb87ae23c6aed0e62d42",
+      "result/native/evaluation/profile/boundaries.csv": "15e1c38a74313be8bee100db4a9bdc2fd6b3681299832b319fb7bf93144d3b2c",
+      "result/native/evaluation/profile/samples.csv": "d2d30a6d8e1003ee740358e29f961f54e82105c0a17db2df3153a3bc513952b2",
+      "result/native/evaluation/profile/progress.csv": "556caa7b1cb2e265a53afc976e5d98e56c577fbae431c5dba313963f4a7c3ce1"
+    }
+  },
+  {
+    "id": "C-A20_T050-partial_filter-ordinary-1",
+    "files": {
+      "result/run.json": "b384a2c62fdb8396773c88f74edde0e31e126eabfb29db51bc19e63819d35a29",
+      "result/observations.csv": "19cf738cec9cc2dfdbc1d41bbeff10e6634b8c1d29d7c12f10e76d24c15387ff",
+      "result/native/evaluation/Benchmark.csv": "fe69b8b51c9d524921d5b707f5ad33f9815977bb3f2a4cb03134afb5deaca705",
+      "measurement.json": "c01af3894ef18b3a853c893261f8d7eacc852be2f22a7818749822ae439ed53b",
+      "input/case.toml": "e344c3f38813a4175c456ec2a69eb1eb964727bcb9448a3ee4862b86fc62672b",
+      "result/occupations.u8": "b5eadb5db2e596d07cc9a9eda438fd484a7ba4b7d0ea55313f2ee16bacfaa487"
+    }
+  },
+  {
+    "id": "C-A20_T050-partial_filter-off-1",
+    "files": {
+      "result/run.json": "979c85dcabd0651d3db38f4002220a944dfae17dd63d391f3b9097780fcff782",
+      "result/observations.csv": "ba670c8494505f78437e38ac4ef85dd6b865e30f2cec42c9cf0339a3a270f0a6",
+      "result/native/evaluation/Benchmark.csv": "bc148148e15b254dab24dafd36edcff4cf76ebc62e46eb893d889b0228af2a5c",
+      "measurement.json": "5c6483c687da2620e5860b18d9158f43494921f499421053fd749207ce8ac8cf",
+      "input/case.toml": "e344c3f38813a4175c456ec2a69eb1eb964727bcb9448a3ee4862b86fc62672b",
+      "result/occupations.u8": "b5eadb5db2e596d07cc9a9eda438fd484a7ba4b7d0ea55313f2ee16bacfaa487"
+    }
+  },
+  {
+    "id": "C-A20_T050-partial_filter-summary-1",
+    "files": {
+      "result/run.json": "a0706ce90425061857d968ce8ede6faffa6ad922729a3cd5fa209d934a0cb50c",
+      "result/observations.csv": "3c08e3bbc25346b5191f99edbf9c119fabfb8f36b82348da42c8e1d93f376132",
+      "result/native/evaluation/Benchmark.csv": "ff9c853e51d4ba6a147739d1a07df23caeed54e54610f3efeb197339ea826afd",
+      "measurement.json": "909f2940790a00b37c468e86a7c53c270be0cd3435389ca6f419b700729b8adf",
+      "input/case.toml": "bdb1ba8daa2a625ba9fe304e60a74bb238b7f6ee7d15f1a984ee7891ab7a8536",
+      "result/occupations.u8": "b5eadb5db2e596d07cc9a9eda438fd484a7ba4b7d0ea55313f2ee16bacfaa487",
+      "result/native/evaluation/profile/segments.csv": "ca83a1a34dbc20a682e19863d7808eb2f32059a11c1e21b04adb18b6ce31e8b3",
+      "result/native/evaluation/profile/boundaries.csv": "0d2682b71c16a0d61fa927b517479338d6726cae1b19a720e3965ae23151b7f1"
+    }
+  },
+  {
+    "id": "C-A20_T050-rate_category-ordinary-1",
+    "files": {
+      "result/run.json": "b9272ed7fee675a4a358b3112aadb5b7f33c9cebdc504f7379ce139aad4de6fe",
+      "result/observations.csv": "3da2113de8efb4644aa155bf128db023b1db851b68ff62d34d2fe295eda5e2dc",
+      "result/native/evaluation/Benchmark.csv": "54a308e05a7a84c6e85f859558fdf05dd440874931663c1cd76a7a090ff0d3f9",
+      "measurement.json": "c1a26cbcbb9d192feb37c84d46cc320bf03fd19ce8a2fc6869ae2aef7fd411f4",
+      "input/case.toml": "ab081c9c657cb2400b1c08a4b77ab80eddfb54cccd3b1bf85c2cdaeb00f55245",
+      "result/occupations.u8": "500cc7de267a092fbf300fd9b9d17fcb24c49a94a3349cf3701b13c3852320d8"
+    }
+  },
+  {
+    "id": "C-A20_T050-rate_category-off-1",
+    "files": {
+      "result/run.json": "63d8f2a51ad492bac226fc3da1d0aea31a30c98adda9c9f09d7b2c81faa05d16",
+      "result/observations.csv": "fcb95d793d96843a8a3a89c67cca25ac65e355e0379da4236eaf068a4744b2fa",
+      "result/native/evaluation/Benchmark.csv": "0c698dfc9d69ef48de09b5be52d077ef36636de92e5f89591dd7c1138cd7f772",
+      "measurement.json": "a4de0c7c98fbd03f20edc0582ca094d653dc7d267b54f5fd51922e567b989e66",
+      "input/case.toml": "ab081c9c657cb2400b1c08a4b77ab80eddfb54cccd3b1bf85c2cdaeb00f55245",
+      "result/occupations.u8": "500cc7de267a092fbf300fd9b9d17fcb24c49a94a3349cf3701b13c3852320d8"
+    }
+  },
+  {
+    "id": "C-A20_T050-rate_category-summary-1",
+    "files": {
+      "result/run.json": "9602b20803ac3b242f3de9e355b7bb2ce0c189cbc356013b82d85facd59d5ef7",
+      "result/observations.csv": "c054de9fe5ec77bb5ee9f7846a3a5e283279ec05b1fc36e0b9ab4b8625ad7d01",
+      "result/native/evaluation/Benchmark.csv": "1c0739e20d85ddcee16cd4586e7c1efc7205f2ba600d495984d6b4f3478e8a11",
+      "measurement.json": "4bcd079fada1059f16f431be1bdb850a3dc7a2267e8a38758f511347a5006686",
+      "input/case.toml": "aa0c77738240874fca4485481d71dc32a4a4c88da821983bcc5e03bd9a0b8b36",
+      "result/occupations.u8": "500cc7de267a092fbf300fd9b9d17fcb24c49a94a3349cf3701b13c3852320d8",
+      "result/native/evaluation/profile/segments.csv": "cc9bf8a54b7d287195300c9aeb90fd374f533c47d589cfd5938eba6a466eb561",
+      "result/native/evaluation/profile/boundaries.csv": "6c902058be074f8164c683687030e25b4bdbfdfd627a22deabf384309b858712"
+    }
+  },
+  {
+    "id": "C-A20_T050-rate_category-detailed-1",
+    "files": {
+      "result/run.json": "67ba5b0f8d2e4bf9b2f619ce179de177802606cea62b9ec480afe3f1e0a01524",
+      "result/observations.csv": "b098e246f1ce329f90980a7eb229fc1d8aa32b2a6ad3c57b076a8f6a922b15e1",
+      "result/native/evaluation/Benchmark.csv": "69dfd77e70bb5d8aff04de8dd735f6dbf65c1def67222b87867d22b53b320932",
+      "measurement.json": "15038517d1d3d65dd2608ab0fe291847f28ff0eff3c00202544009bf3b4b33fc",
+      "input/case.toml": "f12a029e747c7fe75c410025d97da83621524e7f31cde94438006419d1a70db6",
+      "result/occupations.u8": "500cc7de267a092fbf300fd9b9d17fcb24c49a94a3349cf3701b13c3852320d8",
+      "result/native/evaluation/profile/segments.csv": "aa435d05116aba851d78c85d783636b8f964d234fff221becbdbf051ab26abd4",
+      "result/native/evaluation/profile/boundaries.csv": "eb832c5c65854d82934ad8ce71ea6159d8b559e44bb25f2333535ac423ab5b84",
+      "result/native/evaluation/profile/samples.csv": "dc3f651c8eb6c1d987e56b0421d39bb7cfa85562a7a4299035c18176450f2f73",
+      "result/native/evaluation/profile/progress.csv": "76cdd121ea208121924f392afa29c49a72a76743aec56ceb80e020d0312cbf9f"
+    }
+  },
+  {
+    "id": "C-A20_T050-exact_class-off-1",
+    "files": {
+      "result/run.json": "b39edb63e4341653f43afba68968b1f8ba77160f20878b275d1d5561fb50ce81",
+      "result/observations.csv": "f89f2e296d4ae039126dcf1176f0f9a1a8e598ac8482a0e162c9326ba8864571",
+      "result/native/evaluation/Benchmark.csv": "ba01c4cfb872a5f295d446466cc948e7657ede4c48db38579910d5cef71be3c6",
+      "measurement.json": "81f22412ffc1456a74f620d42dbd397be94f561032a52e09c90e71663545d8ae",
+      "input/case.toml": "ca25af069050243d5b7da914630719dc904c81256448f08a68a98130003c82b0",
+      "result/occupations.u8": "1aa4f47198d6c5ef0127585f2dbc1528a3ed8676910ebc9f4e9bcbdcf95b409e"
+    }
+  },
+  {
+    "id": "C-A20_T050-exact_class-summary-1",
+    "files": {
+      "result/run.json": "37440841a9f0b1f308c9b7cbde944ef982988e29a98590e497dee02557db3555",
+      "result/observations.csv": "a534ac052c4b6e6aca642b9e6accb3122100476855e73046e84546fe3257a1b3",
+      "result/native/evaluation/Benchmark.csv": "4597340a48f197c412bf79de14c31061719ef0e3b17d1147852039aa668a8e60",
+      "measurement.json": "623d44456f25b4ba7440de3460543e902780e8de4f3d2b7bc10d8414f4600edf",
+      "input/case.toml": "037d3767bbd53da997ff0f1909a9ffb2979f36675c77815986a121307f1e9229",
+      "result/occupations.u8": "1aa4f47198d6c5ef0127585f2dbc1528a3ed8676910ebc9f4e9bcbdcf95b409e",
+      "result/native/evaluation/profile/segments.csv": "140593c0cbfb0ec6e92ff113e339b33fa118219e96343bdc1ab753420ea5a4be",
+      "result/native/evaluation/profile/boundaries.csv": "aa9f2356a531a5f0fcefc35a717ccaeb3fc3927f621cc20b69fa1559c14819d5"
+    }
+  },
+  {
+    "id": "C-A20_T050-exact_class-detailed-1",
+    "files": {
+      "result/run.json": "385ca043ff6f27abe9e2cc27a1927a25cab4830125337772670f2aca6794cfcf",
+      "result/observations.csv": "79fdbe47555bebf3cd3626decab45e76666dad32689523dad6aac0510fd0095d",
+      "result/native/evaluation/Benchmark.csv": "8ac2d3efe117f7871d55c16721a32e6e45acdf7d8f4b00e6cee918640802d512",
+      "measurement.json": "246e1f54d7655f5f51ca3a7f7bd82d32336cb4aa2f6f0896117beb27336b8039",
+      "input/case.toml": "161d499d1da4fc6c0312fe359675fe40e0e4ed1c4de2e51a10301c73f70aa533",
+      "result/occupations.u8": "1aa4f47198d6c5ef0127585f2dbc1528a3ed8676910ebc9f4e9bcbdcf95b409e",
+      "result/native/evaluation/profile/segments.csv": "bf382dacd90d17110f01aa188becc5c80957378b11afb8fc7caa6c20f41f8679",
+      "result/native/evaluation/profile/boundaries.csv": "0717150dc0a989eb6f291234cf7f16b291c6458b89fdb5496f1ebf42c7514b3a",
+      "result/native/evaluation/profile/samples.csv": "9e71275f5355b4715ef9a221bda5bf9d4b9fae3f1cb1c6e3c1ac039443bc37e0",
+      "result/native/evaluation/profile/progress.csv": "fb91164bed83942b3a8041ce11ba4d04fdb4421c7ed722934dcd9e0b869382c0"
+    }
+  },
+  {
+    "id": "C-A20_T050-exact_class-ordinary-1",
+    "files": {
+      "result/run.json": "2fd06ea6d94e5d35251ff8a7f0a780f13fc6481984d5d62eaabb59e10a15a60d",
+      "result/observations.csv": "988a727a10d1eb3c0ca7ad7e8d1602a559589de6f39f86d838d3a9ec95a31326",
+      "result/native/evaluation/Benchmark.csv": "f462b1150a37d030392e02ed3fe0df5cf500f25efb515c4d577d34d27f6f9950",
+      "measurement.json": "81e39fa411c715cf010e84fdba0d5af89605e749be14a0bcc46006d5fe8343d3",
+      "input/case.toml": "ca25af069050243d5b7da914630719dc904c81256448f08a68a98130003c82b0",
+      "result/occupations.u8": "1aa4f47198d6c5ef0127585f2dbc1528a3ed8676910ebc9f4e9bcbdcf95b409e"
+    }
+  },
+  {
+    "id": "C-A20_T050-binary_nn-off-2",
+    "files": {
+      "result/run.json": "ce9d725734c9756b2f6f0fbf9115094b9a7b741765e05c90e1f9396709f504e5",
+      "result/observations.csv": "de30554081cdf7d0845641d1d41396193ed956dcda3b4f7f3ec8470cd1e78fe8",
+      "result/native/evaluation/Benchmark.csv": "baa7cb5fbab9dc76aad03103a74c33cb5396fb135474182d2c569584287c7d1b",
+      "measurement.json": "881e4ca85ac13cefb083a78f49e9b90cda4fc0ee301557ea358dbadd1924646c",
+      "input/case.toml": "2a5c32842c3e2454f361276948a41ee88bbe8eded5a0f4d4a82ececd9cc0b0fc",
+      "result/occupations.u8": "3b2f8990dc343af5acad4e21fd35bad60a3eb9b69936a6ea4cde07e2d6b26902"
+    }
+  },
+  {
+    "id": "C-A20_T050-binary_nn-summary-2",
+    "files": {
+      "result/run.json": "620ed72f19a98d559c047ad8b028b5e930e8ffb0484d225c082226ca43b4258d",
+      "result/observations.csv": "ba75b911cabeb070bd64586793cf0cd5bd9e8c4b353cf9c459d63bca0ce4cec4",
+      "result/native/evaluation/Benchmark.csv": "698081b314477a9997eb036d3d081eb8e14ac390fb4cc459c4daac2983396f0f",
+      "measurement.json": "b9e62b54e9136d721299f3e6243ca6bcb85c88cd241b97d031ed6e0fec8c12d0",
+      "input/case.toml": "7c27c6973650f9ef4c7b2f53befb3bdfa1c188a5edf77481b9b7fd951789330c",
+      "result/occupations.u8": "3b2f8990dc343af5acad4e21fd35bad60a3eb9b69936a6ea4cde07e2d6b26902",
+      "result/native/evaluation/profile/segments.csv": "ad3ee1cb4c1ca304d85820e8531acdad0761b58733c0801b14a2f771f57d39df",
+      "result/native/evaluation/profile/boundaries.csv": "ffb23c6cd1ef23b29180f9dec39990d87479b567c4c0125aa9194fc9f27b4d34"
+    }
+  },
+  {
+    "id": "C-A20_T050-binary_nn-detailed-2",
+    "files": {
+      "result/run.json": "5a6e12c92586ea37c0dac2d73dea44f7fc3fca7a7c2e6b26806f89fae579f991",
+      "result/observations.csv": "b2cf2a127e8ef51392cbd7431700106e6496a34b995bf25b54158f16b0aa6d37",
+      "result/native/evaluation/Benchmark.csv": "28ec16da7123fb49f1b6fe616ad1db1651a124264c628d3058f6bbc94e9396fd",
+      "measurement.json": "43d444ecfde08f1c811164e24290f0c65fa1ffe6450a7182cbd2b8c53b00572b",
+      "input/case.toml": "a14a11f328a37c4292f942592c25ec825ffd8a39d49d1be2b0a74755f0882c0c",
+      "result/occupations.u8": "3b2f8990dc343af5acad4e21fd35bad60a3eb9b69936a6ea4cde07e2d6b26902",
+      "result/native/evaluation/profile/segments.csv": "8add35a0ca121dc011dd5edbaaed1d06c5cddb2ed92d1b8313f3e84d628c0ddc",
+      "result/native/evaluation/profile/boundaries.csv": "8be90251fffd2c7d3f6c2b47fb568fae3ccd0c132031f3b1741294e4125cf517",
+      "result/native/evaluation/profile/samples.csv": "973d94920e5986700d08397d849e1cfb899d0cb674efc6bd32cdf5faebc1d1fe",
+      "result/native/evaluation/profile/progress.csv": "6d926a991f6fb5281b2414b82e44ce427146957d3b80785e5a5fd0c0146cfbc9"
+    }
+  },
+  {
+    "id": "C-A20_T050-binary_nn-ordinary-2",
+    "files": {
+      "result/run.json": "e0773a6128e4188f38702b424ab562c328894ecf6301f10ebf9f1af2687f01a5",
+      "result/observations.csv": "af730e2b475f8cf166ef26e225738a33665d06c887f99c7bd7e73b7e20985321",
+      "result/native/evaluation/Benchmark.csv": "dd027d65ddec6e24e989e2b54d413945098bdd3b06e7f58c4f2ad1beb3efce01",
+      "measurement.json": "82c623db4f7d9eeb36ba381282a4d1739e364bbb95e0c035a7199b36df489689",
+      "input/case.toml": "2a5c32842c3e2454f361276948a41ee88bbe8eded5a0f4d4a82ececd9cc0b0fc",
+      "result/occupations.u8": "3b2f8990dc343af5acad4e21fd35bad60a3eb9b69936a6ea4cde07e2d6b26902"
+    }
+  },
+  {
+    "id": "C-A20_T050-partial_filter-summary-2",
+    "files": {
+      "result/run.json": "8e64f4f720acb456443b96efe17330f15af94618801b37a22489161eb7eb5267",
+      "result/observations.csv": "3ec019499eed268cd391c8a3208b5a11cc352f79f1a6135c7ac9ca5c8bc33148",
+      "result/native/evaluation/Benchmark.csv": "b7329ce19d74cdd95e529df6547dcd06dff307608412c18e238d4555dfe1698d",
+      "measurement.json": "2e70a030dba00735bd2ec543029f3728deb35df9dda057c7b4c5476a77416d41",
+      "input/case.toml": "bdb1ba8daa2a625ba9fe304e60a74bb238b7f6ee7d15f1a984ee7891ab7a8536",
+      "result/occupations.u8": "b5eadb5db2e596d07cc9a9eda438fd484a7ba4b7d0ea55313f2ee16bacfaa487",
+      "result/native/evaluation/profile/segments.csv": "787426e7e32ee0a4c6389a2843a2a58bcf3f2741e9b65f761330c6a7e22822d0",
+      "result/native/evaluation/profile/boundaries.csv": "25818f99d0dc76ca090a41bbbfbf905a147d6bbbd6562aac810f7f44a212a183"
+    }
+  },
+  {
+    "id": "C-A20_T050-partial_filter-detailed-2",
+    "files": {
+      "result/run.json": "ea2ab27399a3d988f91bfa5949c712d0c4d6dddd286b9b862cf83f15a7ecdd3a",
+      "result/observations.csv": "9b2b2a8930958464a93b28fdf1edac1ca0ea14be0be24cdbdedf020b1423c00f",
+      "result/native/evaluation/Benchmark.csv": "ed5c740f3c74619e280c2a0121f256e1f94a63459f794463af2675b157b9a8ae",
+      "measurement.json": "99159eaebe197d84d84b79fe434a630254c37d1116e0408ada4e17281ae6fd70",
+      "input/case.toml": "fdf3c217d52c4f4a9b59b033d209c22835d47e174864419823f53fda74caca52",
+      "result/occupations.u8": "b5eadb5db2e596d07cc9a9eda438fd484a7ba4b7d0ea55313f2ee16bacfaa487",
+      "result/native/evaluation/profile/segments.csv": "6ae40dc58eca632f3ab14361bceb6e04c7faa2164055ba7c12741b8ffeef2b00",
+      "result/native/evaluation/profile/boundaries.csv": "a764e51813db74e6d3fbbf3e8b4ce9bbc4dfa9a51a4b00b7728f74135a02e32d",
+      "result/native/evaluation/profile/samples.csv": "0e7f129181bb9d6bdffff520ff0ce0c6272d6474a744e9e92671c3f66f3d5c8e",
+      "result/native/evaluation/profile/progress.csv": "c40fa8de945f43f9e0d86524aff52bd0a7447c0a99fad890ff4b08ff72633e98"
+    }
+  },
+  {
+    "id": "C-A20_T050-partial_filter-ordinary-2",
+    "files": {
+      "result/run.json": "de076bef72a7eceb591ba2d71659f8361915262784ec53183bde2b6324a72122",
+      "result/observations.csv": "4067e7b24bb9bbdee00a9a5fb64444771fec67e8f77de0116eaba345d16025f4",
+      "result/native/evaluation/Benchmark.csv": "11e0e1015558323a6daf4e5348c4db39cae81034455be69814b1cafad1d4a9b2",
+      "measurement.json": "63efa245e994d0e82025f789b9b418f8fd75d5c014c41e71acbfb032ccede110",
+      "input/case.toml": "e344c3f38813a4175c456ec2a69eb1eb964727bcb9448a3ee4862b86fc62672b",
+      "result/occupations.u8": "b5eadb5db2e596d07cc9a9eda438fd484a7ba4b7d0ea55313f2ee16bacfaa487"
+    }
+  },
+  {
+    "id": "C-A20_T050-partial_filter-off-2",
+    "files": {
+      "result/run.json": "69cab9f6dba6eaa35a6357fa43b10ccd61d891bf8b00dc75c415297cd4cdc131",
+      "result/observations.csv": "5a53dc6c1e98f26d23d404d0a476d5d876c9ce5a6dff14f2868d4360f11d03ea",
+      "result/native/evaluation/Benchmark.csv": "6be9d057dbc997e2c9913fb7a040b82c4f6233e0167e81c71f79d746654ac875",
+      "measurement.json": "96c59c7b01e76357393bb4f48066e610bb18124d6d76b95faf79d0513df43df6",
+      "input/case.toml": "e344c3f38813a4175c456ec2a69eb1eb964727bcb9448a3ee4862b86fc62672b",
+      "result/occupations.u8": "b5eadb5db2e596d07cc9a9eda438fd484a7ba4b7d0ea55313f2ee16bacfaa487"
+    }
+  },
+  {
+    "id": "C-A20_T050-rate_category-detailed-2",
+    "files": {
+      "result/run.json": "2bfed5de3c3693281a2164f082cd05e10c9d9b78c1ccb71b3b292f8ac1243ecb",
+      "result/observations.csv": "571ee71772634a37384e95591b2072dc41c5683625191837eacf3483b6a4d9b9",
+      "result/native/evaluation/Benchmark.csv": "c650b998bae65d0c8d76354481bd8fc8bf8fb5e5a920cf238d2ebe240792d7b1",
+      "measurement.json": "65e08a4093f45ad6a0499db61b9ce4affac56dd64e84a667490f6813e84b4b30",
+      "input/case.toml": "f12a029e747c7fe75c410025d97da83621524e7f31cde94438006419d1a70db6",
+      "result/occupations.u8": "500cc7de267a092fbf300fd9b9d17fcb24c49a94a3349cf3701b13c3852320d8",
+      "result/native/evaluation/profile/segments.csv": "2ced838798116ae7314fe18b255f10ba97941c4b522c59d945b2fe88e83810d7",
+      "result/native/evaluation/profile/boundaries.csv": "13f598cfcaf6ea41a52e3e5cc9d53da588740921141f96a0bbb942e508e62112",
+      "result/native/evaluation/profile/samples.csv": "68675fe9da3cbd0ada9a9a14c9d00b01bd91b8c1a45c7398020a741ccbc721da",
+      "result/native/evaluation/profile/progress.csv": "3138d4e81c8e42ab6ca52d4e3aa5e62aefdce866a7c1be573beb0c16e3e572d6"
+    }
+  },
+  {
+    "id": "C-A20_T050-rate_category-ordinary-2",
+    "files": {
+      "result/run.json": "fe9519fa17b7e01967eb6cd16df1cb2f7febecb001ce51146441907a2a583e63",
+      "result/observations.csv": "d890b045847777732dd4269ba6426ebdef2f40832a5e19529ef43f58bddd48ad",
+      "result/native/evaluation/Benchmark.csv": "88c797ad9a62ea0db270216c4730bc8bcce57a7afba19fd0ce23a377721d6898",
+      "measurement.json": "44d228aba5981ef96048d79f28ceb0e989dd0993135647891d8a0e460c759d8d",
+      "input/case.toml": "ab081c9c657cb2400b1c08a4b77ab80eddfb54cccd3b1bf85c2cdaeb00f55245",
+      "result/occupations.u8": "500cc7de267a092fbf300fd9b9d17fcb24c49a94a3349cf3701b13c3852320d8"
+    }
+  },
+  {
+    "id": "C-A20_T050-rate_category-off-2",
+    "files": {
+      "result/run.json": "382fb01631c19fa596f0856641d82b1cb9ed94a74dea14452e3987431f01d872",
+      "result/observations.csv": "0f016e20f0d3c35031209b3a0b6fa2d2aadfbf568af75693ebfffc9e42534d2c",
+      "result/native/evaluation/Benchmark.csv": "a8d87124c84e1a0878c08434dea535c0c343ca34cf16b814ab0cf0a6afcbea0c",
+      "measurement.json": "dc1d4a3dccf7b8db97a057cfa97bcfa6acfd9f9ebef9069a85a4b7093fb9d262",
+      "input/case.toml": "ab081c9c657cb2400b1c08a4b77ab80eddfb54cccd3b1bf85c2cdaeb00f55245",
+      "result/occupations.u8": "500cc7de267a092fbf300fd9b9d17fcb24c49a94a3349cf3701b13c3852320d8"
+    }
+  },
+  {
+    "id": "C-A20_T050-rate_category-summary-2",
+    "files": {
+      "result/run.json": "1dc2156aa500bf21eeee52b13f6972e71dab307918f04d52fa169fbcd0d94ee1",
+      "result/observations.csv": "e263bb6dff42c150957b0d46fe78dd1ae3fb57263f739ecf7758c558fe387cbb",
+      "result/native/evaluation/Benchmark.csv": "b8e26ba7f0365eefa1ed977f6ac7541fa038c09cb447ffb92ec5bfc7d6a81385",
+      "measurement.json": "3cffdb679dfad2a50e0305f4bf4c85fbeb29c8d234c07a81ebaa312ca6c462d1",
+      "input/case.toml": "aa0c77738240874fca4485481d71dc32a4a4c88da821983bcc5e03bd9a0b8b36",
+      "result/occupations.u8": "500cc7de267a092fbf300fd9b9d17fcb24c49a94a3349cf3701b13c3852320d8",
+      "result/native/evaluation/profile/segments.csv": "2fe030adfc4a0f50c7d33e11b49efaa42c285918722261a98eb8f558b1b186f9",
+      "result/native/evaluation/profile/boundaries.csv": "886de92591cf98ccbe0b742e63a19b0432143a0d9c9a039cbf6fbcf1421ffcf8"
+    }
+  },
+  {
+    "id": "C-A20_T050-exact_class-ordinary-2",
+    "files": {
+      "result/run.json": "7342a523a8b99f07445bad30c2f3ce9941b92a01d044fbec983778912e312ca2",
+      "result/observations.csv": "6387aa56896bcddca7f42933a1e50721d0270182e802c6436a228b672c0be5af",
+      "result/native/evaluation/Benchmark.csv": "dab66090b8b353338b39495bc486ee84f27215d7b645bb7534670509d0213491",
+      "measurement.json": "f7665b09d09c6d69e13115b6285815e4b41fe85b8e41a8f063b0a8d22d530132",
+      "input/case.toml": "ca25af069050243d5b7da914630719dc904c81256448f08a68a98130003c82b0",
+      "result/occupations.u8": "1aa4f47198d6c5ef0127585f2dbc1528a3ed8676910ebc9f4e9bcbdcf95b409e"
+    }
+  },
+  {
+    "id": "C-A20_T050-exact_class-off-2",
+    "files": {
+      "result/run.json": "15f37c5c111d5542a4e576eae3529688545a63b49e62718447cb471ef411b1a0",
+      "result/observations.csv": "5b3fe58ee0cd17ff278290b03da0bad8020ba5ecb4e4b4ad8cf2c18981660191",
+      "result/native/evaluation/Benchmark.csv": "4e654caae61884a6958e63815197bc6eef7d7485e124f60dc9bfb974cb6e77a1",
+      "measurement.json": "7d45f2c97f5c878867b3bb4f3c08953e8032b237bff8238dab6f700c840d5895",
+      "input/case.toml": "ca25af069050243d5b7da914630719dc904c81256448f08a68a98130003c82b0",
+      "result/occupations.u8": "1aa4f47198d6c5ef0127585f2dbc1528a3ed8676910ebc9f4e9bcbdcf95b409e"
+    }
+  },
+  {
+    "id": "C-A20_T050-exact_class-summary-2",
+    "files": {
+      "result/run.json": "8532824f4ba740587fe8306b65b98bdd79b2a103173c0237d4106bedc3fdada7",
+      "result/observations.csv": "c3561353fb0be868419bbb6278eec78dcee3a187c5593a46089dc3de93ba782e",
+      "result/native/evaluation/Benchmark.csv": "010886dd1a8196415f4e056796d63462b1337564fd627a1c0bd3cdd1510ffd0c",
+      "measurement.json": "2dc6d1653cd265cbdf410243afb3f0d5cb445077ecff1b9832f7f0a0a1ea4e52",
+      "input/case.toml": "037d3767bbd53da997ff0f1909a9ffb2979f36675c77815986a121307f1e9229",
+      "result/occupations.u8": "1aa4f47198d6c5ef0127585f2dbc1528a3ed8676910ebc9f4e9bcbdcf95b409e",
+      "result/native/evaluation/profile/segments.csv": "786e0c63d0e49f4bf142029e23920b2cbe5713e72dd4fb483274fad0b9e7d382",
+      "result/native/evaluation/profile/boundaries.csv": "94904007f2fc890d9fe7f5dacd1f1eedf9dfc144e7dde22827306988c2b107e0"
+    }
+  },
+  {
+    "id": "C-A20_T050-exact_class-detailed-2",
+    "files": {
+      "result/run.json": "d9d7cb3f08d1cfe9f230585e7f290df0e015091536582319b6d4822042fbb081",
+      "result/observations.csv": "20c018a14fd6833ad6c1d529b24d5110746f5b2597e785271dbe04f1ae08acff",
+      "result/native/evaluation/Benchmark.csv": "8a06774a86a1ab938538beb16ccbf80af7c3ab608ce6b3c743be117dcd10ed2b",
+      "measurement.json": "bf59cb1541900b2ee935a5244847eb3bbcbbf5ab079d6f893c85e72a5f7727c1",
+      "input/case.toml": "161d499d1da4fc6c0312fe359675fe40e0e4ed1c4de2e51a10301c73f70aa533",
+      "result/occupations.u8": "1aa4f47198d6c5ef0127585f2dbc1528a3ed8676910ebc9f4e9bcbdcf95b409e",
+      "result/native/evaluation/profile/segments.csv": "fc2e3f862a6c8ba11402b7939240e46582518d8f17fbd86871b82692439e1d77",
+      "result/native/evaluation/profile/boundaries.csv": "05e4ade6f0524b35812a81bb209987972a697ed9013db70e467178d3f376669e",
+      "result/native/evaluation/profile/samples.csv": "7d8fe85c0861f21073674d22508b0f1b7165333527479c05a45aaf5d17909712",
+      "result/native/evaluation/profile/progress.csv": "67379761d144f623254c5e226ad08b366034135f1789dec861d70d87faf2c019"
+    }
+  },
+  {
+    "id": "C-A20_T050-classical-off-2",
+    "files": {
+      "result/run.json": "079905f6336c704d79e43b61f43bfe41b53a5dd611bbba1ced22f43264a78d04",
+      "result/observations.csv": "45abf2bd7e6c1518e478b8e757b02931a74f3340fef1864eb07df874d39300c9",
+      "result/native/evaluation/Benchmark.csv": "9de1c71493a00687713f08dea0638671d4b5cf90f709c8ce7f284b7ceb1322ed",
+      "measurement.json": "aa6e8786fbadb27dba02b5605d7e7deaeb70ed9593b580a8b9a909d5f738e8d9",
+      "input/case.toml": "4ce0c2c410990d7d71955398f6ffaa0d11de858003908d1bdda17ef60615ce4c",
+      "result/occupations.u8": "2a3b9e89afe419ed115bb79aa24351754dac1cf7845e93ddeba560ff104860f5"
+    }
+  },
+  {
+    "id": "C-A20_T050-classical-summary-2",
+    "files": {
+      "result/run.json": "d37481a15bc7d4788be36d0783e42d8ed8a4ecbd060ac18e62926600b5ef5d6c",
+      "result/observations.csv": "414e7092bb1b40d1638df1a909c219a536326e477ee0ff6fdfa5eff89db6b1eb",
+      "result/native/evaluation/Benchmark.csv": "cb2fc16f7b5782068aaf1e726322eaea13922aae13963ed0c751085f40e4be9e",
+      "measurement.json": "ea3c7a492ad1388d5951fd44258b0c32ded3f357cb74196dd7e0fd04b47dc524",
+      "input/case.toml": "b44010c4632e99412bba7aabf7b6de4f89ce02985c705f9a73c7c6104886acd4",
+      "result/occupations.u8": "2a3b9e89afe419ed115bb79aa24351754dac1cf7845e93ddeba560ff104860f5",
+      "result/native/evaluation/profile/segments.csv": "f62d5cfa5b53d6c0de48a329a4d3b724bfc4c3d5fbad70c6b3b8df5eacdc7110",
+      "result/native/evaluation/profile/boundaries.csv": "e9bd73be8d4c7b02cbf3575758eb694c17f8b87374950c9a0359d42fca5600ff"
+    }
+  },
+  {
+    "id": "C-A20_T050-classical-detailed-2",
+    "files": {
+      "result/run.json": "eb50aca9d8d01a08327ef8bd5c628c36f841415812419d7097fc7952c93238d8",
+      "result/observations.csv": "a5197f9795916ebe50306e7f4cc58995dd77b2ae69a544a1e4fbf6dca994677f",
+      "result/native/evaluation/Benchmark.csv": "09293291d2b47cb82a056892c6d0b667c39afa3a0ed9cdf8186fd57c9ab6158a",
+      "measurement.json": "f25e82f566e52645c282aa4f6be8af085a256194fddefd67e03a656674fd0b11",
+      "input/case.toml": "6fa38df2a47fe5d78be7fa48c675249a52c18a04c79a92470e7831947cf0a47f",
+      "result/occupations.u8": "2a3b9e89afe419ed115bb79aa24351754dac1cf7845e93ddeba560ff104860f5",
+      "result/native/evaluation/profile/segments.csv": "40013d11dcaf291d7ebd458bac24d56ad3de1a30a8f90f0ad80dc72b64232c18",
+      "result/native/evaluation/profile/boundaries.csv": "0520e85db4073bada3cdadfdcd36cba470ecc96649dafafd9e714a97688efc76",
+      "result/native/evaluation/profile/samples.csv": "e6fa73ad5afc5ffc9bb48a76f53a2df5139a2cd7c6d6279ce967a5c805617ef1",
+      "result/native/evaluation/profile/progress.csv": "a919fc0eabfdfcd29633bb704f12b949830f5b84d8bc1e5d9163cfc2e5debdde"
+    }
+  },
+  {
+    "id": "C-A20_T050-classical-ordinary-2",
+    "files": {
+      "result/run.json": "f901856cb705b06a4461e93a7a6e249f06039352671ec7b829f1a4eb3b1df3ad",
+      "result/observations.csv": "61f98bf1025602e088bbd6d498eeec65e0843fb48dbbb14c69f655001171caa6",
+      "result/native/evaluation/Benchmark.csv": "a6cab7e919ead86e1f91a781f6aab10b9883664ce1d914280b7df10201cfde0b",
+      "measurement.json": "a8bf6a489b78065574ba3858c0f492ef722ce467a47ac64b92363f07b62a6268",
+      "input/case.toml": "4ce0c2c410990d7d71955398f6ffaa0d11de858003908d1bdda17ef60615ce4c",
+      "result/occupations.u8": "2a3b9e89afe419ed115bb79aa24351754dac1cf7845e93ddeba560ff104860f5"
+    }
+  },
+  {
+    "id": "C-A20_T050-generic-summary-2",
+    "files": {
+      "result/run.json": "fe60767791674fd4380fe022ec7427a410bff785b8169d6b13e6bab6975a3166",
+      "result/observations.csv": "9e0e3e47a606753ab97545f34f934d0dd17bd99ee1e1d0165aeb3a3f3c088631",
+      "result/native/evaluation/Benchmark.csv": "406bc3cb5a874dfe886c60dfbd36c430808854b46d30ac28b5843e150b082c34",
+      "measurement.json": "8788b5e8b0f563488a3e55c67532e72765d4235c9a6902396ab8e9596de71400",
+      "input/case.toml": "90c4fa0f6b7d3ce0efe2b7c1a24663126c3eb7f84d694e17d1853752db6b44fc",
+      "result/occupations.u8": "3b2f8990dc343af5acad4e21fd35bad60a3eb9b69936a6ea4cde07e2d6b26902",
+      "result/native/evaluation/profile/segments.csv": "aebfa8e1f4b7a7078d492b38630254d669c1e4bec67e5b0a268b65327ca66d7f",
+      "result/native/evaluation/profile/boundaries.csv": "51862b32e03fa26552de30b3a00b1a23b94eb16e1fcc097bd1072da24f243b53"
+    }
+  },
+  {
+    "id": "C-A20_T050-generic-detailed-2",
+    "files": {
+      "result/run.json": "30c6bb941ef1b20a293e613317934fbf69fd19378ddc35513e11eac2e0aaee43",
+      "result/observations.csv": "fa126647566c34215369476d44c515d7fd7e5fda4fd41a4ddd18b87ee5866269",
+      "result/native/evaluation/Benchmark.csv": "f1917a8c2ed0b761dddeef999786eca7b45be5a89db397994647982e322f7767",
+      "measurement.json": "5fb1b4db9fa83024717b968beb56c6c40b61625d7ecfd023a5f834e778b201e3",
+      "input/case.toml": "bc213ec86f2551bdbaf6c9ebab254d564e13d23931c82b1dda9e78d34b12f662",
+      "result/occupations.u8": "3b2f8990dc343af5acad4e21fd35bad60a3eb9b69936a6ea4cde07e2d6b26902",
+      "result/native/evaluation/profile/segments.csv": "2af40a3c2535de2a926acc6aa908687ad25b447fb12d3475d7d89417fdc9fd16",
+      "result/native/evaluation/profile/boundaries.csv": "c2586fb75ff31c394f80c8a853f665c24f582c9b96ebe39dae0780408d38e21c",
+      "result/native/evaluation/profile/samples.csv": "9678b85554b793ebde6e9b3cedcd0b85b801b39b834cbae9c368c213d3a3a931",
+      "result/native/evaluation/profile/progress.csv": "80a55a92bb76909a8e2d4442d9e7f9b6310e67dc04479561f86e9cde36748e91"
+    }
+  },
+  {
+    "id": "C-A20_T050-generic-ordinary-2",
+    "files": {
+      "result/run.json": "7d204d90a7d7f6d062b0bc10e744a82259c9753549e7b19c2706688254ea173f",
+      "result/observations.csv": "436b324311b7265928ca4248aa4e81ea2f91a64c898e1da1417204ac2c84f44f",
+      "result/native/evaluation/Benchmark.csv": "5c6f918325b63f2d8631c4966655f19137207556a55cd9769f2894e8efe41ad3",
+      "measurement.json": "51bbafc36c3000d6a7662efeae7336835af00f71c2c53aa134e3b0469e64cd83",
+      "input/case.toml": "3eb3245f3bea551e771903924ea3339245fe99f736c9e1c509b9cbcb2d42c11d",
+      "result/occupations.u8": "3b2f8990dc343af5acad4e21fd35bad60a3eb9b69936a6ea4cde07e2d6b26902"
+    }
+  },
+  {
+    "id": "C-A20_T050-generic-off-2",
+    "files": {
+      "result/run.json": "85f2a295adcb55edab48956edca2fe2ea4482b59e582e198deb138be4891ec46",
+      "result/observations.csv": "88211690d01da20ec7d3f97435fe8b66b91d524f152c772cb37792381a04d387",
+      "result/native/evaluation/Benchmark.csv": "7cef1f907fe9de0de6ef74d63d98e8ec1364f08809fdf2f351d2fc82cd6b33f1",
+      "measurement.json": "5a5dfdd257677c5a0744a06b523a312bbb013a1bbc25650d4277f5e5e181e0c6",
+      "input/case.toml": "3eb3245f3bea551e771903924ea3339245fe99f736c9e1c509b9cbcb2d42c11d",
+      "result/occupations.u8": "3b2f8990dc343af5acad4e21fd35bad60a3eb9b69936a6ea4cde07e2d6b26902"
+    }
+  },
+  {
+    "id": "C-A20_T050-rate_category-summary-3",
+    "files": {
+      "result/run.json": "5905982aadbeac8248a96e945cb187c9361e38fd0b74aa068635936a8b36d390",
+      "result/observations.csv": "ad735b53926e1c3125497fa5e2397f0157a35d1a51bd4eabf97f1ad5601c3096",
+      "result/native/evaluation/Benchmark.csv": "149491d10424d7787c13a602038428e7e612a10e73fd295d9b33373763c380aa",
+      "measurement.json": "a37f21591f35d4e58267e55f34a597dd034f1f465ab3a5ede03fd2d6dd243501",
+      "input/case.toml": "aa0c77738240874fca4485481d71dc32a4a4c88da821983bcc5e03bd9a0b8b36",
+      "result/occupations.u8": "500cc7de267a092fbf300fd9b9d17fcb24c49a94a3349cf3701b13c3852320d8",
+      "result/native/evaluation/profile/segments.csv": "a2e85ac36f9346cbdad82cdd6f7ccd6dc88d652245fee9f116521993437c66f2",
+      "result/native/evaluation/profile/boundaries.csv": "e81ccc75586a228677836afd222716a92393a8b899c5f4544db498c8dfcb28a6"
+    }
+  },
+  {
+    "id": "C-A20_T050-rate_category-detailed-3",
+    "files": {
+      "result/run.json": "e5e3594d0d63a896d354a683f54318463b67f01c8dfe4fadd12f862eefcfdf43",
+      "result/observations.csv": "f2262a5b788ce130c384fc0784d94103570892d26b32b65fc64ce3ebcae3d08e",
+      "result/native/evaluation/Benchmark.csv": "6fc28b418423a1e0508565c50fa4701df1adf5b71f65d999517648fecff7aeed",
+      "measurement.json": "6612f0e6673f0a8a292e4b3fd9389b665770109a1a6ce690c6b4d56d75f7f5f9",
+      "input/case.toml": "f12a029e747c7fe75c410025d97da83621524e7f31cde94438006419d1a70db6",
+      "result/occupations.u8": "500cc7de267a092fbf300fd9b9d17fcb24c49a94a3349cf3701b13c3852320d8",
+      "result/native/evaluation/profile/segments.csv": "0e74ae17a1303bf32c1e4278b2ae5e7468650ac6f62fd1542b4b558a00bb014d",
+      "result/native/evaluation/profile/boundaries.csv": "788d6993d94c87f308256ebfc017388383b8648271e17c5e6666b226ef410259",
+      "result/native/evaluation/profile/samples.csv": "1f38c2e3481d2c136329e6ee5ec87e59d7a955e15fb14c138ccff37a554eb31d",
+      "result/native/evaluation/profile/progress.csv": "88055ce9ec5a18932755d511c44f1c3d7a312a438a7a93505bea76e847791f29"
+    }
+  },
+  {
+    "id": "C-A20_T050-rate_category-ordinary-3",
+    "files": {
+      "result/run.json": "6babf1d9440f783b7ea462045c5b232c6e4284c35eef9884292c3fa8597aeed7",
+      "result/observations.csv": "791fa019bf78ac552cfa98f8077775ccb974685ce51662f0d85df46ccd2382b5",
+      "result/native/evaluation/Benchmark.csv": "5dcd7870efb87b2437c22f27876e1c45fdda8b011ce2b6c077258c50ad918052",
+      "measurement.json": "d387d5cfb867edcbcd3348befca16a745cdc5e553811e55af543d4f83817e761",
+      "input/case.toml": "ab081c9c657cb2400b1c08a4b77ab80eddfb54cccd3b1bf85c2cdaeb00f55245",
+      "result/occupations.u8": "500cc7de267a092fbf300fd9b9d17fcb24c49a94a3349cf3701b13c3852320d8"
+    }
+  },
+  {
+    "id": "C-A20_T050-rate_category-off-3",
+    "files": {
+      "result/run.json": "b0fb1f63d3ebc98aad2ed243992fb5a292883c569ccdff8376d884a922796ec4",
+      "result/observations.csv": "718fb36ab1a11308c2b9db9cb4a711662cf8860273c66952a9844ffa27fc9e95",
+      "result/native/evaluation/Benchmark.csv": "cf5b5fc92ec9460ec94c8869133294a07afdeb77b07827e8300f7df652417743",
+      "measurement.json": "c783adcbc89c39bb79a9e1663f71a6ffcdb172d8c287401edd023aa27c87894d",
+      "input/case.toml": "ab081c9c657cb2400b1c08a4b77ab80eddfb54cccd3b1bf85c2cdaeb00f55245",
+      "result/occupations.u8": "500cc7de267a092fbf300fd9b9d17fcb24c49a94a3349cf3701b13c3852320d8"
+    }
+  },
+  {
+    "id": "C-A20_T050-exact_class-detailed-3",
+    "files": {
+      "result/run.json": "1f7ecfe89b0caefef0a49658f99bcb023b6477214a762f7e6db6264c1109a76c",
+      "result/observations.csv": "8de06348119e21de15bf954a1cce60ca21f97f806467fb490b6dfc067bacd043",
+      "result/native/evaluation/Benchmark.csv": "36123a0dd7e37577067c46c2a69a753081eb9e33084b9327828aa2dc37a56501",
+      "measurement.json": "c30bd2acbbcbf2d44ddcd5550ebe5bf010bb66d49ee803a88d289ada9aa70e50",
+      "input/case.toml": "161d499d1da4fc6c0312fe359675fe40e0e4ed1c4de2e51a10301c73f70aa533",
+      "result/occupations.u8": "1aa4f47198d6c5ef0127585f2dbc1528a3ed8676910ebc9f4e9bcbdcf95b409e",
+      "result/native/evaluation/profile/segments.csv": "b6aba121026aaa5d8eefa12a3f5005a4489359572289949f06fd147b68d25a95",
+      "result/native/evaluation/profile/boundaries.csv": "b056a58f4e36ff10c6a40f46009389819afdc96e55cbdcb19a736c36b2a3604f",
+      "result/native/evaluation/profile/samples.csv": "e6c7b8b8ab96e35486d5d9d188c8b2efbfe70906874a0cbcf412d741adc407f7",
+      "result/native/evaluation/profile/progress.csv": "de7e3ac09699a81a853d30a9121b74851f04b7f5a42bc972354fa637ad841d34"
+    }
+  },
+  {
+    "id": "C-A20_T050-exact_class-ordinary-3",
+    "files": {
+      "result/run.json": "43c9d4901f02663bc1b619899215598bf3feef98e4c9e9f99e206aaf8a995633",
+      "result/observations.csv": "f50e0ac7e3fc17066a6c8dff96d30531e6b2be9cdb3cc26984302f9bf0983116",
+      "result/native/evaluation/Benchmark.csv": "57553bcb31d1bddcdefc0c3e19bce974971a7fe234ff8fa6821d08ff5f39f8df",
+      "measurement.json": "9817b65808a8e508ec9e2d4c144a6ea106783843d5967a3a6f71eb5c6c385a04",
+      "input/case.toml": "ca25af069050243d5b7da914630719dc904c81256448f08a68a98130003c82b0",
+      "result/occupations.u8": "1aa4f47198d6c5ef0127585f2dbc1528a3ed8676910ebc9f4e9bcbdcf95b409e"
+    }
+  },
+  {
+    "id": "C-A20_T050-exact_class-off-3",
+    "files": {
+      "result/run.json": "0b8092356dd75f249cc5968c1d6cc590ccc4a0574a4664698b4a6a2173d555b2",
+      "result/observations.csv": "384019ada798663bedc3b32cb93658f72a02ef255e139c9acf836ecacbca6f43",
+      "result/native/evaluation/Benchmark.csv": "52b37bb081abd0a3de8a02fe412c0ca4a6b1687dbe5e16f8efef8f7b0e397418",
+      "measurement.json": "740564ca06112bfa2d8fe4324c63017fc06c03889b12386f7e27552128eebe6b",
+      "input/case.toml": "ca25af069050243d5b7da914630719dc904c81256448f08a68a98130003c82b0",
+      "result/occupations.u8": "1aa4f47198d6c5ef0127585f2dbc1528a3ed8676910ebc9f4e9bcbdcf95b409e"
+    }
+  },
+  {
+    "id": "C-A20_T050-exact_class-summary-3",
+    "files": {
+      "result/run.json": "a2a09fc2a0ca2de9c56f313df1f8d3f33d13bcb8d3b03b23ffec97a7ae7667a9",
+      "result/observations.csv": "404e1ebf690586769af5e1578dfff7f3b46cb83d9dc3ce67ccec260e01e50040",
+      "result/native/evaluation/Benchmark.csv": "c603fb8155eed715544d4e9ba4d7e67453f7f54308ae12b72654b3d6015486f8",
+      "measurement.json": "38d3da8347b8cdc3e09af68c3fddfaa8cee3d5d8d822f48168979e4bd0883a18",
+      "input/case.toml": "037d3767bbd53da997ff0f1909a9ffb2979f36675c77815986a121307f1e9229",
+      "result/occupations.u8": "1aa4f47198d6c5ef0127585f2dbc1528a3ed8676910ebc9f4e9bcbdcf95b409e",
+      "result/native/evaluation/profile/segments.csv": "003abaa7ec16c65a833cb544403a680f5cd7b689ca9261e3c3f5bbf302136d11",
+      "result/native/evaluation/profile/boundaries.csv": "3ff34c0116ffc2b26ad3856e86c4ad7b9a91c14fe63b9b9c358c5041570660a7"
+    }
+  },
+  {
+    "id": "C-A20_T050-classical-ordinary-3",
+    "files": {
+      "result/run.json": "f9f5f3ecd6b602f25e26d42e83919ae22704fe250482cc309d7e5a2a4f2eed0f",
+      "result/observations.csv": "eabbd4ee656bb2a7c1cd1fbc958865e5cfe321b44df35a621e9960b71f214498",
+      "result/native/evaluation/Benchmark.csv": "1f919080b3d9b5d0fc44d6c52051c10e4ac457adeac6bfa01a6fa752715fcb01",
+      "measurement.json": "4ad43ddd619c7db613bd353863ba37ea8af42c472c4277a59f11a697b7c492f0",
+      "input/case.toml": "4ce0c2c410990d7d71955398f6ffaa0d11de858003908d1bdda17ef60615ce4c",
+      "result/occupations.u8": "2a3b9e89afe419ed115bb79aa24351754dac1cf7845e93ddeba560ff104860f5"
+    }
+  },
+  {
+    "id": "C-A20_T050-classical-off-3",
+    "files": {
+      "result/run.json": "73183091c6457a816b6345b553d78c15555c9c4e82928b014ebcf6d615e2f059",
+      "result/observations.csv": "05f6f8ed2757fc890cb7e475df8fce04f511b4a55b2131761f6adf0838d8248d",
+      "result/native/evaluation/Benchmark.csv": "7c3e65e8b1d9f2b7a409db8d1a979b3978aa4115f7cd9d8d059fe7ccd3e1a69b",
+      "measurement.json": "61f81638d96409b3e5651f1558f57e596d1313076eb6c23b460ebd862ffcf1a3",
+      "input/case.toml": "4ce0c2c410990d7d71955398f6ffaa0d11de858003908d1bdda17ef60615ce4c",
+      "result/occupations.u8": "2a3b9e89afe419ed115bb79aa24351754dac1cf7845e93ddeba560ff104860f5"
+    }
+  },
+  {
+    "id": "C-A20_T050-classical-summary-3",
+    "files": {
+      "result/run.json": "32ed89f17fa04c3fbe9788d2d4f9628fea099385fd61b0cbf87967cc1d4556d6",
+      "result/observations.csv": "0016ea506e0bf2c925fa12e30b12266ec21e3229fd86cf5941b401c346864540",
+      "result/native/evaluation/Benchmark.csv": "7dd64832207fa40fb8f508463ff826091cd48f13aed427ed415fe6181e780943",
+      "measurement.json": "b40551a2ab056c90821db92ea2a97d9161da53c7adef460461e66c09537df12a",
+      "input/case.toml": "b44010c4632e99412bba7aabf7b6de4f89ce02985c705f9a73c7c6104886acd4",
+      "result/occupations.u8": "2a3b9e89afe419ed115bb79aa24351754dac1cf7845e93ddeba560ff104860f5",
+      "result/native/evaluation/profile/segments.csv": "75fb99a6ddafdc54f17f309a86152635b7705382c9cc2f8e3ec1bbecc1bea5ba",
+      "result/native/evaluation/profile/boundaries.csv": "60d69ade8fa7faac8602b087889b4566c5d7036218d35765c8f547d6f7e5e1d0"
+    }
+  },
+  {
+    "id": "C-A20_T050-classical-detailed-3",
+    "files": {
+      "result/run.json": "26ae0110acad6a146608c712177a04009913c0f12215f7475eab0567fa632772",
+      "result/observations.csv": "05d132d0e9ce7ad5c01de570b8393d807c77fc8ae8753e752cba29d105c2457d",
+      "result/native/evaluation/Benchmark.csv": "61314790eafd32c711a49ed4789c090afa5c774731f2e726cd20d83c06c4936b",
+      "measurement.json": "9fe4e63c3f13d115670c85329d88b685d16cf5099843400890e98f163c273ca5",
+      "input/case.toml": "6fa38df2a47fe5d78be7fa48c675249a52c18a04c79a92470e7831947cf0a47f",
+      "result/occupations.u8": "2a3b9e89afe419ed115bb79aa24351754dac1cf7845e93ddeba560ff104860f5",
+      "result/native/evaluation/profile/segments.csv": "284c078a2ec0ac9e91e87a44e98720f85e7f3197d334396db82fcf3caf4ad2de",
+      "result/native/evaluation/profile/boundaries.csv": "2bbae315c809e524ff968398ecfa66d6a0ecd0e115b166d9282449d8b5589bc1",
+      "result/native/evaluation/profile/samples.csv": "002534254bdd5a2035484f5b8e720bd08aa9043ea6c778c00188f18feb5f53df",
+      "result/native/evaluation/profile/progress.csv": "ebded7f321b65c1c2c5f4b9eefba385074d82a56f9b1639beb838cdab9d17e59"
+    }
+  },
+  {
+    "id": "C-A20_T050-generic-off-3",
+    "files": {
+      "result/run.json": "1f817feabd848edb21510aed13d3674fbe8161110b4ba9d8bc8337fba397663c",
+      "result/observations.csv": "4db5281d5f1676fcdb933dc198313227b50b2129b6f852f7cd8c778af26903de",
+      "result/native/evaluation/Benchmark.csv": "6af5d1c1f5b5a28c5db905b105f6f127d902d27475794fbd69f15d7943c0c5c8",
+      "measurement.json": "634cbd778ee0f3860068009be368a3ef4ca1086917717a40a379c374774f28df",
+      "input/case.toml": "3eb3245f3bea551e771903924ea3339245fe99f736c9e1c509b9cbcb2d42c11d",
+      "result/occupations.u8": "3b2f8990dc343af5acad4e21fd35bad60a3eb9b69936a6ea4cde07e2d6b26902"
+    }
+  },
+  {
+    "id": "C-A20_T050-generic-summary-3",
+    "files": {
+      "result/run.json": "ad2cdeaea32413db78b5d3aba41f5172a214595f147934fb651c908aebf958b9",
+      "result/observations.csv": "9103a2d2dfcd7d35e6a0bf67ca5788c2db159735433b22a95323da707e60b2bf",
+      "result/native/evaluation/Benchmark.csv": "0576047069003ad09969f4de8812e0f78d65669d9509eeab27940720a82f97b4",
+      "measurement.json": "80cbdc3cc6ae732f28272161e54d1e9b3274e1d1aea46e142af9360ceb676c47",
+      "input/case.toml": "90c4fa0f6b7d3ce0efe2b7c1a24663126c3eb7f84d694e17d1853752db6b44fc",
+      "result/occupations.u8": "3b2f8990dc343af5acad4e21fd35bad60a3eb9b69936a6ea4cde07e2d6b26902",
+      "result/native/evaluation/profile/segments.csv": "0b899ca6091b2f627099f19cfae086090b88f927d5ce2e4aa1d897be1292be02",
+      "result/native/evaluation/profile/boundaries.csv": "984246e9b17fa321c145a60a9b53687934665f1ad61df5ac251498cff0a5265a"
+    }
+  },
+  {
+    "id": "C-A20_T050-generic-detailed-3",
+    "files": {
+      "result/run.json": "6a979c0169f791b096dfab7646a7537c18623d0f0fd7f7e1907257a85c4b73c8",
+      "result/observations.csv": "0c9943145cd469040ac4fb7312e71a4b1d4e3fdf50d509e5d5ee0d1bdee108c9",
+      "result/native/evaluation/Benchmark.csv": "7e1f653784da025f9a266b260c44d7bdfd6e33a244a1ca3c3f49c8420e6ecaf8",
+      "measurement.json": "5cce61420db3b530b8de03131695d953d1d5073d8d0cf99f392016aa0ccb25d6",
+      "input/case.toml": "bc213ec86f2551bdbaf6c9ebab254d564e13d23931c82b1dda9e78d34b12f662",
+      "result/occupations.u8": "3b2f8990dc343af5acad4e21fd35bad60a3eb9b69936a6ea4cde07e2d6b26902",
+      "result/native/evaluation/profile/segments.csv": "6b277845082b003c4ac8f95abbef281e863d5abaf07a79193abb84fed723545d",
+      "result/native/evaluation/profile/boundaries.csv": "491e52cfe08993ba2be0e382dde6c4b36ad45c8773b59f358729c8ee78af0c00",
+      "result/native/evaluation/profile/samples.csv": "5ad8e114deaabcb62a0879f0fd373fae17d2efab82fe562619d7518f6a57389e",
+      "result/native/evaluation/profile/progress.csv": "6a4a81c2c104c2a065650db905fef6c8eabeb757685d7d308c97c364188342ba"
+    }
+  },
+  {
+    "id": "C-A20_T050-generic-ordinary-3",
+    "files": {
+      "result/run.json": "beb5913e837a36cfca47dcd38b995d5b0b1b34e0df9d451f8be86be653044ac7",
+      "result/observations.csv": "aca5eccf322a4b1da46511b0d882b2b3f892542ca3b39b3c606186c5b65aec2a",
+      "result/native/evaluation/Benchmark.csv": "263f94d7caf7ad45850a9ddff7103f40ab9abafcec0b27a21aa41893dd04ff51",
+      "measurement.json": "378775c3298db924f242d53f534328fe833dbeb0df483452518f9ee49949a780",
+      "input/case.toml": "3eb3245f3bea551e771903924ea3339245fe99f736c9e1c509b9cbcb2d42c11d",
+      "result/occupations.u8": "3b2f8990dc343af5acad4e21fd35bad60a3eb9b69936a6ea4cde07e2d6b26902"
+    }
+  },
+  {
+    "id": "C-A20_T050-binary_nn-summary-3",
+    "files": {
+      "result/run.json": "2461c04a856f1ed9455ae6dddfdae732c0e32078091cafe721f76e5efd26055a",
+      "result/observations.csv": "128b9c4d67ac7115a5ce5f6581a62961945d532bf1f60c319332787e43939115",
+      "result/native/evaluation/Benchmark.csv": "f23eb5cd901d944db8231c24d427740336a8181d2ae5ad0ec55c01619cc07eb1",
+      "measurement.json": "057818532096d5112787ac81bb44fbbec2d7fae638834ca4da3111a0864edf9a",
+      "input/case.toml": "7c27c6973650f9ef4c7b2f53befb3bdfa1c188a5edf77481b9b7fd951789330c",
+      "result/occupations.u8": "3b2f8990dc343af5acad4e21fd35bad60a3eb9b69936a6ea4cde07e2d6b26902",
+      "result/native/evaluation/profile/segments.csv": "5bd081d0eaec6a177181eb81066c1446ee5b16fb5dd9b13225088ca7c174f505",
+      "result/native/evaluation/profile/boundaries.csv": "c0cb8b6830858cd8be0298281e1468448329c377f503951c27b8509f46de5ed4"
+    }
+  },
+  {
+    "id": "C-A20_T050-binary_nn-detailed-3",
+    "files": {
+      "result/run.json": "a87eb93d203f4fc80c88dafe23e4ad6c4a3658fc9bda45e9bad9f03ea82c4665",
+      "result/observations.csv": "bed55574820cf5b05e299e59804e03f3fdf25fb194b3619c152cfc94e71f663b",
+      "result/native/evaluation/Benchmark.csv": "5526b312b1839ce6c3f61c2679ac7c75f954bd1774ddad06ff9626477013fb93",
+      "measurement.json": "d731928a2d7e5a38bcbfa6a9e2d4e24b3e69f507c51bfa5e678799c0e1e05587",
+      "input/case.toml": "a14a11f328a37c4292f942592c25ec825ffd8a39d49d1be2b0a74755f0882c0c",
+      "result/occupations.u8": "3b2f8990dc343af5acad4e21fd35bad60a3eb9b69936a6ea4cde07e2d6b26902",
+      "result/native/evaluation/profile/segments.csv": "08cb84ff9782607736d9ce420a4fc9337bfbea5eeef7f4747ad1f770681d6c21",
+      "result/native/evaluation/profile/boundaries.csv": "fb376489c176696ecea45e5c6cf890e4cf33a990f86832106976fc9af969fce4",
+      "result/native/evaluation/profile/samples.csv": "d24362ed5ec2c2fe2167af90686abf99020cf0dde5ced2d419e3f7dc089d9dd2",
+      "result/native/evaluation/profile/progress.csv": "0def80bd752ef705c099dfba424961913c06747984075d6fe7d0e20866996096"
+    }
+  },
+  {
+    "id": "C-A20_T050-binary_nn-ordinary-3",
+    "files": {
+      "result/run.json": "e35f5a2077f8b11c2bf07b85cd0e411f5f4d5ddcf71b15db5bdaa0f4c081b98e",
+      "result/observations.csv": "07f6792ab21f22174b3ebdf503aafad799593f00ed06d3848961aad409382d30",
+      "result/native/evaluation/Benchmark.csv": "cec352aee9392c6239b20e65685ff826d6a69b617f8299e9b99dd1f49e508bed",
+      "measurement.json": "c0a87ba1964c326e30f4942910f58e22aa50675148fdaf6eb5b2b564205325d1",
+      "input/case.toml": "2a5c32842c3e2454f361276948a41ee88bbe8eded5a0f4d4a82ececd9cc0b0fc",
+      "result/occupations.u8": "3b2f8990dc343af5acad4e21fd35bad60a3eb9b69936a6ea4cde07e2d6b26902"
+    }
+  },
+  {
+    "id": "C-A20_T050-binary_nn-off-3",
+    "files": {
+      "result/run.json": "8879bd343f339acedf69b6777594ba90e1bfe47d5fd73ac67029faaee1a2111f",
+      "result/observations.csv": "5c7cc371c998fa044034be143eb306f00ff044a208c721dfa2d1a7c2b776d8b5",
+      "result/native/evaluation/Benchmark.csv": "d6cd4e4692bfa68cf008ca619015b8fe0252cffc155a88034d1df23b7065a799",
+      "measurement.json": "08fdb95fd26861130a2548cd2fb7fcf9af7ec2405c74a8b0c4cdd566e9c4dce7",
+      "input/case.toml": "2a5c32842c3e2454f361276948a41ee88bbe8eded5a0f4d4a82ececd9cc0b0fc",
+      "result/occupations.u8": "3b2f8990dc343af5acad4e21fd35bad60a3eb9b69936a6ea4cde07e2d6b26902"
+    }
+  },
+  {
+    "id": "C-A20_T050-partial_filter-detailed-3",
+    "files": {
+      "result/run.json": "5721a0e5b9fb9254406cdd94d1a17c41ac8fe772e1693f8776145d80fbcc0484",
+      "result/observations.csv": "d2a7a5b4c17cc592a5d60233f27697a574e720ef835d83d3b087286d7c2e5447",
+      "result/native/evaluation/Benchmark.csv": "2451e3c886021767dfee113787f80da287765e78b7c7eb3c8a8e42f95e1ca62b",
+      "measurement.json": "b6576e40b9d736d63dedf65ad3c5a7991728f2843f82418efc88dab0dbbd2100",
+      "input/case.toml": "fdf3c217d52c4f4a9b59b033d209c22835d47e174864419823f53fda74caca52",
+      "result/occupations.u8": "b5eadb5db2e596d07cc9a9eda438fd484a7ba4b7d0ea55313f2ee16bacfaa487",
+      "result/native/evaluation/profile/segments.csv": "26fba895f6e6146f8adccae99cda1387c38c9e223b82c1a7a8b6506ed90d36d2",
+      "result/native/evaluation/profile/boundaries.csv": "e98bbf7f423c4adb6509b389ec9bba5ab7fe30b444181ce8e3531fe4f2d5d2b3",
+      "result/native/evaluation/profile/samples.csv": "e604e16a03fefa7010b22bac35b85498e80ae37c2dedec48fd2f0ec757bb6e49",
+      "result/native/evaluation/profile/progress.csv": "6713968b3131f786b52553d21ddc111b6717fcd5f9bb5b6d7b0a01ba0914a492"
+    }
+  },
+  {
+    "id": "C-A20_T050-partial_filter-ordinary-3",
+    "files": {
+      "result/run.json": "81df1c24207063ebc7b28b5a085646b8bdefab721551fa5505dff3021970edf8",
+      "result/observations.csv": "58ecf0da0d9c5a03627091c3df260a3e9688d6b83c053deec537a39d1feeca4b",
+      "result/native/evaluation/Benchmark.csv": "d92dda809b9644e77bc1d31f4889679ed6d6d19febbef2e64f9c71e024acc057",
+      "measurement.json": "078a6b69aac25640811624e1854a776b3ed5e62f3222108e2faa456578e07669",
+      "input/case.toml": "e344c3f38813a4175c456ec2a69eb1eb964727bcb9448a3ee4862b86fc62672b",
+      "result/occupations.u8": "b5eadb5db2e596d07cc9a9eda438fd484a7ba4b7d0ea55313f2ee16bacfaa487"
+    }
+  },
+  {
+    "id": "C-A20_T050-partial_filter-off-3",
+    "files": {
+      "result/run.json": "613ddc82b0585fea70132d9b30396d03c47ceb38983dd4a59dd3867831c8a28a",
+      "result/observations.csv": "70e3b0c6c43bbd9e70d1c8ae4b8c68e0e3205526c6fe9f3d67da7718df9295e0",
+      "result/native/evaluation/Benchmark.csv": "8e16ab9538e3314a9851bc95f40c29250413ae2b67c2178350cc01cf9b208e71",
+      "measurement.json": "90602eb8857b2788829133390bffbb6c1adcf7bcdbc20db9948eb850a03caff8",
+      "input/case.toml": "e344c3f38813a4175c456ec2a69eb1eb964727bcb9448a3ee4862b86fc62672b",
+      "result/occupations.u8": "b5eadb5db2e596d07cc9a9eda438fd484a7ba4b7d0ea55313f2ee16bacfaa487"
+    }
+  },
+  {
+    "id": "C-A20_T050-partial_filter-summary-3",
+    "files": {
+      "result/run.json": "e071d7673777d6a249b1284de3664d47aa71f8032defa16a75b3bef8a5cf5044",
+      "result/observations.csv": "9f92c33d18498fc29c4b81a2206b3b9088502a76ef60a8ec834d0dcb88722838",
+      "result/native/evaluation/Benchmark.csv": "8aa06bc2e846f040e6feff99230b142d1f4cbebd2ec3586c24d0c63d6fcc60e4",
+      "measurement.json": "34e1851ea1cd6349d41752b76ebde8650b02743ad578657879c198e6ee325b84",
+      "input/case.toml": "bdb1ba8daa2a625ba9fe304e60a74bb238b7f6ee7d15f1a984ee7891ab7a8536",
+      "result/occupations.u8": "b5eadb5db2e596d07cc9a9eda438fd484a7ba4b7d0ea55313f2ee16bacfaa487",
+      "result/native/evaluation/profile/segments.csv": "005cb7335e57c881fa1a022d19785ef08868c0bcc89ca3d2ed9e7e4f048b3ffe",
+      "result/native/evaluation/profile/boundaries.csv": "1d85b5751a0f3a6c1994d3a2f59ee18d10ad29771f0844f2686c1bbd7b4af500"
+    }
+  },
+  {
+    "id": "B-A20_T100-generic-detailed-1",
+    "files": {
+      "result/run.json": "2bc905687370c1bc382c6d9e4270f161c5d5ab9ba13d78add4d7244eee8504ab",
+      "result/observations.csv": "347b6da504999fc917beef22740216f18dca354b28e87848c370a517962c04eb",
+      "result/native/evaluation/Benchmark.csv": "e29b76d2f738d2a3129be43a9c9c96557ec5134646ee88cd941aa26e6ca83ef0",
+      "measurement.json": "7300fee6679b7696accd61b024f68367d27067e03395475f0488df60abeb94d6",
+      "input/case.toml": "92ee28879abf4ae1a81f87a4188e42bf32673ce2e874f86030c194fc3cc84fa9",
+      "result/occupations.u8": "4b8f7b5eba39340f90360c83d181c07bb91af88961474135591ba5341ccc3d86",
+      "result/native/evaluation/profile/segments.csv": "e3f8a688f2e5732407e3d996682bd859ea86a95ba4c763fbad8e702ef5bc666e",
+      "result/native/evaluation/profile/boundaries.csv": "48dc0d5b2c86a608c2494f30569ec1721d80897551a39dbf20960701dea664c7",
+      "result/native/evaluation/profile/samples.csv": "20cbf49317d6d757da76a8f4c8db0a954ce8478fc49c5d46a2e55a1bcfbf0839",
+      "result/native/evaluation/profile/progress.csv": "8603755ddfa00de9f87ee06fabb2ebb5899e453df563627cf3359f34b8eae46d"
+    }
+  },
+  {
+    "id": "check-A20_T100-generic-ordinary-1",
+    "files": {
+      "result/run.json": "3e02c68b2f8e5c03c97671ace93a7dc58be1dd0523c43f627d322688769ddfb0",
+      "result/observations.csv": "74d8b5577e3981442adace8a9e235e172b7fe26e03ac1c8824719ab435da1ee4",
+      "result/native/evaluation/Benchmark.csv": "1183db4ffa01bf60cf58d9e5a1f6e21ba8432ee7f816a5b4dab37ada7ba1ded1",
+      "measurement.json": "30105af787da69f3cb51d18cb4b892c0822834760659f28759c3fad929338f52",
+      "input/case.toml": "98878bed41779ff196e0f778c68926effd2d0f702078aae5fec8ac1503c3d4a6",
+      "result/occupations.u8": "4b8f7b5eba39340f90360c83d181c07bb91af88961474135591ba5341ccc3d86"
+    }
+  },
+  {
+    "id": "B-A20_T100-binary_nn-detailed-1",
+    "files": {
+      "result/run.json": "b3e34e92f4c105326ff8911f2bb07cbabeeb9bb8ebfa9af556db492dd5467b58",
+      "result/observations.csv": "3ae8d3c418475d3e3506668dd007ee90918a110d0082e4e3e2f587dd48bef469",
+      "result/native/evaluation/Benchmark.csv": "0942fccabf853a00734f48afad03e0c0fb4aaa532a43f7059c25722f83da6838",
+      "measurement.json": "5c4afaf86468a5192b03c925da9970c9fca770b0f6545be58ba73c83f8bca463",
+      "input/case.toml": "bf9b001fef24fe16c8bf1d3f364d779878cd48f39115ef72008f5e3e1c0f20ea",
+      "result/occupations.u8": "4b8f7b5eba39340f90360c83d181c07bb91af88961474135591ba5341ccc3d86",
+      "result/native/evaluation/profile/segments.csv": "8933abbbaa4202473e87fc8a470163f80e872bed1f0a120e172e40c41b53c336",
+      "result/native/evaluation/profile/boundaries.csv": "bc1aca268b29200bd69219826cc48ddc1815ff3915e2e5f3409115b656bc3000",
+      "result/native/evaluation/profile/samples.csv": "f711ef7622d2996442f9b34a991ccd0ea19999bd60c6c15d7b9ca123988b4ace",
+      "result/native/evaluation/profile/progress.csv": "217f2c6d2383e09fdcf87587d25871e91ee69c867e1c57704a3f964fbe54a77f"
+    }
+  },
+  {
+    "id": "check-A20_T100-binary_nn-ordinary-1",
+    "files": {
+      "result/run.json": "99e5408a68809d2508a35df8bfc95c6adb6281c138e3c534bb6b69c6fe8fa634",
+      "result/observations.csv": "45ef398d22cb0c62e25a0d97067b4065913216fc88127a1cfa70722ba335d1ff",
+      "result/native/evaluation/Benchmark.csv": "898139e6ace2832a92b4a00d6133d1b531c22056cdc5001c31b3fc8ec5eb9bcf",
+      "measurement.json": "a9fee95d077dc22ab17a12aa4cc762f2eda78af412792e0cd2a016b90878dc11",
+      "input/case.toml": "13f2c13e8f3ded14f3ae1bfa188cddfa6026eb0012e17019cdab8be8b46f9a52",
+      "result/occupations.u8": "4b8f7b5eba39340f90360c83d181c07bb91af88961474135591ba5341ccc3d86"
+    }
+  },
+  {
+    "id": "B-A20_T100-partial_filter-detailed-1",
+    "files": {
+      "result/run.json": "ceab34269b8b684c615079b3c6bfcaad396dd0268909d75d92062f0e59bb5ba8",
+      "result/observations.csv": "4e572a7f11bf67e31c869b7a27209b74807d3fb5235a77fce109acaa5e66164a",
+      "result/native/evaluation/Benchmark.csv": "5d5d5f3c945d1c77df54b0bdb6af4f454c885e9f329e367d36a71cbc60c82e49",
+      "measurement.json": "7d418b2cde388ef968735299462918bf9469b75ffaebbba0435f9cffb6283cb9",
+      "input/case.toml": "641d64232e57e6aae71ded6f871aca02f80789b289757b922b1ddd439789682f",
+      "result/occupations.u8": "b1af08ae4b78da180fc05cb3f0393b3edeb05086a8d7dfd4abccc9a4a64cfabb",
+      "result/native/evaluation/profile/segments.csv": "b7964cc925f862596027246871fa04f552e8d3c5e8c9b7c3bd680340dc303fd8",
+      "result/native/evaluation/profile/boundaries.csv": "6e20fa409338f8fb0d8c2852add43fdef8a565566e9225d7666d435abc00e22a",
+      "result/native/evaluation/profile/samples.csv": "656989df408b405a833d55ad35708c70faeaebbc90d1ce06e9f757cfe15ec582",
+      "result/native/evaluation/profile/progress.csv": "94daf5b048c51cb032268cc2e8570b52422b08d531b6247bff8dca6de2cf2049"
+    }
+  },
+  {
+    "id": "check-A20_T100-partial_filter-ordinary-1",
+    "files": {
+      "result/run.json": "045b666b11bc078b13d0b435c3b1e2981150ca2722ca7a0c9afd0a561dbd8d25",
+      "result/observations.csv": "c6c8141054f5913c333496301c57f236828c549eaec6efe9347a9d31e3cbbdd0",
+      "result/native/evaluation/Benchmark.csv": "dcc262cb8e53bc8e380ccb6a3050f6d6ab863613e61db3d2bd1ee6c002fab65f",
+      "measurement.json": "a4ad3336cb545ec5cf2e13840e981a5a1eedaf7114a62480f3740126ee7da9ea",
+      "input/case.toml": "d4d4633dae05ac6c8c459751c2ebad9da5810414d7138e67f9ad1a9472d612f5",
+      "result/occupations.u8": "b1af08ae4b78da180fc05cb3f0393b3edeb05086a8d7dfd4abccc9a4a64cfabb"
+    }
+  },
+  {
+    "id": "B-A20_T100-rate_category-detailed-1",
+    "files": {
+      "result/run.json": "55f35f3c80a364f0119fea9d7dff12b927ae09ed161741f0909a0ab9ec8f392c",
+      "result/observations.csv": "5f97b4c690a60150fc7a223fadc680829690e531e4503e8a869d6b14c07760fd",
+      "result/native/evaluation/Benchmark.csv": "2078f67c4266a7f8012395c771d674ee741361fe62f4dbaf29c1312eb0325e61",
+      "measurement.json": "2a8ee6a7735c540967298a3050f07264e105f0122e9df9558aba8e7ba385dfec",
+      "input/case.toml": "62354ad6d022214add05c32ecba1cb76b76297ac8aedfd83e712ceeb48ae85e4",
+      "result/occupations.u8": "e07ec1fb919db15bab6e0f097449695a2265b1c6e72fa2f62c17cd152f5ef02d",
+      "result/native/evaluation/profile/segments.csv": "9a8760e3664543affbfbb1cc8c4299fcd1b08c0f309ec90934502acbd9f8422e",
+      "result/native/evaluation/profile/boundaries.csv": "93224d2849c8235481cf5e83516822ba1d7d6029743a0e8cca228023e50c7fa5",
+      "result/native/evaluation/profile/samples.csv": "271e90beaa37b70db830ef4d4fe2cfd431dcbae9fba0581b6d34797360f385f2",
+      "result/native/evaluation/profile/progress.csv": "b84c2392ce62c8ae29ffcfeca63c6b0045e1a25a89beb486f0ff4fc140beb010"
+    }
+  },
+  {
+    "id": "check-A20_T100-rate_category-ordinary-1",
+    "files": {
+      "result/run.json": "65f2c54f4ea863efca1c73ed0f19de29b0f13735a83fac0ee084ef547d58e466",
+      "result/observations.csv": "13ae92458edd9b7c7a92bc20892b50a86aa897fbb85af7deeed4fc4d37dac247",
+      "result/native/evaluation/Benchmark.csv": "39bd0297a0ac4fa5515b9fad4e70b3dc29b9b6b8e6a12d127102632ad0dbd005",
+      "measurement.json": "95a39413870e2e976e4207007377b6ddb05c11068a8006c5c831e37d6469f33c",
+      "input/case.toml": "3c0e43985a42ba03073a5b2193d7657509e3a9b449dac900bd2117485aee0023",
+      "result/occupations.u8": "e07ec1fb919db15bab6e0f097449695a2265b1c6e72fa2f62c17cd152f5ef02d"
+    }
+  },
+  {
+    "id": "B-A20_T100-exact_class-detailed-1",
+    "files": {
+      "result/run.json": "7b06a24868a69eff9db0d70f654348332d8f50adca1a310e33a0811060b1c078",
+      "result/observations.csv": "309d8b262eaabc19cf74714aef03bbb5250c3a789e28634270252c0244f67c91",
+      "result/native/evaluation/Benchmark.csv": "d7bc3d365211f8f9a4f6c02d81187fdedd9ce7137ea9f2c8c36ed72f401c0f36",
+      "measurement.json": "ee05c01c1d155355b1c7893c63864d8a226966e41a0a8b102087d2a0c35adff6",
+      "input/case.toml": "c7798b6fcd87660731a315c95c8208a7a0e86fa25ae571064043f9c333eee87d",
+      "result/occupations.u8": "b003bd590a32f558314b30f8b035ed36c96f0351bd9fc743da2b6ff8582bc915",
+      "result/native/evaluation/profile/segments.csv": "0eeb0f22fe7712d94451759345cf91eadbbd14ebab6f534fd80a2ae64414e6e7",
+      "result/native/evaluation/profile/boundaries.csv": "6a91aed23fa2ae288a7bfdce7bed043a8151bd8eb1da12feb8182c630e2b84c3",
+      "result/native/evaluation/profile/samples.csv": "9c691eb73c61ba808684e3d0d9585c69487887a25db02461454606a47925fa38",
+      "result/native/evaluation/profile/progress.csv": "03c9596a55eac169d39fe6be7565d535c84c53ecc2e9324dcd140914a95b65ac"
+    }
+  },
+  {
+    "id": "check-A20_T100-exact_class-ordinary-1",
+    "files": {
+      "result/run.json": "bb282ac8db957f96206c131a35a3f5205f9fb41e1f7bf5d5e17c0b77836f6b1d",
+      "result/observations.csv": "cc2d0f2f6684ab89acfaef2aead8b09e7a0289a7c8aba9faa88a13d2a86a65ad",
+      "result/native/evaluation/Benchmark.csv": "8d4de4303833836dec7cd5c6503f2c87a5e2a363d18fd849edf377f5cb8e53ba",
+      "measurement.json": "edcc088da0bcd68b5c1a963d84f31c41e3427cccf65e541bc1b9d639bde7561c",
+      "input/case.toml": "eafc9825b10e50756c1bd7e69d0d63f0eef65cfa4a4f7de4e48063248602cd98",
+      "result/occupations.u8": "b003bd590a32f558314b30f8b035ed36c96f0351bd9fc743da2b6ff8582bc915"
+    }
+  },
+  {
+    "id": "B-A20_T100-classical-detailed-1",
+    "files": {
+      "result/run.json": "ee4db739e8aa507d9f5d7e19e70fa83e3a1bb12acec2a02cd47201af18e5d457",
+      "result/observations.csv": "2f0fb48a935a08e291a2955a0859fa3eda21a7272e8dca3e84d22ae0ef7efa26",
+      "result/native/evaluation/Benchmark.csv": "dc33dc91f5b7d9a7bc61fa41084e985e2a008851d6d630bc7d9f227b3336294f",
+      "measurement.json": "bcdf0372d7b2325be96621c80eb07a4984f4de5b0c8f75813ef5bce69e11bc9e",
+      "input/case.toml": "fed58a8defc538d2b20b70a6549ff332ac5cca287161c178b489dc9256fff93f",
+      "result/occupations.u8": "47c7ae7300a41577d3eecaa5cea586ae4ef26d675b8a7d6959849fa20b6071f0",
+      "result/native/evaluation/profile/segments.csv": "691036d80e265c45908c470d2c76f2822b08bc748791c1de14e92c0cff95ec93",
+      "result/native/evaluation/profile/boundaries.csv": "8dab59e6b85ecd17eca914a9871ca956a0e666902f8a8d4355e38d565c02ac3e",
+      "result/native/evaluation/profile/samples.csv": "4ab77e5e9b43212026516f2f8fb501797af194cb2fffb45457a8536b1f73e24f",
+      "result/native/evaluation/profile/progress.csv": "13238ff942bfb58721e8e55c184fce17cc52a82811c7d7c314ee5b1637b223f1"
+    }
+  },
+  {
+    "id": "check-A20_T100-classical-ordinary-1",
+    "files": {
+      "result/run.json": "966a6c90c797ad555d4b9f6478c408cb7dc94532cdc3bdeca8650efebbb94582",
+      "result/observations.csv": "b740b1ddc15c5ffdc2515a500026aa1e4524aa7d077ee43429354384bde59233",
+      "result/native/evaluation/Benchmark.csv": "e77b4d4c262df43ae8919dc2b63175192b41bfe6e27910113608eac81c7b3fee",
+      "measurement.json": "098396277a87ecd592f13cf504a4ec37552800ea4607d9208b10fb4c7df05329",
+      "input/case.toml": "413047f76cf0400aa86fe636b0b7cea1bc0bc12a4cae90f73116cd78b693d313",
+      "result/occupations.u8": "47c7ae7300a41577d3eecaa5cea586ae4ef26d675b8a7d6959849fa20b6071f0"
+    }
+  },
+  {
+    "id": "B-A40_T050-binary_nn-detailed-1",
+    "files": {
+      "result/run.json": "2ccbb4e7899394b18011fba4466dd42a367815a6e22f1fbbac7cb679a574540e",
+      "result/observations.csv": "203ce26cde7eae767925d5847f4753546fd0638b53f967bae3f07203ed1c1e39",
+      "result/native/evaluation/Benchmark.csv": "0192dd143a65130046325b6a8122eebbcaf87fbc258b4112c3958501d933b3df",
+      "measurement.json": "516aaf7e1b367be0ef1e46b3ec191f32bda2920f46fbe0e59a725c25137deded",
+      "input/case.toml": "a14a11f328a37c4292f942592c25ec825ffd8a39d49d1be2b0a74755f0882c0c",
+      "result/occupations.u8": "ff80ebc7cc4c2348720190942323a8a76114975eaed60a5038ffd147132652b0",
+      "result/native/evaluation/profile/segments.csv": "4a4b80b9f5a414f9f16cdcfb62c90abdf8de873880f7fa6f24a58005a8b60cad",
+      "result/native/evaluation/profile/boundaries.csv": "2aeec0fb61a1741eb7dd882fa38ed6f6dd002a9cd2402a4ad81aa9bef81d92b6",
+      "result/native/evaluation/profile/samples.csv": "277c258f608890767caeefc201542550292b047b9d9f2e29b35c9db32be8bd24",
+      "result/native/evaluation/profile/progress.csv": "d96ca075bff95207b77347af748c6a39421414d5d1a45e3b45950a92ddf6f13b"
+    }
+  },
+  {
+    "id": "check-A40_T050-binary_nn-ordinary-1",
+    "files": {
+      "result/run.json": "a13b241b78b045548bc9561b22f1770a6041d2e12d1c0e138d9198f58aa1b1ea",
+      "result/observations.csv": "e1252423d45373fa176d127b59b21de317f685b6b90ae160aade32ce46014c92",
+      "result/native/evaluation/Benchmark.csv": "78aa8559efbc3abad371707861225e4e82e05b2ef3b59389d025fbe631fbf477",
+      "measurement.json": "da7920a82f2c0a2dfb90eccde0db51347b91277fe19025ed21a12e519c7c96f1",
+      "input/case.toml": "2a5c32842c3e2454f361276948a41ee88bbe8eded5a0f4d4a82ececd9cc0b0fc",
+      "result/occupations.u8": "ff80ebc7cc4c2348720190942323a8a76114975eaed60a5038ffd147132652b0"
+    }
+  },
+  {
+    "id": "B-A40_T050-partial_filter-detailed-1",
+    "files": {
+      "result/run.json": "12079ea7e04caab7ba8cd222c5167bd9c1ceca2332a42259f3f7ed597a615a58",
+      "result/observations.csv": "e6634656296c1d869085d5a2bf45d4b1c66284b0d94933e8132cea7fd5f80ced",
+      "result/native/evaluation/Benchmark.csv": "4a1bf46c96e5ba3edabcc3b3bb77b8221c9b63cadce060926a63ed891dbeb57c",
+      "measurement.json": "e25a459a9c55641a40d1d3af45fb2fc9232cb73111932bf7138b2ea1a7b5264a",
+      "input/case.toml": "fdf3c217d52c4f4a9b59b033d209c22835d47e174864419823f53fda74caca52",
+      "result/occupations.u8": "0ffa815fd0156885f89ddfb76248719dc3e0cf591eb5a275970cd3af81931bb9",
+      "result/native/evaluation/profile/segments.csv": "2f70d2c6e174db4fd2e03d7e2087e0d966d48c2804f9862e61515b0bb2cedfc6",
+      "result/native/evaluation/profile/boundaries.csv": "c09f3dc0c4e3b60118e5ecb9920a3846656235236041b9962c4615e8d63e447a",
+      "result/native/evaluation/profile/samples.csv": "ce1eae7e56d3e0f677ab35789f82a593c71cfd80a50b8ca6ef334a93f770b977",
+      "result/native/evaluation/profile/progress.csv": "ae191e4359c88c2e085843a376a8b4f33358bd38e801af8aeb8cc0cd7f57e37e"
+    }
+  },
+  {
+    "id": "check-A40_T050-partial_filter-ordinary-1",
+    "files": {
+      "result/run.json": "3ece1da94f8816311fd0bab34a685dee4156b38b8393757fa796d211c0b5c390",
+      "result/observations.csv": "08401039d36fdd7eb6ca8994ca2021b84ed04df56fb89932288197938a7f9717",
+      "result/native/evaluation/Benchmark.csv": "84e8c3f2ed2fa1f28c6be3493ea760a3319931fdc78b7909c0931f4d312dab2e",
+      "measurement.json": "153badd6ae12303749be91e3cd7235127f9fb152ef6bbe348744884e3ec2476a",
+      "input/case.toml": "e344c3f38813a4175c456ec2a69eb1eb964727bcb9448a3ee4862b86fc62672b",
+      "result/occupations.u8": "0ffa815fd0156885f89ddfb76248719dc3e0cf591eb5a275970cd3af81931bb9"
+    }
+  },
+  {
+    "id": "B-A40_T050-rate_category-detailed-1",
+    "files": {
+      "result/run.json": "fffd79566208ed621d86a884a6e5596ceba35629e53911a3ad0a235f619796db",
+      "result/observations.csv": "8035db27ddf8d1533e3e68b80ca8f42fd3293c50f388a2f190bc3256550c8877",
+      "result/native/evaluation/Benchmark.csv": "39476a7b38dea3938eb4193b4f7a740a162a259a8f579ff26b6483b01b4b30f5",
+      "measurement.json": "52d2d52de8076328e066d4de1805cce895cae5abe34e26651683b703bcde9464",
+      "input/case.toml": "f12a029e747c7fe75c410025d97da83621524e7f31cde94438006419d1a70db6",
+      "result/occupations.u8": "5c884eea19d5e6cdbb253de6fe006d08521b694f307ad3cacac06c45f63bab75",
+      "result/native/evaluation/profile/segments.csv": "df68ec676222e9a7a2b17c2fbceaf40070e4130bf75f5f25b6e1c1eb1ba17214",
+      "result/native/evaluation/profile/boundaries.csv": "c01c8ac5f8d0d9707ebf180a1575ec71dc5d7ac0c5c1516f4d313e561a40b1a4",
+      "result/native/evaluation/profile/samples.csv": "1426be6196ef34112ffaaa926f82be468c19e43efcd7fbe06cdb30955f3fe712",
+      "result/native/evaluation/profile/progress.csv": "bdf5290d003c46c34e84474c5e097f4e7703b769dae7534f037f79fb90f56a1e"
+    }
+  },
+  {
+    "id": "check-A40_T050-rate_category-ordinary-1",
+    "files": {
+      "result/run.json": "5a2a4efe7eab735f5a52b6d77c2284135f2d1c1dc23866d1739a485188483fdb",
+      "result/observations.csv": "6359e9e31bb3ab041bc633b29e4ddd94c0ec325dd2f153013db960cfb5ae1dee",
+      "result/native/evaluation/Benchmark.csv": "c1f698fe6650262fdacbdc5c031ccb2194bbc233a2dfe7b8df31da1f6e8095f4",
+      "measurement.json": "a2bd4bbc116dac82737f09b4abf36129d9207c1b5fdfed205219bf761cf58261",
+      "input/case.toml": "ab081c9c657cb2400b1c08a4b77ab80eddfb54cccd3b1bf85c2cdaeb00f55245",
+      "result/occupations.u8": "5c884eea19d5e6cdbb253de6fe006d08521b694f307ad3cacac06c45f63bab75"
+    }
+  },
+  {
+    "id": "B-A40_T050-exact_class-detailed-1",
+    "files": {
+      "result/run.json": "b1c0bd106f8a29d24c33d0094c760419c6bcb0061625a245ce385ff88fc85799",
+      "result/observations.csv": "d562dba6d236101751f3139d2e18820e1a61cdd58833ca441ebe386040c57cdd",
+      "result/native/evaluation/Benchmark.csv": "5e41a10bb8e17cdfef76f51b9e1c52fe6c98c2039863065a0e8223db0ec0a6ba",
+      "measurement.json": "64a245d7cf8c2aee62601d6a7fec2d49b459a07f3e6e13886133dd20742d51c9",
+      "input/case.toml": "161d499d1da4fc6c0312fe359675fe40e0e4ed1c4de2e51a10301c73f70aa533",
+      "result/occupations.u8": "08c0786a7c4502c636b158c9bee53560a108f12bc016d9349aad630ff46ad97d",
+      "result/native/evaluation/profile/segments.csv": "405d8fb32ac03370dcdde58270d3896b72004d358ca9b16691cad0e90832160a",
+      "result/native/evaluation/profile/boundaries.csv": "183acd34c274b77776b6493eee6f3c8bd307ea773d8b76564dabf1a704beee80",
+      "result/native/evaluation/profile/samples.csv": "24051cb9a983de53933d0a4ea45350cee166490ec8515a1dc3afc02fff20abdd",
+      "result/native/evaluation/profile/progress.csv": "09f1265856181bd3557fbf7e262aa007c48890d55a6d1edc25282f5e7aab823f"
+    }
+  },
+  {
+    "id": "check-A40_T050-exact_class-ordinary-1",
+    "files": {
+      "result/run.json": "e483942dac60a07be3f2a076e8a1d3f530e7b5e43ca2c1e5a7bb3610935c1a32",
+      "result/observations.csv": "872808d75546227e3ca988e30a4a01e3b5771b7ff7881597dd8614720fffc49c",
+      "result/native/evaluation/Benchmark.csv": "94d031d7deb1b46151f966f671ffcad82f166a60bb82470502c5468f6848189d",
+      "measurement.json": "e1b31581b6d66f0c6dc1fd5e8bf67a4a721ba982a11e18fa58b89f1bee7086d7",
+      "input/case.toml": "ca25af069050243d5b7da914630719dc904c81256448f08a68a98130003c82b0",
+      "result/occupations.u8": "08c0786a7c4502c636b158c9bee53560a108f12bc016d9349aad630ff46ad97d"
+    }
+  },
+  {
+    "id": "B-A40_T050-classical-detailed-1",
+    "files": {
+      "result/run.json": "7c3fef246c11763a07aea24bc4a14f7763bd998210e966e056a530bf560d7f12",
+      "result/observations.csv": "35c308ca77e427a5eed379bfa38b163404a4a6e7f52eb6289d82e046150b2cd3",
+      "result/native/evaluation/Benchmark.csv": "563fbe9f7a2df7f1d71f43c990d66aa1834e0cd2559d6ed8b2c344bfdd437808",
+      "measurement.json": "92d780831801222ce768fc9d707a3d5759fbf970db55f93127b5304ce71fe684",
+      "input/case.toml": "6fa38df2a47fe5d78be7fa48c675249a52c18a04c79a92470e7831947cf0a47f",
+      "result/occupations.u8": "81f3cc2d1f63d8c5a6d92f2ab4d3a42331a8d3f4a979e3b79ae4e5b3481c1c8a",
+      "result/native/evaluation/profile/segments.csv": "91d6ff02cb45b8ce0ac6303ee6ce7661c36de169a9740b96a8c9d6a28a5c1009",
+      "result/native/evaluation/profile/boundaries.csv": "87438bdfddad31af7a8d820e6602b357f8a7354566844b5574978de8a4cfd4da",
+      "result/native/evaluation/profile/samples.csv": "c2421308543bce59ef0ff27e56109877e3763e6a70b78978da5f69c789162374",
+      "result/native/evaluation/profile/progress.csv": "38511d49ef7f6f97e6bc13823388fc85b2d8235bf46888ad9f98136796112838"
+    }
+  },
+  {
+    "id": "check-A40_T050-classical-ordinary-1",
+    "files": {
+      "result/run.json": "e6a2272e50947abb587baf5810133edf5c1e816bcce1a16c2377a184d2a7d1dd",
+      "result/observations.csv": "0936b44063b4501776862580692082ecfa3192708d5997eabd7d41b573828fa4",
+      "result/native/evaluation/Benchmark.csv": "10943358f8ed39780e64bca4376cbf7601ddac41e7ef9b6ef6ac4c133d02ccdd",
+      "measurement.json": "e88d42e0f1fc673c2867d4f06da09b7adee32b6f766d1aa2214316e6030d001b",
+      "input/case.toml": "4ce0c2c410990d7d71955398f6ffaa0d11de858003908d1bdda17ef60615ce4c",
+      "result/occupations.u8": "81f3cc2d1f63d8c5a6d92f2ab4d3a42331a8d3f4a979e3b79ae4e5b3481c1c8a"
+    }
+  },
+  {
+    "id": "B-A40_T050-generic-detailed-1",
+    "files": {
+      "result/run.json": "95f34a8de114cfb18e41df244963a3fbd6c4faf9d0bd708fd7d440397454d8d9",
+      "result/observations.csv": "30680cf7848f0703781cfa4eb3053a5c78899af8a2b3d814d47cabc54351fbce",
+      "result/native/evaluation/Benchmark.csv": "825ab6fddbffeae4cdcab67adccd7b941aba8d59ead935375c1b6967a39ca62d",
+      "measurement.json": "1c021cd414c32a1513defc0e0aaafcb542453791598b5289fa5007b7ebaa1647",
+      "input/case.toml": "bc213ec86f2551bdbaf6c9ebab254d564e13d23931c82b1dda9e78d34b12f662",
+      "result/occupations.u8": "ff80ebc7cc4c2348720190942323a8a76114975eaed60a5038ffd147132652b0",
+      "result/native/evaluation/profile/segments.csv": "09ce3b54d9b4ec4426a810add55898b97ae48c36fca7f9baa6809c424ca1771e",
+      "result/native/evaluation/profile/boundaries.csv": "d30be767d2ab0491d1dd3ce4f730c06aa15ae80ea4a05e3f41edb98249457168",
+      "result/native/evaluation/profile/samples.csv": "7207a0665a3a9839550cb41925a61a703726e1112ff803278474aaac3a676444",
+      "result/native/evaluation/profile/progress.csv": "fed9f24b03a257174258076590fe9af20f396891782dbaeccab777e906ff703c"
+    }
+  },
+  {
+    "id": "check-A40_T050-generic-ordinary-1",
+    "files": {
+      "result/run.json": "1807798462082aeb5b37d15e176ec7a1ba94becfd9b8e9cdb3566e6e845d6791",
+      "result/observations.csv": "5f1a066e521755f930d0b198d99f65d7312e98bdff2e19cd1b09bd52db97be2f",
+      "result/native/evaluation/Benchmark.csv": "fd101d88f0161e33fb98710b32b42df3e2fb8775b627a42cf16f1ca0ab05a439",
+      "measurement.json": "22b8c6c337758e849caec7a2de470274955ad55b117ff620da1b8c404371b3f5",
+      "input/case.toml": "3eb3245f3bea551e771903924ea3339245fe99f736c9e1c509b9cbcb2d42c11d",
+      "result/occupations.u8": "ff80ebc7cc4c2348720190942323a8a76114975eaed60a5038ffd147132652b0"
+    }
+  },
+  {
+    "id": "B-A40_T100-partial_filter-detailed-1",
+    "files": {
+      "result/run.json": "a33104c31370b8336b1bfd7aaa7ed060b6d35729772486bd91bf693fe232bcf9",
+      "result/observations.csv": "6c5b1c734db6aa4fb404b1e9b89fc0481b2bf3486118bbe32e71023282ed2998",
+      "result/native/evaluation/Benchmark.csv": "42a0a458ab34cb6b44bdd9e2eb4706582190a405800ea6fcbefdc7298b072a81",
+      "measurement.json": "d5fa892e2f9a4c24c91d709de7d5dc2a7e7313365869f6416cd464665d251bf1",
+      "input/case.toml": "641d64232e57e6aae71ded6f871aca02f80789b289757b922b1ddd439789682f",
+      "result/occupations.u8": "fb92e32a6a2f9b529a2975d0a55a979f77816b417e203d3669e4e6b8da8313ec",
+      "result/native/evaluation/profile/segments.csv": "e32836fcdf9241c47321254ce2c88c472aeab319099f1da6d31e7bc8bf5bbbdc",
+      "result/native/evaluation/profile/boundaries.csv": "dabe44a34ba5c1ab706ac8aa6594dffeed11deee135d56eb73a86ae342a32159",
+      "result/native/evaluation/profile/samples.csv": "f3e871675fd42d5ee787d658ce1d7d19fd297a678dae499f1d2c7070b02bc846",
+      "result/native/evaluation/profile/progress.csv": "5cf5c8e7042bace6c8be2c6a58b1221ef182dc13902e4337977d5ae6b65259cc"
+    }
+  },
+  {
+    "id": "check-A40_T100-partial_filter-ordinary-1",
+    "files": {
+      "result/run.json": "cf405e3d10f8cd379460cb56e84a0a0378b26f0d74280b25b6b00091a4beebb9",
+      "result/observations.csv": "abbad189e142ce5b8b6e5f00ba68150d7ed5baaf1cec809b47c5756cbbaf9613",
+      "result/native/evaluation/Benchmark.csv": "5e7669bcf6d7678afd7f89dde8ce6c835f472235d0734a72c2553ffac04f8513",
+      "measurement.json": "74f2437a15e1b5b10743bb62733b7987b8ee9a51ca3f892d5c0b3a0a7797d659",
+      "input/case.toml": "d4d4633dae05ac6c8c459751c2ebad9da5810414d7138e67f9ad1a9472d612f5",
+      "result/occupations.u8": "fb92e32a6a2f9b529a2975d0a55a979f77816b417e203d3669e4e6b8da8313ec"
+    }
+  },
+  {
+    "id": "B-A40_T100-rate_category-detailed-1",
+    "files": {
+      "result/run.json": "80fda5b2ca1a06338a9a09f8d4bef75e9b47fa381d16707bf3f1e5a4ae7f3e6e",
+      "result/observations.csv": "ccdc8da6718fac7fef4859bd02343fb01352bf0987a22d7dceb6d21d1c0163b0",
+      "result/native/evaluation/Benchmark.csv": "56fa2aee5a19de83cfdc3335234ffedc0808e1c3ea59295faf0eb5effcbf25c2",
+      "measurement.json": "f20f840fd712c38d9c693c6c649b5065596899227407f3f78658de4e69a5e7b1",
+      "input/case.toml": "62354ad6d022214add05c32ecba1cb76b76297ac8aedfd83e712ceeb48ae85e4",
+      "result/occupations.u8": "fbcc1b18813a15fee74ed84b66afd074fa693321b66b14210f5c4cc789f3f1d5",
+      "result/native/evaluation/profile/segments.csv": "48b0fec354e633bc8de69acf788fe21d0303eaf98a6c62e864b2448e9d61a133",
+      "result/native/evaluation/profile/boundaries.csv": "04268397ec706360369571b8ff95b59bbf901f9c4d2216050c732333a22f65ef",
+      "result/native/evaluation/profile/samples.csv": "0675e5096b075014080192382b9180c65142f0016b60cb7da6ab0ae6028efd80",
+      "result/native/evaluation/profile/progress.csv": "60eff734c3abd203c062638b1baec3649ac95c61a8f42f3f62851a05a1076eb5"
+    }
+  },
+  {
+    "id": "check-A40_T100-rate_category-ordinary-1",
+    "files": {
+      "result/run.json": "584e11ecf290c0f44dc0ea25b12b02d08a0d447e43048d9dd774353843685989",
+      "result/observations.csv": "0fbe37d3366cb14f602c941ee2c4855cc7e9bd92e9f680ba04abac80042fc0ee",
+      "result/native/evaluation/Benchmark.csv": "537aa25eb4664dd740b3a87c5ebc19febc9c78d3cb5cbb4cf5092fb3cc56f93a",
+      "measurement.json": "368149e03c4a16b78094f73468c73a3e7c66fa4b35412e85d04644f5a3ef523d",
+      "input/case.toml": "3c0e43985a42ba03073a5b2193d7657509e3a9b449dac900bd2117485aee0023",
+      "result/occupations.u8": "fbcc1b18813a15fee74ed84b66afd074fa693321b66b14210f5c4cc789f3f1d5"
+    }
+  },
+  {
+    "id": "B-A40_T100-exact_class-detailed-1",
+    "files": {
+      "result/run.json": "7e4fdd0e25dd7c8b973edc5a59eefb16090e9572c3afc995723d09a7360de120",
+      "result/observations.csv": "e394092db5bc574cf3c397b107d9c192ae0f074677bb4da73a26c16172918816",
+      "result/native/evaluation/Benchmark.csv": "30bcf92cdf7c43e7e1eb2258fe4ccd8fc7ffe13fff322097487f92292074bbf7",
+      "measurement.json": "a44e415bf5d99a915550e6f08827d1e3db4d86e0a564e3e059ce674e08ea122e",
+      "input/case.toml": "c7798b6fcd87660731a315c95c8208a7a0e86fa25ae571064043f9c333eee87d",
+      "result/occupations.u8": "a568649b14bcb0ae30174a5c363ae177545843c38987867e3e9235decce5a46e",
+      "result/native/evaluation/profile/segments.csv": "7091313c16ca5f7b69d428bec427a1bf5f15c2f9ff08997cd080cecbe17899fc",
+      "result/native/evaluation/profile/boundaries.csv": "e79e8c0728eac5b4c5c0347afc1b624f0765908d1d51aeeacd325044e599a6f7",
+      "result/native/evaluation/profile/samples.csv": "f0e5a69df4b6d7f7c1ef7f202c1300299a45012eb1326eafb129fd3d13bbb109",
+      "result/native/evaluation/profile/progress.csv": "6541461423df59a71666a96d7aac989e71e870f2cb44bef7bea1e3d7d6aa54ef"
+    }
+  },
+  {
+    "id": "check-A40_T100-exact_class-ordinary-1",
+    "files": {
+      "result/run.json": "6bac1133df8ed423c688ad68e98333fc08c82d9e31e4facb740d7ade79f4f773",
+      "result/observations.csv": "c9795039ae59191f75aca7f1956810e6f46f7aa3612b76121b55c44676c576d1",
+      "result/native/evaluation/Benchmark.csv": "dd7e17d0fa3b1d725db6e19bc4a77eddee435b5e2096da6ce257fb201173a685",
+      "measurement.json": "c1ba4cee3865828c00a4ed9f521277f8bd7b886c82c833ecda2c75d47aa57d8d",
+      "input/case.toml": "eafc9825b10e50756c1bd7e69d0d63f0eef65cfa4a4f7de4e48063248602cd98",
+      "result/occupations.u8": "a568649b14bcb0ae30174a5c363ae177545843c38987867e3e9235decce5a46e"
+    }
+  },
+  {
+    "id": "B-A40_T100-classical-detailed-1",
+    "files": {
+      "result/run.json": "d26d13a9e571d7140c1ceef05f2b5403996a793f3f524205134e4ad048d811bf",
+      "result/observations.csv": "5b2f62027e1009eebdd8558516289987501a3b1c3c9b878534bfe1cb71cfd632",
+      "result/native/evaluation/Benchmark.csv": "55b11133a632947975e34a9cdf16d0986b7e803dbf3060a289388679032c76af",
+      "measurement.json": "126dde029ce805d7d208b9569093d6f74f4a81611e1d6c614ba9d0be55e597c2",
+      "input/case.toml": "fed58a8defc538d2b20b70a6549ff332ac5cca287161c178b489dc9256fff93f",
+      "result/occupations.u8": "3b08e9695836643efc88b47f0a6dbf583c3b20daca523250078bd161d7eac419",
+      "result/native/evaluation/profile/segments.csv": "cfd84ef8afac0a4287297e16cb50f32e40b7196533b528de99208b8ac5026de8",
+      "result/native/evaluation/profile/boundaries.csv": "1d889de09cd0eb47fd2096a63a412b9fe9d6c2903f55e2a515541d246a1b1b8d",
+      "result/native/evaluation/profile/samples.csv": "6a4234c16ac812013a8c27be3fa2c19fd0dbcdc9cf5fe1bd19524f7841301e98",
+      "result/native/evaluation/profile/progress.csv": "bfd1d6f6695a3bbaaec9d2d645d9164685705f31eed95aa1bc72b5858b8934f5"
+    }
+  },
+  {
+    "id": "check-A40_T100-classical-ordinary-1",
+    "files": {
+      "result/run.json": "7549028e1a74c7ebccffa617727df85f6be4fef88db4de859fcb462e4d0e2934",
+      "result/observations.csv": "745a1854b4f267b670fec99b07e9305816cdf83900f37b5c4547037d4679e624",
+      "result/native/evaluation/Benchmark.csv": "d814c2ededadf90b1b431584295df8ca9baeaa6ebf047e2ba396d62d08083576",
+      "measurement.json": "cd019d00188e9c31ba1465a69060a77cd5c6d89ed411526f638494f7c1ba3783",
+      "input/case.toml": "413047f76cf0400aa86fe636b0b7cea1bc0bc12a4cae90f73116cd78b693d313",
+      "result/occupations.u8": "3b08e9695836643efc88b47f0a6dbf583c3b20daca523250078bd161d7eac419"
+    }
+  },
+  {
+    "id": "B-A40_T100-generic-detailed-1",
+    "files": {
+      "result/run.json": "298e2f0e52573d19ab0311b0eafc2bad8c05ed4fdab1d1168322f6c4d9c52840",
+      "result/observations.csv": "db9835832e60b02ceaee163ff6fe01c4b364d8da60d22ddd49395ee787de41b5",
+      "result/native/evaluation/Benchmark.csv": "6e1e38391703fbc769aaaa91e4b4e40f2dfac4ac34710febcce81e5432a8249d",
+      "measurement.json": "53162b38440c1783790d60596e28aabec594aae10927fedfa744efb0504ded8e",
+      "input/case.toml": "92ee28879abf4ae1a81f87a4188e42bf32673ce2e874f86030c194fc3cc84fa9",
+      "result/occupations.u8": "b2cb4c18e0a8da8853d3d21fac1823c7b235e1ed035a33dd3f35616ef80e787b",
+      "result/native/evaluation/profile/segments.csv": "8950e08a008011b3f171ffabb1b9c550d808fd5d1823bcd8f40f50d74fbe77b7",
+      "result/native/evaluation/profile/boundaries.csv": "500ab78a5821672fb3fcb9d5be1ff92598ef2c28658fdcc4016b7aa6a33c89f1",
+      "result/native/evaluation/profile/samples.csv": "b14f36f4ad85fbc38d482308b2d5ac6926bc91dc587dadc7920c8819f79f1a7f",
+      "result/native/evaluation/profile/progress.csv": "dd9b949c893bd66ee09462ef3b3eb16e50dca0a9cb0f633da38ed1724a9de9d0"
+    }
+  },
+  {
+    "id": "check-A40_T100-generic-ordinary-1",
+    "files": {
+      "result/run.json": "29b6859dc6d890c19e21f9d01c7e05809654cecbdcd0f6c59e842570fd18e4b0",
+      "result/observations.csv": "149ffb789858b9e8bcb1fd7fed85cdd3124c3285054908b7dfa933e85baeac32",
+      "result/native/evaluation/Benchmark.csv": "8f1e52588944fea2733cd8cb51979a0db46a84cd76db602015acc466d0acd22e",
+      "measurement.json": "a10f60c7d99007d759537038901751571139a4a7fc5d8d6c42b7ec0d98cf69b5",
+      "input/case.toml": "98878bed41779ff196e0f778c68926effd2d0f702078aae5fec8ac1503c3d4a6",
+      "result/occupations.u8": "b2cb4c18e0a8da8853d3d21fac1823c7b235e1ed035a33dd3f35616ef80e787b"
+    }
+  },
+  {
+    "id": "B-A40_T100-binary_nn-detailed-1",
+    "files": {
+      "result/run.json": "fd2ec386d06a6d500ad9a3632e1095ff64f3da56f0630dc38fc02c77508afc6a",
+      "result/observations.csv": "58900e6b99a37f514efc8ecbd3da04110be556a0daa55094ac549e05889a6f7c",
+      "result/native/evaluation/Benchmark.csv": "2d3aab4695301796c9e43193baeb1b53c809f9def08086d3f322cd28f68faef4",
+      "measurement.json": "5e81955085f3164680208ae1c05565d8be77a2ea1bda30b665f2f9ea1f9aab78",
+      "input/case.toml": "bf9b001fef24fe16c8bf1d3f364d779878cd48f39115ef72008f5e3e1c0f20ea",
+      "result/occupations.u8": "b2cb4c18e0a8da8853d3d21fac1823c7b235e1ed035a33dd3f35616ef80e787b",
+      "result/native/evaluation/profile/segments.csv": "a4b306abf91def99b1347c9cd50d63d90391fe19134187bd461ecc8bb83f37ed",
+      "result/native/evaluation/profile/boundaries.csv": "a7e002412327dc302f778e4a9c8873c16b3670051e866a23d412cec2089b23e5",
+      "result/native/evaluation/profile/samples.csv": "2605484f1e817a207d6d2cca370bbb2641f4995cf44afdc87efa65d83e327c85",
+      "result/native/evaluation/profile/progress.csv": "8f473c797d625de3d1a6d840ff8d5a2522e860a1e341480a0cdd02a932d3543c"
+    }
+  },
+  {
+    "id": "check-A40_T100-binary_nn-ordinary-1",
+    "files": {
+      "result/run.json": "2b3bdbd11d144c7647627ba7753b3199b6f0e8d0d5e1fd45faeebbb1f9e57559",
+      "result/observations.csv": "78cac65de2de2978db1ea7a97189b5b736a15a42f007dd5267fc7422144176fb",
+      "result/native/evaluation/Benchmark.csv": "4e415ea44848a467e02b96fee2a4e95c40be50dd5c15c90a7862805e0b7e74e1",
+      "measurement.json": "5f421bfa77fef682e1a3a2bd5cd91714093fa7306d39f83501afee5f730345ea",
+      "input/case.toml": "13f2c13e8f3ded14f3ae1bfa188cddfa6026eb0012e17019cdab8be8b46f9a52",
+      "result/occupations.u8": "b2cb4c18e0a8da8853d3d21fac1823c7b235e1ed035a33dd3f35616ef80e787b"
+    }
+  }
+]

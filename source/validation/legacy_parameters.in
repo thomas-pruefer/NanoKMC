@@ -1,0 +1,12 @@
+   // Seed=6;
+
+   Seed=  13  ; trailing text
+Seed=999;
+Sentinel=-1;
+Empty=   ;
+EmptyQuoted="";
+Quoted=" two words ";
+Tail=no terminator
+DisallowedSpace = value;
+LiteralQuote="a;b";
+IntegerPrefixSuffix=7;

@@ -1,0 +1,28 @@
+{
+  "frames": 236,
+  "replicas_by_L": {
+    "16": 4,
+    "32": 4,
+    "64": 4
+  },
+  "bootstrap_resamples": 1000,
+  "bootstrap_seed_base": 2602,
+  "first_zero": "positive to nonpositive, linear between integer shell centres",
+  "plateau_criterion": "terminal window spans factor >=3, >=3 observations, final t>=3000, peak-to-peak <=5% of mean",
+  "fit_windows": [
+    [
+      50,
+      500
+    ],
+    [
+      100,
+      1000
+    ],
+    [
+      300,
+      3000
+    ]
+  ],
+  "fit_ell0": 2.5,
+  "fit_t0": 10.0
+}

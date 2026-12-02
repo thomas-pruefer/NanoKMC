@@ -1,0 +1,25 @@
+{
+  "groups": [
+    {
+      "L": 16,
+      "replicas": [
+        1
+      ],
+      "until": 100
+    },
+    {
+      "L": 32,
+      "replicas": [
+        1
+      ],
+      "until": 100
+    },
+    {
+      "L": 64,
+      "replicas": [
+        1
+      ],
+      "until": 30
+    }
+  ]
+}

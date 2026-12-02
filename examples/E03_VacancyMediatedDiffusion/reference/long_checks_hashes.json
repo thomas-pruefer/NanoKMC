@@ -1,0 +1,226 @@
+{
+  "long_B200_s01": {
+    "spec": {
+      "id": "long_B200_s01",
+      "group": "long_B200",
+      "cells": 5,
+      "B": 200,
+      "V": 1,
+      "ratio": 100,
+      "replica": 1,
+      "initial_seed": 2120000,
+      "seed": 2420000,
+      "mcs": 1288831
+    },
+    "inputs": {
+      "case.toml": "83a8c4ca4cfac549ce6234fe6362520cf8e6d34fa7370b21684bd0f05e797753",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "0361362fd8f0d69dc998e16a578189ab84b13226483dc00f1a02744592acc8c9",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "c9315cc351eea852f99d8341e78ac2dbe58033971ad0b5036edc1f117e3e385a",
+      "occupations.u8": "2a4e40d6b41e345f543d995e995f950128adf2457a533302a24e0b36957a9e09"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 1054287,
+    "selected": 2577556,
+    "attempts": 644415500
+  },
+  "long_B200_s02": {
+    "spec": {
+      "id": "long_B200_s02",
+      "group": "long_B200",
+      "cells": 5,
+      "B": 200,
+      "V": 1,
+      "ratio": 100,
+      "replica": 2,
+      "initial_seed": 2120001,
+      "seed": 2420001,
+      "mcs": 1288831
+    },
+    "inputs": {
+      "case.toml": "487220bf3c85f0b9f84b96f57a7f6f56b012d3907e44be68060843e81b960e05",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "204528b0ff8db1e5d90d70017e07d23b756bbda89c75744b502fc5736a852fea",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "2825acb5039d4f629e4e095d9529089181ed7e1481264ccdb5f85cde76b53840",
+      "occupations.u8": "526de3b3b944f48b6d96492253a4526ae6f17d14640f8f93e9bfd9e414671d65"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 1052920,
+    "selected": 2579077,
+    "attempts": 644415500
+  },
+  "long_B200_s03": {
+    "spec": {
+      "id": "long_B200_s03",
+      "group": "long_B200",
+      "cells": 5,
+      "B": 200,
+      "V": 1,
+      "ratio": 100,
+      "replica": 3,
+      "initial_seed": 2120002,
+      "seed": 2420002,
+      "mcs": 1288831
+    },
+    "inputs": {
+      "case.toml": "70fefbb0a88a75b23a661df92555d0fc6299ec90393611227a170be02cdada11",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "aa443d6cbe7bc1f510d909330469fdf56aa1615376de13b27985f1efdb7d71df",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "5400f755771d8cd438da0cbd587ee0651fafc565e5319ea4e7db77d5fd9bc181",
+      "occupations.u8": "1050b7e69bf253417433e2ff55daefd20563e87de72dfb00bc2e77f48542f576"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 1048058,
+    "selected": 2576598,
+    "attempts": 644415500
+  },
+  "long_B200_s04": {
+    "spec": {
+      "id": "long_B200_s04",
+      "group": "long_B200",
+      "cells": 5,
+      "B": 200,
+      "V": 1,
+      "ratio": 100,
+      "replica": 4,
+      "initial_seed": 2120003,
+      "seed": 2420003,
+      "mcs": 1288831
+    },
+    "inputs": {
+      "case.toml": "5b59af1c85214fa13eaca7e61f83cdbf656e9c1896905dd9f60825811c55e985",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "15e28e0299a22877c3900d58aecba9b4ef4c32482fee626d8f10fe31fd221dbf",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "ab172ce76b8d31229413a0c95a936e89fde55c1537d037d7fea7bad6b9180e58",
+      "occupations.u8": "35cba7460d102a116a2f6f08bb2c6dde453e803726cda28054d034d565a5115f"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 1045241,
+    "selected": 2576691,
+    "attempts": 644415500
+  },
+  "long_B450_s01": {
+    "spec": {
+      "id": "long_B450_s01",
+      "group": "long_B450",
+      "cells": 5,
+      "B": 450,
+      "V": 1,
+      "ratio": 100,
+      "replica": 1,
+      "initial_seed": 2145000,
+      "seed": 2445000,
+      "mcs": 580745
+    },
+    "inputs": {
+      "case.toml": "d0a2070ad63d5d1f2104b442b7715107244696998e7410555e6374d25707bf80",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "d5b928c7054bc832ec97b146f2131f69f0c6775969fce6588d2407c7f1527b46",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "17ba0a78310e9dac515b608ab7169c2cf2db0d52571a736910ebbc7df21a3ffe",
+      "occupations.u8": "2a9d8d0842ef2d647fa89b85148097e878d4a917662c3cf204c7936e160c1fcf"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 1046104,
+    "selected": 1160709,
+    "attempts": 290372500
+  },
+  "long_B450_s02": {
+    "spec": {
+      "id": "long_B450_s02",
+      "group": "long_B450",
+      "cells": 5,
+      "B": 450,
+      "V": 1,
+      "ratio": 100,
+      "replica": 2,
+      "initial_seed": 2145001,
+      "seed": 2445001,
+      "mcs": 580745
+    },
+    "inputs": {
+      "case.toml": "bd9eda1d8e4d57d4f6dadece33cfa2e96a07791eb1a11dee8c58ba60b086cea9",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "783e0ed5d0bc0d402ebfc3b50e35590991818fac3d7b0bfda3c99d7f7ee6393a",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "cf9fc75db30fc9e1b180bb3e5d2ab1739a8db37ba54e3207f5247d64d8923dff",
+      "occupations.u8": "7ecef16386ba7fdc51a6638f02576fe52d9c8b613e655536cc071bfbe0544ac5"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 1047893,
+    "selected": 1160787,
+    "attempts": 290372500
+  },
+  "long_B450_s03": {
+    "spec": {
+      "id": "long_B450_s03",
+      "group": "long_B450",
+      "cells": 5,
+      "B": 450,
+      "V": 1,
+      "ratio": 100,
+      "replica": 3,
+      "initial_seed": 2145002,
+      "seed": 2445002,
+      "mcs": 580745
+    },
+    "inputs": {
+      "case.toml": "61903b79a0f84d879cee4414a74b1fe58aee5d0168e3f6148142c39ba84d2671",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "62a2bbd8589358d63bd187e5a705ef609bed3851e0de89a2146486b79addcc5a",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "f7c05c1d7df35873f39f2aeb5ade33ee6d169c52871d6940ce293b6cbce3d16c",
+      "occupations.u8": "91048bc95b323c5f990693583db34255742e5392ad2a132f3d74f5310530eaa1"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 1046336,
+    "selected": 1160500,
+    "attempts": 290372500
+  },
+  "long_B450_s04": {
+    "spec": {
+      "id": "long_B450_s04",
+      "group": "long_B450",
+      "cells": 5,
+      "B": 450,
+      "V": 1,
+      "ratio": 100,
+      "replica": 4,
+      "initial_seed": 2145003,
+      "seed": 2445003,
+      "mcs": 580745
+    },
+    "inputs": {
+      "case.toml": "e16be7f71f61d035e9bc3ba35fba67517742bcdaa20fa2f849b784dfb99744df",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "5488e1d4be68473ebb2d62aded42deed2d3a489fac5fab0b0526fd8719c0d6a7",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "256d509ece4940f71c421d1b27cbab1450d948747cf9d236329f4a77e5ddc3de",
+      "occupations.u8": "1822b99ce29a5a4409689fa0fe8c27801cff05d59fd928bc7946c044012b87ae"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 1047825,
+    "selected": 1161371,
+    "attempts": 290372500
+  }
+}

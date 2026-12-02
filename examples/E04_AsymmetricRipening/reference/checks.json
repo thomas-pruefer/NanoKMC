@@ -1,0 +1,53 @@
+{
+  "reachable_per_table": 173,
+  "table_entries": 855,
+  "min_reachable_probability": 2.1855972859426137e-13,
+  "max_reachable_relative_floor_loss": 9.38056691624091e-08,
+  "min_any_probability": 2.409714066092462e-17,
+  "min_any_cutoff": 444,
+  "max_any_relative_floor_loss": 0.0011558396964328275,
+  "native_probe_entries": 855,
+  "w_fast_s": 444541.63373810035,
+  "contrast": 248781495.42810398,
+  "source_s_per_mcs": 2.2495080867704405e-06,
+  "two_incidence_s_per_mcs": 4.499016173540881e-06,
+  "event_tests": {
+    "controls/clock_fast": {
+      "monomer_capture": 0,
+      "monomer_emission": 0,
+      "exchanges": 16358,
+      "classes": 1,
+      "block_count": 511,
+      "msd_over_32_jump_squared": 1.019691780821918,
+      "hops_per_mcs": 1.996826171875
+    },
+    "controls/clock_slow": {
+      "classes": 0
+    },
+    "controls/orientation": {
+      "monomer_capture": 6,
+      "monomer_emission": 4,
+      "exchanges": 5545,
+      "classes": 79
+    },
+    "events/Si_24": {
+      "classes": 0
+    },
+    "events/oxide_24": {
+      "monomer_capture": 371,
+      "monomer_emission": 210,
+      "exchanges": 12513,
+      "classes": 11
+    }
+  },
+  "common_starts": [
+    "pilot",
+    "extended",
+    "box",
+    "geometry",
+    "events"
+  ],
+  "independent_component_frames": 4,
+  "normalized_histograms": 89,
+  "matched_prefix_frames": 31
+}

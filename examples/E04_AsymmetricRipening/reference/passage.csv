@@ -1,0 +1,14 @@
+group,case,cap,first_saved_hit,status
+pilot,Si_16,4000,,administrative_nonhit
+pilot,oxide_16,4000,,administrative_nonhit
+pilot,Si_24,4000,,administrative_nonhit
+pilot,oxide_24,4000,,administrative_nonhit
+pilot,Si_32,4000,,administrative_nonhit
+pilot,oxide_32,4000,,administrative_nonhit
+geometry,Si_24,20,,administrative_nonhit
+geometry,oxide_24,20,,administrative_nonhit
+extended,Si_24,160000,,administrative_nonhit
+extended,oxide_24,160000,,administrative_nonhit
+box,Si_24,4000,,administrative_nonhit
+box,oxide_24,4000,,administrative_nonhit
+oxide_clock,oxide_24,155590,,administrative_nonhit

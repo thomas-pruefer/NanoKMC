@@ -1,0 +1,5 @@
+# 64-bit CPython 3.10.11 reference environment. Pillow supplies the scientific raster renderer.
+numpy==2.2.6
+matplotlib==3.10.9
+Pillow==12.3.0
+tomli>=2,<3; python_version < "3.11"

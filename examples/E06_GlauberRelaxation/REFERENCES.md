@@ -1,0 +1,7 @@
+# Scientific sources
+
+R. J. Glauber, “Time-Dependent Statistics of the Ising Model,” *Journal of Mathematical Physics* **4**, 294–307 (1963). The primary target is the zero-field closed chain. Equations 9–10 define the spin-flip law, Eq. 17 relates the rate asymmetry to temperature, Eq. 30 evolves the spin first moments, and Eqs. 47–51 specialize the finite-ring modes and the decay of total magnetization. The published solution is analytical. The simulation fixtures use the paper's symbolic predictions directly. [Publisher DOI](https://doi.org/10.1063/1.1703954) · [Original article text in OCR](https://www.scribd.com/document/455589659/glauber1963-pdf)
+
+The project’s U09 card, “Nonconserved spin relaxation in a one-dimensional kinetic Ising chain,” v0.4, supplied the U09-P1 parameter choices and validation targets. The original article OCR and its finite-ring equation locators were checked. Its two-column text has imperfect formula typography. Deriving the generator from the Hamiltonian and diagonalizing the first-moment equation in periodic Fourier modes give independent checks on signs and normalization. This example includes the necessary parameters, equations, protocols and boundaries independently of access to the project card. [Methods](METHODS.md)
+
+P. Viot, *Numerical Simulation in Statistical Physics*, §10.1, gives a secondary account of Glauber kinetics. The equilibrium correlation here also follows directly from the finite-ring partition sum. [Lecture notes](https://www.lptmc.jussieu.fr/user/viot/COURS/sm2015.pdf)

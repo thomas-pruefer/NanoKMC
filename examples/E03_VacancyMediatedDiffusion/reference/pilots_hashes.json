@@ -1,0 +1,107 @@
+{
+  "mixed10": {
+    "spec": {
+      "id": "mixed10",
+      "cells": 5,
+      "B": 100,
+      "V": 1,
+      "ratio": 10,
+      "initial_seed": 13001,
+      "seed": 23001,
+      "mcs": 6000,
+      "checkpoint": true
+    },
+    "inputs": {
+      "case.toml": "395250f89765883a9a630f098dec2ec89aea9f5c0ee44c7ab7e30c5b9ce49153",
+      "probabilities.dat": "f61ba33de1afff344e19afa15dd3c23965ec05a19f86f983686d8b5bf6fd8ab5",
+      "sites.csv": "fefd212aad4ca2b6b54375b5dac51ca6ab210bd976fc514c105d4b5be892534e",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "57fee4347a8c9b9e5972920a0e282d9547672292da3c83dd1458b40a4e189548",
+      "occupations.u8": "986319dd22b57b1604bcc93eb5230382333e14ac4a21169448a1199cbefa6090"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 3378,
+    "selected": 12068,
+    "attempts": 3000000
+  },
+  "mixed100": {
+    "spec": {
+      "id": "mixed100",
+      "cells": 5,
+      "B": 25,
+      "V": 1,
+      "ratio": 100,
+      "initial_seed": 13002,
+      "seed": 23002,
+      "mcs": 12000
+    },
+    "inputs": {
+      "case.toml": "969532b04b2c57195e45fe5f4c886bdd4db9dba6a8183b18e5f8df43727f24ac",
+      "probabilities.dat": "05c9913b73dea8b7b9e6c2eb063851cfa98cfacaae4791826a82ac8542ed72bb",
+      "sites.csv": "ced8aa76879c2f041f447d880a029ad7650ec93c86359feb5710bc851cd54716",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "3b3ee0cc4b42ab691d7ffccfe54c7ffbf723fdfdc7f860944fe57896d45f85f6",
+      "occupations.u8": "27f32b55355d6487c6106410d24784b0420a02c7f31967257f9474c5347ba259"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 1200,
+    "selected": 24041,
+    "attempts": 6000000
+  },
+  "pureA": {
+    "spec": {
+      "id": "pureA",
+      "cells": 5,
+      "B": 0,
+      "V": 1,
+      "ratio": 1,
+      "initial_seed": 13003,
+      "seed": 23003,
+      "mcs": 6000
+    },
+    "inputs": {
+      "case.toml": "24e6caa7a2dda956ff312297188972cecbbcfdc2c0f5466462213d5cb2b427f9",
+      "probabilities.dat": "873af42f7b880daf321dc3ca2aa7ef0be98bebc7fa61351c1c39f2167c6f59a7",
+      "sites.csv": "5ec7f1b896f122de48342f60f66448fd06c6cea8903eb83f0d36df898a29bf6d",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "8c3ed10194819c68dbef3fde0702194fb08e1de5e927e61dd6daf65a29df46ae",
+      "occupations.u8": "961b81a76a15c831b4e40295d2416019744c486aeb7516b03a4f29b94c28b7f5"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 12095,
+    "selected": 12095,
+    "attempts": 3000000
+  },
+  "pureB": {
+    "spec": {
+      "id": "pureB",
+      "cells": 5,
+      "B": 499,
+      "V": 1,
+      "ratio": 1,
+      "initial_seed": 13004,
+      "seed": 23004,
+      "mcs": 6000
+    },
+    "inputs": {
+      "case.toml": "6606b57958e6ac482f5a5ed230bef31eaa5aae51548d1e0dfb8eda92ab72759c",
+      "probabilities.dat": "873af42f7b880daf321dc3ca2aa7ef0be98bebc7fa61351c1c39f2167c6f59a7",
+      "sites.csv": "bb81c150ce61f94ff25b24266230cfda099aa84ade9a91a8ec05105269ac3f47",
+      "stencil.dat": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs": {
+      "accepted_events.csv": "6cb39e10b56aea9ec72ec1d6ac17fa0e0f41f70c2edcaddc36e95ae81479f2b6",
+      "occupations.u8": "321d2a83ea3c6810d34c306f4adba7acd678c242af2faea79e58669c2f69865a"
+    },
+    "worker_sha256": "ec7b01b8c0bf3b764bec275a81049d2fdce4e22194fc0e897b7b9dee74b5a2b6",
+    "accepted": 11919,
+    "selected": 11919,
+    "attempts": 3000000
+  }
+}

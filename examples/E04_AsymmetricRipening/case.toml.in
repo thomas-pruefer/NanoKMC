@@ -1,0 +1,9 @@
+schema=1
+species=["oxide","Si"]
+units={energy="eV"}
+lattice={preset="fcc",conventional_cells=[@C@,@C@,@C@],boundary="periodic"}
+initial={occupations="sites.csv"}
+exchange={neighbours="first",allowed="all_unlike"}
+law={kind="probability",layout="fcc_binary_counts_v1",values="table.dat",applies_at_kBT=@KT@}
+run={method="newman_barkema",variation="binary_nn",clock="exact_mcs",kBT=@KT@,seed=@SEED@,until=@END@@EVENTS@}
+observe={at=@TIMES@,fields=["occupations"]}

@@ -1,0 +1,9 @@
+schema=1
+species=["empty","atom"]
+units={energy="eV",length="lattice spacing"}
+lattice={preset="custom",primitive_cells=[@L@,@L@,1],vectors=[[1,0,0],[0,1,0]],boundary="periodic"}
+initial={occupations="sites.csv"}
+exchange={neighbours="first",allowed="all_unlike"}
+law={kind="probability",layout="regular_positions_v1",values="table.dat",stencil="stencil.dat",applies_at_kBT=@KT@}
+run={method="newman_barkema",variation="generic",clock="exact_mcs",kBT=@KT@,seed=@SEED@,until=@UNTIL@@EVENT@}
+observe={at=[0],fields=["occupations"]}
